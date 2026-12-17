@@ -19,6 +19,8 @@ val NEWS_RSS_URLS = setOf(
         url = "https://vasiledale.ro/feed/",
         spamSeparator = "[…]"
     ),
+    // ZiarMM moved to ziarmaramures.ro and this feed redirects there, so ziarmaramures.ro is this same source: don't
+    // add it as another one
     NewsRssUrl(
         source = "ziarmm.ro",
         url = "https://ziarmm.ro/feed/",
@@ -82,11 +84,6 @@ val NEWS_RSS_URLS = setOf(
     NewsRssUrl(
         source = "bunaziuamaramures.ro",
         url = "https://bunaziuamaramures.ro/feed/",
-        spamSeparator = "[…]"
-    ),
-    NewsRssUrl(
-        source = "ziarmaramures.ro",
-        url = "https://ziarmaramures.ro/feed/",
         spamSeparator = "[…]"
     ),
     NewsRssUrl(
