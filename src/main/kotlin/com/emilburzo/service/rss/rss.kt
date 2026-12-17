@@ -2,10 +2,9 @@ package com.emilburzo.service.rss
 
 import com.emilburzo.service.News
 import com.emilburzo.service.NewsRssUrl
+import com.emilburzo.service.rss.Description.Junk
 import com.rometools.rome.io.SyndFeedInput
 import com.rometools.rome.io.XmlReader
-import org.jsoup.Jsoup
-import org.jsoup.safety.Safelist
 import org.slf4j.LoggerFactory
 
 
@@ -19,26 +18,31 @@ class Rss {
     fun parseNewsEntries(newsRssUrl: NewsRssUrl, content: String): List<News> {
         val result = SyndFeedInput().build(XmlReader(content.byteInputStream()))
 
-        return result.entries.map {
-            News(
+        val entries = result.entries.map {
+            val description = Description.clean(
+                descriptionHtml = it.description.value,
+                contentHtml = it.contents.firstOrNull()?.value,
+                articleUrl = it.link,
+                feedUrl = newsRssUrl.url
+            )
+            val news = News(
                 title = it.title.trim().take(512),
-                description = cleanDescription(it.description.value, newsRssUrl),
+                description = description.text,
                 url = it.link,
                 published = it.publishedDate,
                 source = newsRssUrl.source
             )
+            news to description
         }
-    }
 
-    private fun cleanDescription(dirtyDescriptionHtml: String, newsRssUrl: NewsRssUrl): String {
-        val cleanDescriptionHtml = Jsoup.clean(dirtyDescriptionHtml, Safelist.none())
-        val cleanText = Jsoup.parse(cleanDescriptionHtml).wholeText().trim()
-        val lastIndexOfSpam = cleanText.lastIndexOf(newsRssUrl.spamSeparator)
-        return if (lastIndexOfSpam != -1) {
-            cleanText.substring(0, lastIndexOfSpam)
-        } else {
-            logger.warn("did not find the spam separator in ${newsRssUrl.source}")
-            cleanText
-        }
+        val descriptions = entries.map { it.second }
+        fun count(junk: Junk) = descriptions.count { junk in it.dropped }
+        logger.info(
+            "${newsRssUrl.source}: ${entries.size} items, dropped ads from ${count(Junk.AD)}, " +
+                "footers from ${count(Junk.FOOTER)}, credits from ${count(Junk.CREDIT)}, " +
+                "${descriptions.count { it.rebuilt }} rebuilt from the article"
+        )
+
+        return entries.map { it.first }
     }
 }
