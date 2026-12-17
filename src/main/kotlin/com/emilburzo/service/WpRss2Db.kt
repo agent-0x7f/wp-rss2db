@@ -5,6 +5,7 @@ import com.emilburzo.service.http.Http
 import com.emilburzo.service.rss.Rss
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.runBlocking
 import okhttp3.HttpUrl.Companion.toHttpUrl
 import org.slf4j.LoggerFactory
@@ -37,6 +38,8 @@ class WpRss2Db(
             val url = pageUrl(newsRssUrl, page)
             if (page > 1) {
                 logger.info("${newsRssUrl.source}: none of page ${page - 1}'s items are stored, fetching page $page")
+                // spaced out: graiul.ro's bot check challenges pages fetched a few seconds apart
+                delay(PAGE_PAUSE_MS)
             }
             try {
                 http.getContent(url)?.let { rss.parseNewsEntries(newsRssUrl, it) }.orEmpty()
@@ -49,6 +52,7 @@ class WpRss2Db(
 
     companion object {
         private const val MAX_PAGES = 10
+        private const val PAGE_PAUSE_MS = 5000L
     }
 }
 
