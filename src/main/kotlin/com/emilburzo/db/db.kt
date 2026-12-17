@@ -20,18 +20,24 @@ class Db(
     private val name: String = System.getenv("DB_NAME") ?: "stirimm"
 ) {
 
-    fun persist(news: List<News>) {
+    private val database by lazy {
         Database.connect(
             url = "jdbc:postgresql://$host:$port/$name",
             driver = "org.postgresql.Driver",
             user = user,
             password = pass
-        )
-
-        transaction {
+        ).also {
             // create table if it doesn't already exist
-            SchemaUtils.create(DbNews)
+            transaction(it) { SchemaUtils.create(DbNews) }
+        }
+    }
 
+    fun knownUrls(urls: List<String>): Set<String> = transaction(database) {
+        DbNews.select { DbNews.url.inList(urls) }.mapTo(mutableSetOf()) { it[DbNews.url] }
+    }
+
+    fun persist(news: List<News>) {
+        transaction(database) {
             // for the urls we would attempt to insert, check if any of them already exist
             val newUrls = news.map { it.url }.toSet()
             val existingUrls = DbNews.select { DbNews.url.inList(newUrls) }
