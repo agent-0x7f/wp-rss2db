@@ -1,0 +1,510 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>infomm.ro</title>
+	<atom:link href="https://infomm.ro/feed/" rel="self" type="application/rss+xml" />
+	<link>https://infomm.ro/</link>
+	<description></description>
+	<lastBuildDate>Wed, 16 Dec 2026 20:24:00 +0000</lastBuildDate>
+	<language>ro-RO</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.2</generator>
+	<item>
+		<title>Cum reduc IMM-urile timpul pierdut cu birocrația și procesele manuale: de la foi de calcul izolate la o platformă integrată</title>
+		<link>https://infomm.ro/cum-reduc-imm-urile-timpul-pierdut-cu-birocratia-si-procesele-manuale-de-la-foi-de-calcul-izolate-la-o-platforma-integrata/</link>
+					<comments>https://infomm.ro/cum-reduc-imm-urile-timpul-pierdut-cu-birocratia-si-procesele-manuale-de-la-foi-de-calcul-izolate-la-o-platforma-integrata/#respond</comments>
+		
+		<dc:creator><![CDATA[Cristian Ionita]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 20:24:00 +0000</pubDate>
+				<category><![CDATA[Business]]></category>
+		<guid isPermaLink="false">https://infomm.ro/?p=11159</guid>
+
+					<description><![CDATA[<p>Pentru mulți antreprenori din România, în domenii precum comerțul, logistica, producția sau serviciile, principala provocare zilnică nu este lipsa clienților, ci timpul consumat de administrarea documentelor și a sarcinilor repetitive. Potrivit unei analize publicate pe RomaniaJournal.ro despre cele 5 griji zilnice care consumă energia antreprenorilor din România, presiunea constantă a verificărilor fiscale, a stocurilor și [&#8230;]</p>
+<p>The post <a href="https://infomm.ro/cum-reduc-imm-urile-timpul-pierdut-cu-birocratia-si-procesele-manuale-de-la-foi-de-calcul-izolate-la-o-platforma-integrata/">Cum reduc IMM-urile timpul pierdut cu birocrația și procesele manuale: de la foi de calcul izolate la o platformă integrată</a> appeared first on <a href="https://infomm.ro">infomm.ro</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p data-path-to-node="3" dir="ltr">Pentru mulți antreprenori din România, în domenii precum comerțul, logistica, producția sau serviciile, principala provocare zilnică nu este lipsa clienților, ci timpul consumat de administrarea documentelor și a sarcinilor repetitive.</p>
+<p data-path-to-node="4" dir="ltr">Potrivit unei analize publicate pe <b data-index-in-node="35" data-path-to-node="4">RomaniaJournal.ro</b> despre <b data-index-in-node="60" data-path-to-node="4">cele 5 griji zilnice care consumă energia antreprenorilor din România</b>, presiunea constantă a verificărilor fiscale, a stocurilor și a raportărilor către <b data-index-in-node="213" data-path-to-node="4">ANAF</b> ajunge să consume energia fondatorilor exact în momentele în care ar trebui să se concentreze pe dezvoltarea afacerii.</p>
+<p data-path-to-node="5" dir="ltr"><b data-index-in-node="0" data-path-to-node="5">Unde apare risipa de timp în firmele care lucrează cu programe neconectate</b></p>
+<p data-path-to-node="6" dir="ltr">Atunci când o companie crește, metodele care funcționau la început &#8211; tabele <b data-index-in-node="76" data-path-to-node="6">Excel</b> pentru marfă, descărcarea manuală a facturilor din <b data-index-in-node="133" data-path-to-node="6">SPV</b> sau verificarea încasărilor rând cu rând pe extrasul bancar &#8211; devin rapid o frână operațională:</p>
+<ul data-path-to-node="7" dir="ltr">
+<li>
+<p data-path-to-node="7,0,0" dir="ltr"><b data-index-in-node="0" data-path-to-node="7,0,0">Sincronizarea permanentă cu sistemele ANAF:</b> gestionarea facturilor emise și primite prin <b data-index-in-node="89" data-path-to-node="7,0,0">e-Factura</b>, alături de declararea transporturilor de marfă în <b data-index-in-node="150" data-path-to-node="7,0,0">RO e-Transport</b>, necesită atenție continuă pentru a evita întârzierile sau erorile de raportare;</p>
+</li>
+<li>
+<p data-path-to-node="7,1,0" dir="ltr"><b data-index-in-node="0" data-path-to-node="7,1,0">Lipsa unei imagini în timp real asupra stocurilor și încasărilor:</b> fără o legătură automată între vânzări, recepții și trezorerie, administratorul nu știe imediat ce produse sunt disponibile în depozit și ce facturi au rămas neîncasate;</p>
+</li>
+<li>
+<p data-path-to-node="7,2,0" dir="ltr"><b data-index-in-node="0" data-path-to-node="7,2,0">Aglomerația de la închiderea de lună:</b> strângerea actelor din surse diferite și retranscrierea lor manuală îngreunează colaborarea dintre antreprenor și contabilitate.</p>
+</li>
+</ul>
+<p data-path-to-node="8" dir="ltr"><b data-index-in-node="0" data-path-to-node="8">O singură platformă în locul zecilor de fișiere izolate</b></p>
+<p data-path-to-node="9" dir="ltr">Soluția pentru a reduce această încărcare administrativă este trecerea la un ecosistem digital integrat, în care informația este introdusă o singură dată și circulă automat între departamente. Platforme românești precum <a href="https://ows.ro/"><b data-index-in-node="220" data-path-to-node="9">OWS (Online Workspace Facturare)</b></a> reunesc într-un singur loc facturarea, gestiunea stocurilor (cu evaluare automată <b data-index-in-node="325" data-path-to-node="9">FIFO</b> sau <b data-index-in-node="334" data-path-to-node="9">CMP</b>), fluxurile interne de aprobare, sincronizarea directă cu <b data-index-in-node="396" data-path-to-node="9">ANAF</b> și exportul gata pregătit pentru <b data-index-in-node="434" data-path-to-node="9">SAGA</b>, oferind antreprenorilor control clar asupra echipei și timp real pentru deciziile de business.</p>
+<p data-path-to-node="9" dir="ltr"><img fetchpriority="high" decoding="async" alt="" class="alignnone size-medium wp-image-11100" height="169" src="https://infomm.ro/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-12-27-48-Cristian-Ionita-„OWS-este-mai-mult-decat-un-program-de-facturare-300x169.png" width="300" srcset="https://infomm.ro/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-12-27-48-Cristian-Ionita-„OWS-este-mai-mult-decat-un-program-de-facturare-300x169.png 300w, https://infomm.ro/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-12-27-48-Cristian-Ionita-„OWS-este-mai-mult-decat-un-program-de-facturare-768x432.png 768w, https://infomm.ro/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-12-27-48-Cristian-Ionita-„OWS-este-mai-mult-decat-un-program-de-facturare-150x84.png 150w, https://infomm.ro/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-12-27-48-Cristian-Ionita-„OWS-este-mai-mult-decat-un-program-de-facturare-696x392.png 696w, https://infomm.ro/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-12-27-48-Cristian-Ionita-„OWS-este-mai-mult-decat-un-program-de-facturare.png 1008w" sizes="(max-width: 300px) 100vw, 300px" /></p>
+<p data-path-to-node="10" dir="ltr">Toate cele cinci surse principale de stres operațional și soluțiile concrete prin care pot fi eliminate sunt detaliate în <a href="https://www.romaniajournal.ro/business/cele-5-griji-zilnice-care-consuma-energia-antreprenorilor-din-romania/">articolul publicat pe <b data-index-in-node="144" data-path-to-node="10">RomaniaJournal.ro</b></a>.</p>
+<p>The post <a href="https://infomm.ro/cum-reduc-imm-urile-timpul-pierdut-cu-birocratia-si-procesele-manuale-de-la-foi-de-calcul-izolate-la-o-platforma-integrata/">Cum reduc IMM-urile timpul pierdut cu birocrația și procesele manuale: de la foi de calcul izolate la o platformă integrată</a> appeared first on <a href="https://infomm.ro">infomm.ro</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://infomm.ro/cum-reduc-imm-urile-timpul-pierdut-cu-birocratia-si-procesele-manuale-de-la-foi-de-calcul-izolate-la-o-platforma-integrata/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Colindele și darurile care aduc bucuria sărbătorilor în Casele de Tip Familial Bradului și Tompa Sighetu Marmației din cadrul DGASPC Maramureș</title>
+		<link>https://infomm.ro/colindele-si-darurile-care-aduc-bucuria-sarbatorilor-in-casele-de-tip-familial-bradului-si-tompa-sighetu-marmatiei-din-cadrul-dgaspc-maramures/</link>
+					<comments>https://infomm.ro/colindele-si-darurile-care-aduc-bucuria-sarbatorilor-in-casele-de-tip-familial-bradului-si-tompa-sighetu-marmatiei-din-cadrul-dgaspc-maramures/#respond</comments>
+		
+		<dc:creator><![CDATA[A B.S.]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 06:42:48 +0000</pubDate>
+				<category><![CDATA[Administrație]]></category>
+		<category><![CDATA[Ultima oră]]></category>
+		<category><![CDATA[colinde]]></category>
+		<category><![CDATA[DGASPC MARAMUREȘ]]></category>
+		<category><![CDATA[Sighetu Marmației]]></category>
+		<guid isPermaLink="false">https://infomm.ro/?p=11156</guid>
+
+					<description><![CDATA[<p>Atmosfera sărbătorilor de iarnă a fost adusă mai aproape de copiii din Casele de Tip Familial Bradului și Tompa din Sighetu Marmației printr-o vizită specială, în care colindele, generozitatea și gândurile bune s-au împletit într-un moment plin de emoție. &#160; Un grup de elevi ai Școlii Gimnaziale nr. 1 Ruscova, însoțiți de cadre didactice, ne-a [&#8230;]</p>
+<p>The post <a href="https://infomm.ro/colindele-si-darurile-care-aduc-bucuria-sarbatorilor-in-casele-de-tip-familial-bradului-si-tompa-sighetu-marmatiei-din-cadrul-dgaspc-maramures/">Colindele și darurile care aduc bucuria sărbătorilor în Casele de Tip Familial Bradului și Tompa Sighetu Marmației din cadrul DGASPC Maramureș</a> appeared first on <a href="https://infomm.ro">infomm.ro</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Atmosfera sărbătorilor de iarnă a fost adusă mai aproape de copiii din Casele de Tip Familial Bradului și Tompa din Sighetu Marmației printr-o vizită specială, în care colindele, generozitatea și gândurile bune s-au împletit într-un moment plin de emoție.</p>
+<p>&nbsp;</p>
+<p>Un grup de elevi ai Școlii Gimnaziale nr. 1 Ruscova, însoțiți de cadre didactice, ne-a trecut pragul pentru a vesti apropierea Crăciunului prin colinde. Cu glasuri calde și mult entuziasm, copiii au oferit un program de colinde care a însuflețit casele și a adus zâmbete pe chipurile celor prezenți.</p>
+<p>&nbsp;</p>
+<h5>Vizita a fost însoțită și de daruri pregătite pentru copiii din cele două case, un gest de generozitate prin care oaspeții noștri au dorit să le ofere nu doar surprize, ci și bucuria de a ști că sunt înconjurați de oameni care se gândesc la ei.</h5>
+<p>&nbsp;</p>
+<p>Adresăm mulțumiri elevilor și cadrelor didactice de la Școala Gimnazială nr. 1 Ruscova pentru această frumoasă inițiativă, pentru dărnicie și pentru timpul oferit. Întâlnirile de acest fel dau un sens aparte sărbătorilor și ne arată cât de mult pot însemna apropierea, bunătatea și bucuria de a dărui.</p>
+<p>&nbsp;</p>
+<p>Le dorim tuturor sărbători cu pace, sănătate și lumină în suflet!</p>
+<p>&nbsp;</p>
+<p>Compartimentul Comunicare DGASPC Maramureș</p>
+<p>The post <a href="https://infomm.ro/colindele-si-darurile-care-aduc-bucuria-sarbatorilor-in-casele-de-tip-familial-bradului-si-tompa-sighetu-marmatiei-din-cadrul-dgaspc-maramures/">Colindele și darurile care aduc bucuria sărbătorilor în Casele de Tip Familial Bradului și Tompa Sighetu Marmației din cadrul DGASPC Maramureș</a> appeared first on <a href="https://infomm.ro">infomm.ro</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://infomm.ro/colindele-si-darurile-care-aduc-bucuria-sarbatorilor-in-casele-de-tip-familial-bradului-si-tompa-sighetu-marmatiei-din-cadrul-dgaspc-maramures/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Preșcolari în vizită la Stația de tratare a apei din Baia Mare</title>
+		<link>https://infomm.ro/prescolari-in-vizita-la-statia-de-tratare-a-apei-din-baia-mare/</link>
+					<comments>https://infomm.ro/prescolari-in-vizita-la-statia-de-tratare-a-apei-din-baia-mare/#respond</comments>
+		
+		<dc:creator><![CDATA[A B.S.]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 06:39:11 +0000</pubDate>
+				<category><![CDATA[Administrație]]></category>
+		<category><![CDATA[Ultima oră]]></category>
+		<category><![CDATA[Baia Mare]]></category>
+		<category><![CDATA[stația de tratare a apei]]></category>
+		<category><![CDATA[Vital]]></category>
+		<guid isPermaLink="false">https://infomm.ro/?p=11153</guid>
+
+					<description><![CDATA[<p>Aproape 20 de preșcolari, din grupa mare, nu s-au lăsat înduplecați de ninsoarea de afară și au venit să viziteze Stația de tratare a apei, mai dornici ca niciodată să descopere toate mecanismele care stau în spatele tratării apei care ajunge la robinetele lor. Aceștia frecventează Grădinița cu Program prelungit nr. 27, structură din cadrul [&#8230;]</p>
+<p>The post <a href="https://infomm.ro/prescolari-in-vizita-la-statia-de-tratare-a-apei-din-baia-mare/">Preșcolari în vizită la Stația de tratare a apei din Baia Mare</a> appeared first on <a href="https://infomm.ro">infomm.ro</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Aproape 20 de preșcolari, din grupa mare, nu s-au lăsat înduplecați de ninsoarea de afară și au venit să viziteze Stația de tratare a apei, mai dornici ca niciodată să descopere toate mecanismele care stau în spatele tratării apei care ajunge la robinetele lor. Aceștia frecventează Grădinița cu Program prelungit nr. 27, structură din cadrul Școlii Gimnaziale Lucian Blaga din Baia Mare.</p>
+<p>&nbsp;</p>
+<p>Vizita a fost programată și organizată de către unitatea de învățământ în cadrul activităților curpinse în programul national “Săptămâna Altfel”.</p>
+<p>&nbsp;</p>
+<h5>În cadrul Stației de tratare a apei din Baia Mare micuții vizitatori au descoperit care este sursa de captare a apei, dar și traseul urmat ca aceasta să ajungă la robinetele utilizatorilor. Laboratorul de apă potabilă, cu aparatura din dotare, au fost prezentate ca o oră deschisă de către colegele noastre: mostre colorate de la determinări realizate asupra apei și observarea unor medii de cultură, realizate special pentru copii.</h5>
+<p>&nbsp;</p>
+<p>Sala filtrelor de apă, camera de comandă și control cu zecile de butoane au arătat complexitatea muncii și atenția deosebită pe care trebuie să o desfășoare dispecerul de serviciu pentru a monitoriza de pe calculator, funcționarea întregii stații de tratare a apei.</p>
+<p>&nbsp;</p>
+<p>Preșcolarii au fost foarte receptivi, câțiva chiar au pus întrebări la care au primit răspunsuri pe măsură.</p>
+<p>&nbsp;</p>
+<h5>Rămânem în continuare deschiși acestor parteneriate cu unitățile de învățământ, deoarece responsabilitatea socială reprezintă un important aspect al acțiunilor de relații publice și ne oferă posibilitatea să educăm din timp utilizatorii de mâine ai serviciilor noastre.</h5>
+<p>&nbsp;</p>
+<p>Implicarea societății noastre în aceste campanii de educare a copiilor este cu atât mai importantă cu cât noile tendințe mondiale de economisire a apei ne îndeamnă să fim responsabili cu resursele naturale. Astfel, elevii învață să devină consumatori responsabili de apă, o resursă foarte prețioasă.</p>
+<p>&nbsp;</p>
+<p>Pentru mai multe detalii, vă rugăm contactați Biroul Relații Publice la adresa relatii.publice@vitalmm.ro sau la numărul de telefon 0260 215150, interior 177.</p>
+<p>The post <a href="https://infomm.ro/prescolari-in-vizita-la-statia-de-tratare-a-apei-din-baia-mare/">Preșcolari în vizită la Stația de tratare a apei din Baia Mare</a> appeared first on <a href="https://infomm.ro">infomm.ro</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://infomm.ro/prescolari-in-vizita-la-statia-de-tratare-a-apei-din-baia-mare/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>BSG Amanet &#038; Exchange transformă mărunțișul în cadouri și susține incluziunea socială</title>
+		<link>https://infomm.ro/bsg-amanet-exchange-transforma-maruntisul-in-cadouri-si-sustine-incluziunea-sociala/</link>
+					<comments>https://infomm.ro/bsg-amanet-exchange-transforma-maruntisul-in-cadouri-si-sustine-incluziunea-sociala/#respond</comments>
+		
+		<dc:creator><![CDATA[A B.S.]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 12:25:10 +0000</pubDate>
+				<category><![CDATA[Business]]></category>
+		<category><![CDATA[Cotidian]]></category>
+		<category><![CDATA[Diverse]]></category>
+		<category><![CDATA[Ultima oră]]></category>
+		<category><![CDATA[Assoc]]></category>
+		<category><![CDATA[Baia Mare]]></category>
+		<category><![CDATA[BSG amanet și exchange]]></category>
+		<category><![CDATA[incluziune socială]]></category>
+		<category><![CDATA[mărunțiș]]></category>
+		<guid isPermaLink="false">https://infomm.ro/?p=11147</guid>
+
+					<description><![CDATA[<p>Băimărenii care au adunat monede de 5, 10 și 50 de bani prin sertare, pușculițe sau buzunare le pot transforma acum în bancnote și primesc un cadou din partea BSG Amanet &#38; Exchange. &#160; Campania aduce în prim-plan și o componentă socială, prin implicarea persoanelor cu dizabilități din cadrul ASSOC Baia Mare. &#160; Monedele pe [&#8230;]</p>
+<p>The post <a href="https://infomm.ro/bsg-amanet-exchange-transforma-maruntisul-in-cadouri-si-sustine-incluziunea-sociala/">BSG Amanet &#038; Exchange transformă mărunțișul în cadouri și susține incluziunea socială</a> appeared first on <a href="https://infomm.ro">infomm.ro</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Băimărenii care au adunat monede de 5, 10 și 50 de bani prin sertare, pușculițe sau buzunare le pot transforma acum în bancnote și primesc un cadou din partea BSG Amanet &amp; Exchange.</p>
+<p>&nbsp;</p>
+<h5>Campania aduce în prim-plan și o componentă socială, prin implicarea persoanelor cu dizabilități din cadrul ASSOC Baia Mare.</h5>
+<p>&nbsp;</p>
+<p>Monedele pe care le păstrăm uneori prin casă pot deveni mai utile decât ne imaginăm. Pornind de la nevoia de a asigura un disponibil mai mare de bani mărunți în agențiile sale, BSG Amanet &amp; Exchange a lansat campania „Scapă de mărunțiș”, prin care îi invită pe clienți să aducă monedele de 5, 10 și 50 de bani și să le schimbe în bancnote.</p>
+<p>Inițiativa le oferă participanților și un motiv în plus să treacă pragul unei agenții BSG Amanet &amp; Exchange: pentru schimburi de minimum 30 de lei în monede, aceștia primesc cadou o pușculiță personalizată, în formă de porcușor, numai bună pentru a începe o nouă colecție de economii.</p>
+<p>&nbsp;</p>
+<h5>O campanie cu implicare în comunitate</h5>
+<p>&nbsp;</p>
+<p>Dincolo de beneficiul practic pentru clienți și de sprijinul oferit activității din agenții, campania are și o componentă socială. La aplicarea etichetelor personalizate BSG pe pușculițe au contribuit persoane cu dizabilități din cadrul ASSOC Baia Mare.</p>
+<p>Prin această colaborare, campania susține implicarea activă a persoanelor cu dizabilități și promovează incluziunea în comunitate. Este un exemplu prin care o inițiativă comercială poate deveni și o ocazie de a crea oportunități de participare și colaborare.</p>
+<h5>Mărunțișul contează!</h5>
+<p>Campania „Scapă de mărunțiș” îi încurajează pe oameni să valorifice monedele pe care le au acasă.</p>
+<p>Așadar, dacă aveți monede de 5, 10 sau 50 de bani adunate, le puteți aduce în cea mai apropiată agenție BSG Amanet &amp; Exchange. Le schimbați în bancnote, iar pentru minimum 30 de lei primiți și o pușculiță BSG cadou.</p>
+<p>Uneori, lucrurile mici pot face diferența. Iar mărunțișul de acasă poate deveni începutul unor noi economii!</p>
+<p><img decoding="async" class="aligncenter size-medium wp-image-11148" src="https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0008-300x300.jpg" alt="" width="300" height="300" srcset="https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0008-300x300.jpg 300w, https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0008-1024x1024.jpg 1024w, https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0008-150x150.jpg 150w, https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0008-768x768.jpg 768w, https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0008-1536x1536.jpg 1536w, https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0008-696x696.jpg 696w, https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0008-1068x1068.jpg 1068w, https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0008.jpg 1600w" sizes="(max-width: 300px) 100vw, 300px" /> <img decoding="async" class="aligncenter size-medium wp-image-11149" src="https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0006-300x300.jpg" alt="" width="300" height="300" srcset="https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0006-300x300.jpg 300w, https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0006-1024x1024.jpg 1024w, https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0006-150x150.jpg 150w, https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0006-768x768.jpg 768w, https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0006-1536x1536.jpg 1536w, https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0006-696x696.jpg 696w, https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0006-1068x1068.jpg 1068w, https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0006.jpg 1600w" sizes="(max-width: 300px) 100vw, 300px" /> <img decoding="async" class="aligncenter size-medium wp-image-11150" src="https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0007-300x300.jpg" alt="" width="300" height="300" srcset="https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0007-300x300.jpg 300w, https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0007-1024x1024.jpg 1024w, https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0007-150x150.jpg 150w, https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0007-768x768.jpg 768w, https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0007-1536x1536.jpg 1536w, https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0007-696x696.jpg 696w, https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0007-1068x1068.jpg 1068w, https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0007.jpg 1600w" sizes="(max-width: 300px) 100vw, 300px" /> <img decoding="async" class="aligncenter size-medium wp-image-11151" src="https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0005-300x300.jpg" alt="" width="300" height="300" srcset="https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0005-300x300.jpg 300w, https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0005-1024x1024.jpg 1024w, https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0005-150x150.jpg 150w, https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0005-768x768.jpg 768w, https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0005-1536x1536.jpg 1536w, https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0005-696x696.jpg 696w, https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0005-1068x1068.jpg 1068w, https://infomm.ro/wp-content/uploads/2026/12/IMG-20261215-WA0005.jpg 1600w" sizes="(max-width: 300px) 100vw, 300px" /></p>
+<p>The post <a href="https://infomm.ro/bsg-amanet-exchange-transforma-maruntisul-in-cadouri-si-sustine-incluziunea-sociala/">BSG Amanet &#038; Exchange transformă mărunțișul în cadouri și susține incluziunea socială</a> appeared first on <a href="https://infomm.ro">infomm.ro</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://infomm.ro/bsg-amanet-exchange-transforma-maruntisul-in-cadouri-si-sustine-incluziunea-sociala/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>ÎNCĂ UN MOTIV SĂ PARTICIPI &#124; Deti Iuga se alătură ediției a XVIII-a „Crăciun în Maramureș&#8221;, încă de la parada colindătorilor</title>
+		<link>https://infomm.ro/inca-un-motiv-sa-participi-deti-iuga-se-alatura-editiei-a-xviii-a-craciun-in-maramures-inca-de-la-parada-colindatorilor/</link>
+					<comments>https://infomm.ro/inca-un-motiv-sa-participi-deti-iuga-se-alatura-editiei-a-xviii-a-craciun-in-maramures-inca-de-la-parada-colindatorilor/#respond</comments>
+		
+		<dc:creator><![CDATA[A B.S.]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 08:00:18 +0000</pubDate>
+				<category><![CDATA[Administrație]]></category>
+		<category><![CDATA[Cotidian]]></category>
+		<category><![CDATA[Evenimente]]></category>
+		<category><![CDATA[Ultima oră]]></category>
+		<category><![CDATA[Baia Mare]]></category>
+		<category><![CDATA[colinde]]></category>
+		<category><![CDATA[Crăciun]]></category>
+		<category><![CDATA[Crăciun în Maramureș]]></category>
+		<category><![CDATA[Deti Iuga]]></category>
+		<category><![CDATA[Maramureș]]></category>
+		<category><![CDATA[Muzeul Satului]]></category>
+		<category><![CDATA[Parada Colindătorilor]]></category>
+		<category><![CDATA[Piața Revoluției]]></category>
+		<category><![CDATA[tradiții]]></category>
+		<guid isPermaLink="false">https://infomm.ro/?p=11144</guid>
+
+					<description><![CDATA[<p>Interpretul maramureșean Deti Iuga va fi prezent la cea de-a XVIII-a ediție a evenimentului „Crăciun în Maramureș&#8221;. Organizatorii spun că artistul li se va alătura încă de la parada colindătorilor, care va porni la ora 10:00 din Piața Revoluției și se va îndrepta spre Muzeul Satului, unde sărbătoarea va continua. &#160; Organizatorii îi mulțumesc lui [&#8230;]</p>
+<p>The post <a href="https://infomm.ro/inca-un-motiv-sa-participi-deti-iuga-se-alatura-editiei-a-xviii-a-craciun-in-maramures-inca-de-la-parada-colindatorilor/">ÎNCĂ UN MOTIV SĂ PARTICIPI | Deti Iuga se alătură ediției a XVIII-a „Crăciun în Maramureș&#8221;, încă de la parada colindătorilor</a> appeared first on <a href="https://infomm.ro">infomm.ro</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Interpretul maramureșean Deti Iuga va fi prezent la cea de-a XVIII-a ediție a evenimentului „Crăciun în Maramureș&#8221;. Organizatorii spun că artistul li se va alătura încă de la parada colindătorilor, care va porni la ora 10:00 din Piața Revoluției și se va îndrepta spre Muzeul Satului, unde sărbătoarea va continua.</p>
+<p>&nbsp;</p>
+<p>Organizatorii îi mulțumesc lui Deti Iuga pentru prezență și spun că participarea lui va aduce „încă o notă de bucurie în povestea Crăciunului maramureșean&#8221;.</p>
+<p>&nbsp;</p>
+<p>Invitație la paradă</p>
+<p>&nbsp;</p>
+<p>Cei interesați nu trebuie să aștepte doar momentele de pe scenă. Organizatorii îi invită pe oameni la paradă, unde vor defila colindători veniți din toate zonele etnografice ale Maramureșului, fiecare cu tradițiile locului de unde vine.</p>
+<p>&nbsp;</p>
+<p>Evenimentul este descris de organizatori ca o zi în care Maramureșul „își adună oamenii, își deschide porțile și își spune povestea prin comunități, colind și tradiție&#8221;.</p>
+<p>&nbsp;</p>
+<p>The post <a href="https://infomm.ro/inca-un-motiv-sa-participi-deti-iuga-se-alatura-editiei-a-xviii-a-craciun-in-maramures-inca-de-la-parada-colindatorilor/">ÎNCĂ UN MOTIV SĂ PARTICIPI | Deti Iuga se alătură ediției a XVIII-a „Crăciun în Maramureș&#8221;, încă de la parada colindătorilor</a> appeared first on <a href="https://infomm.ro">infomm.ro</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://infomm.ro/inca-un-motiv-sa-participi-deti-iuga-se-alatura-editiei-a-xviii-a-craciun-in-maramures-inca-de-la-parada-colindatorilor/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>TRASABILITATE 100% PENTRU DEȘEURILE PERICULOASE &#124; Nu e suficient ca lucrarea să fie bine făcută, trebuie și documentată. Cum gestionează Rongo întregul flux, de la colectare până la închiderea dosarului</title>
+		<link>https://infomm.ro/trasabilitate-100-pentru-deseurile-periculoase-nu-e-suficient-ca-lucrarea-sa-fie-bine-facuta-trebuie-si-documentata-cum-gestioneaza-rongo-intregul-flux-de-la-colectare-pana-la-inchiderea-dosarulu/</link>
+					<comments>https://infomm.ro/trasabilitate-100-pentru-deseurile-periculoase-nu-e-suficient-ca-lucrarea-sa-fie-bine-facuta-trebuie-si-documentata-cum-gestioneaza-rongo-intregul-flux-de-la-colectare-pana-la-inchiderea-dosarulu/#respond</comments>
+		
+		<dc:creator><![CDATA[A B.S.]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 06:31:37 +0000</pubDate>
+				<category><![CDATA[Business]]></category>
+		<category><![CDATA[Cotidian]]></category>
+		<category><![CDATA[Diverse]]></category>
+		<category><![CDATA[Ultima oră]]></category>
+		<category><![CDATA[BaiaMare]]></category>
+		<category><![CDATA[curatare rezervoare]]></category>
+		<category><![CDATA[deșeuri periculoase]]></category>
+		<category><![CDATA[documentatie conformitate]]></category>
+		<category><![CDATA[Maramureș]]></category>
+		<category><![CDATA[protecția mediului]]></category>
+		<category><![CDATA[reziduuri petroliere]]></category>
+		<category><![CDATA[Rongo]]></category>
+		<category><![CDATA[RongoImpexSolutions]]></category>
+		<category><![CDATA[transport ADR]]></category>
+		<category><![CDATA[trasabilitate deseuri]]></category>
+		<guid isPermaLink="false">https://infomm.ro/?p=11139</guid>
+
+					<description><![CDATA[<p>Într-o unitate unde se lucrează cu reziduuri petroliere, orice intervenție are două fețe. Prima se vede pe teren: rezervorul curățat, zona depoluată, deșeul ridicat. A doua se vede abia la control, când cineva cere hârtiile și trebuie să existe o dovadă pentru fiecare pas. Iar de multe ori, a doua față contează la fel de [&#8230;]</p>
+<p>The post <a href="https://infomm.ro/trasabilitate-100-pentru-deseurile-periculoase-nu-e-suficient-ca-lucrarea-sa-fie-bine-facuta-trebuie-si-documentata-cum-gestioneaza-rongo-intregul-flux-de-la-colectare-pana-la-inchiderea-dosarulu/">TRASABILITATE 100% PENTRU DEȘEURILE PERICULOASE | Nu e suficient ca lucrarea să fie bine făcută, trebuie și documentată. Cum gestionează Rongo întregul flux, de la colectare până la închiderea dosarului</a> appeared first on <a href="https://infomm.ro">infomm.ro</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Într-o unitate unde se lucrează cu reziduuri petroliere, orice intervenție are două fețe. Prima se vede pe teren: rezervorul curățat, zona depoluată, deșeul ridicat. A doua se vede abia la control, când cineva cere hârtiile și trebuie să existe o dovadă pentru fiecare pas. Iar de multe ori, a doua față contează la fel de mult ca prima.</p>
+<p>&nbsp;</p>
+<p>În gestionarea reziduurilor petroliere, siguranța operațională merge mână în mână cu conformitatea legală. Nu este suficient ca intervenția să fie executată eficient, este esențial ca fiecare etapă să fie documentată, pentru că tocmai aici apar, cel mai des, blocajele administrative și problemele la inspecții.</p>
+<p>&nbsp;</p>
+<h5>Un flux complet, gestionat de la un capăt la altul</h5>
+<p>&nbsp;</p>
+<p>Rongo Impex Solutions preia întregul flux al deșeurilor periculoase, de la colectare până la închiderea documentației, în patru pași:</p>
+<p>&nbsp;</p>
+<p>🔹 colectarea și încadrarea corectă a tipului de deșeu,</p>
+<p>🔹 transportul ADR autorizat, în deplină siguranță,</p>
+<p>🔹 predarea către operatori autorizați pentru neutralizare sau valorificare,</p>
+<p>🔹 documentația completă de trasabilitate: anexe, avize, procese-verbale și certificate de conformitate.</p>
+<p>&nbsp;</p>
+<p>Rezultatul este un parcurs fără goluri, în care compania poate demonstra oricând ce s-a întâmplat cu deșeul ei, de la momentul în care a fost generat până la predarea finală.</p>
+<p>&nbsp;</p>
+<p>Pentru o firmă care vrea să treacă liniștită prin controale, asta înseamnă fără riscuri la verificări, fără blocaje administrative, doar trasabilitate 100%.</p>
+<p>&nbsp;</p>
+<h5>Planifici o intervenție sau ai nevoie de suport în probleme de mediu? Trimite-ne un mesaj sau contactează echipa Rongo pentru o evaluare tehnică.</h5>
+<p>&nbsp;</p>
+<p>📞 0727 063 070</p>
+<p>📍 Cicârlău, Str. Principală nr. 58, Maramureș</p>
+<p>🌐 <a href="http://www.rongo.ro">www.rongo.ro</a></p>
+<p>&nbsp;</p>
+<p>The post <a href="https://infomm.ro/trasabilitate-100-pentru-deseurile-periculoase-nu-e-suficient-ca-lucrarea-sa-fie-bine-facuta-trebuie-si-documentata-cum-gestioneaza-rongo-intregul-flux-de-la-colectare-pana-la-inchiderea-dosarulu/">TRASABILITATE 100% PENTRU DEȘEURILE PERICULOASE | Nu e suficient ca lucrarea să fie bine făcută, trebuie și documentată. Cum gestionează Rongo întregul flux, de la colectare până la închiderea dosarului</a> appeared first on <a href="https://infomm.ro">infomm.ro</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://infomm.ro/trasabilitate-100-pentru-deseurile-periculoase-nu-e-suficient-ca-lucrarea-sa-fie-bine-facuta-trebuie-si-documentata-cum-gestioneaza-rongo-intregul-flux-de-la-colectare-pana-la-inchiderea-dosarulu/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>NOUTATE LA MERLIN AUTO &#124; Volkswagen Golf Prime cu noua motorizare 1.5 Hybrid, 130 CP și consum mixt declarat de 4,5 l/100 km, a ajuns la Baia Mare</title>
+		<link>https://infomm.ro/noutate-la-merlin-auto-volkswagen-golf-prime-cu-noua-motorizare-1-5-hybrid-130-cp-si-consum-mixt-declarat-de-45-l-100-km-a-ajuns-la-baia-mare/</link>
+					<comments>https://infomm.ro/noutate-la-merlin-auto-volkswagen-golf-prime-cu-noua-motorizare-1-5-hybrid-130-cp-si-consum-mixt-declarat-de-45-l-100-km-a-ajuns-la-baia-mare/#respond</comments>
+		
+		<dc:creator><![CDATA[A B.S.]]></dc:creator>
+		<pubDate>Sat, 12 Dec 2026 07:36:59 +0000</pubDate>
+				<category><![CDATA[Business]]></category>
+		<category><![CDATA[Cotidian]]></category>
+		<category><![CDATA[Diverse]]></category>
+		<category><![CDATA[Ultima oră]]></category>
+		<category><![CDATA[Baia Mare]]></category>
+		<category><![CDATA[consum redus]]></category>
+		<category><![CDATA[Golf 1.5 Hybrid]]></category>
+		<category><![CDATA[Golf Hybrid 130 CP]]></category>
+		<category><![CDATA[Golf Prime]]></category>
+		<category><![CDATA[mașini noi Baia Mare]]></category>
+		<category><![CDATA[Merlin Auto]]></category>
+		<category><![CDATA[ofertă Volkswagen]]></category>
+		<category><![CDATA[reprezentanță Volkswagen Maramureș]]></category>
+		<category><![CDATA[transmisie automată]]></category>
+		<category><![CDATA[Travel Assist]]></category>
+		<category><![CDATA[Volkswagen Baia Mare]]></category>
+		<category><![CDATA[Volkswagen Golf]]></category>
+		<category><![CDATA[Volkswagen Golf Hybrid]]></category>
+		<category><![CDATA[Volkswagen Merlin Auto Baia Mare]]></category>
+		<category><![CDATA[VW Golf]]></category>
+		<guid isPermaLink="false">https://infomm.ro/?p=11127</guid>
+
+					<description><![CDATA[<p>Ai un Golf pe lista de opțiuni? Acum ai un motiv în plus să-l iei în calcul: noua motorizare 1.5 Hybrid, cu 130 CP, transmisie automată și un consum mixt declarat de 4,5 l/100 km, conform WLTP. &#160; În configurația Prime, confortul se simte în lucrurile de care ai nevoie zilnic: volan și scaune față [&#8230;]</p>
+<p>The post <a href="https://infomm.ro/noutate-la-merlin-auto-volkswagen-golf-prime-cu-noua-motorizare-1-5-hybrid-130-cp-si-consum-mixt-declarat-de-45-l-100-km-a-ajuns-la-baia-mare/">NOUTATE LA MERLIN AUTO | Volkswagen Golf Prime cu noua motorizare 1.5 Hybrid, 130 CP și consum mixt declarat de 4,5 l/100 km, a ajuns la Baia Mare</a> appeared first on <a href="https://infomm.ro">infomm.ro</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Ai un Golf pe lista de opțiuni? Acum ai un motiv în plus să-l iei în calcul: noua motorizare 1.5 Hybrid, cu 130 CP, transmisie automată și un consum mixt declarat de 4,5 l/100 km, conform WLTP.</p>
+<p>&nbsp;</p>
+<p>În configurația Prime, confortul se simte în lucrurile de care ai nevoie zilnic: volan și scaune față încălzite în diminețile reci, transmisie automată în aglomerație și ACC cu Travel Assist pentru sprijin la drum lung.</p>
+<p>&nbsp;</p>
+<p>Această motorizare a ajuns la Volkswagen Merlin Auto Baia Mare. Poți merge să-l vezi de aproape, să te așezi la volan și să discuți cu echipa despre oferta completă. 🔑</p>
+<p>&nbsp;</p>
+<p>📍 Str. Dura nr. 1A, Baia Mare</p>
+<p>📞 0262 349 169</p>
+<p>🌐 <a href="http://www.merlinauto.ro">merlinauto.ro</a></p>
+<p>&nbsp;</p>
+<p>Consumul efectiv variază în funcție de condițiile de utilizare.</p>
+<p>The post <a href="https://infomm.ro/noutate-la-merlin-auto-volkswagen-golf-prime-cu-noua-motorizare-1-5-hybrid-130-cp-si-consum-mixt-declarat-de-45-l-100-km-a-ajuns-la-baia-mare/">NOUTATE LA MERLIN AUTO | Volkswagen Golf Prime cu noua motorizare 1.5 Hybrid, 130 CP și consum mixt declarat de 4,5 l/100 km, a ajuns la Baia Mare</a> appeared first on <a href="https://infomm.ro">infomm.ro</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://infomm.ro/noutate-la-merlin-auto-volkswagen-golf-prime-cu-noua-motorizare-1-5-hybrid-130-cp-si-consum-mixt-declarat-de-45-l-100-km-a-ajuns-la-baia-mare/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>DE POST, DAR CU GUST &#124; GHR RESTAURANT ARE ÎN FIECARE ZI PREPARATE FĂRĂ CARNE, GĂTITE CA ACASĂ &#124; Ciorbă de legume, iahnie de fasole, risotto cu ciuperci și alte opțiuni pentru masa de prânz în Baia Mare, în restaurant sau cu livrare</title>
+		<link>https://infomm.ro/de-post-dar-cu-gust-ghr-restaurant-are-in-fiecare-zi-preparate-fara-carne-gatite-ca-acasa-ciorba-de-legume-iahnie-de-fasole-risotto-cu-ciuperci-si-alte-optiuni-pentru-masa-de-pranz-in-baia-mar/</link>
+					<comments>https://infomm.ro/de-post-dar-cu-gust-ghr-restaurant-are-in-fiecare-zi-preparate-fara-carne-gatite-ca-acasa-ciorba-de-legume-iahnie-de-fasole-risotto-cu-ciuperci-si-alte-optiuni-pentru-masa-de-pranz-in-baia-mar/#respond</comments>
+		
+		<dc:creator><![CDATA[A B.S.]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 06:36:02 +0000</pubDate>
+				<category><![CDATA[Business]]></category>
+		<category><![CDATA[Cotidian]]></category>
+		<category><![CDATA[Diverse]]></category>
+		<category><![CDATA[Ultima oră]]></category>
+		<category><![CDATA[Baia Mare]]></category>
+		<category><![CDATA[Food Maramures]]></category>
+		<category><![CDATA[Ghitta]]></category>
+		<category><![CDATA[GHR]]></category>
+		<category><![CDATA[GHR Restaurant]]></category>
+		<category><![CDATA[Livrare Mancare Baia Mare]]></category>
+		<category><![CDATA[Mancare De Post Baia Mare]]></category>
+		<category><![CDATA[Mancare Fara Carne]]></category>
+		<category><![CDATA[Mancare Traditionala Baia Mare]]></category>
+		<category><![CDATA[Maramureș]]></category>
+		<category><![CDATA[Meniu De Post]]></category>
+		<category><![CDATA[Pranz Baia Mare]]></category>
+		<category><![CDATA[Preparate De Post]]></category>
+		<category><![CDATA[Restaurant Baia Mare]]></category>
+		<guid isPermaLink="false">https://infomm.ro/?p=11113</guid>
+
+					<description><![CDATA[<p>Pentru mulți băimăreni, perioadele de post vin cu aceeași întrebare: ce mănânci la prânz, mai ales când ești la birou sau nu ai timp să gătești? Un răspuns simplu vine de la GHR Restaurant, care are zilnic, pe lângă meniul zilei și celelalte preparate, și opțiuni de post, gătite ca acasă, fără carne, dar cu [&#8230;]</p>
+<p>The post <a href="https://infomm.ro/de-post-dar-cu-gust-ghr-restaurant-are-in-fiecare-zi-preparate-fara-carne-gatite-ca-acasa-ciorba-de-legume-iahnie-de-fasole-risotto-cu-ciuperci-si-alte-optiuni-pentru-masa-de-pranz-in-baia-mar/">DE POST, DAR CU GUST | GHR RESTAURANT ARE ÎN FIECARE ZI PREPARATE FĂRĂ CARNE, GĂTITE CA ACASĂ | Ciorbă de legume, iahnie de fasole, risotto cu ciuperci și alte opțiuni pentru masa de prânz în Baia Mare, în restaurant sau cu livrare</a> appeared first on <a href="https://infomm.ro">infomm.ro</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Pentru mulți băimăreni, perioadele de post vin cu aceeași întrebare: ce mănânci la prânz, mai ales când ești la birou sau nu ai timp să gătești? Un răspuns simplu vine de la GHR Restaurant, care are zilnic, pe lângă meniul zilei și celelalte preparate, și opțiuni de post, gătite ca acasă, fără carne, dar cu tot gustul.</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<h5>Ce poți alege?</h5>
+<p>&nbsp;</p>
+<p>Din imaginile și meniul prezentate de restaurant, lista cuprinde preparate tradiționale și câteva variante mai rafinate:</p>
+<p>&nbsp;</p>
+<h5>Supe și ciorbe</h5>
+<p>&nbsp;</p>
+<p>• Ciorbă de legume</p>
+<p>&nbsp;</p>
+<h5>Feluri principale</h5>
+<p>• Iahnie de fasole cu ceapă caramelizată</p>
+<p>• Mâncare de mazăre</p>
+<p>• Pilaf de orez cu legume</p>
+<p>• Risotto cu ciuperci</p>
+<p>• Chifteluțe marinate, cu piure de cartofi</p>
+<p>&nbsp;</p>
+<h5>Garnituri și accente</h5>
+<p>• Legume gratinate</p>
+<p>• Ciuperci sote</p>
+<p>&nbsp;</p>
+<p>Totul se aranjează în farfurie ca la masa de acasă: porții consistente, gust bun și ingrediente simple, alese cu grijă.</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<h5>Pentru masa de prânz, la birou sau acasă</h5>
+<p>&nbsp;</p>
+<p>Preparatele de post pot fi comandate pentru prânz, la fel ca meniul zilei. Aceeași bucătărie care gătește proaspăt în fiecare dimineață pentru clienții restaurantului, pentru nunți și botezuri și pentru sportivii de la CS Minaur Baia Mare înaintea deplasărilor stă în spatele fiecărui preparat, indiferent dacă are carne sau nu.</p>
+<p>&nbsp;</p>
+<p>Cine ține post, dar și cine vrea pur și simplu o masă mai ușoară, găsește aici o alegere pe măsură. Singurul lucru de făcut este un telefon.</p>
+<p>&nbsp;</p>
+<h5>Comenzi și detalii</h5>
+<p>&nbsp;</p>
+<p>📞 0732 340 717</p>
+<p>📍 Aleea Mocirei 1, Recea, lângă pasajul Văcarilor</p>
+<p>🕗 Luni–Vineri | 08:00–17:00</p>
+<p>&nbsp;</p>
+<p>📩 <a href="https://www.facebook.com/share/1H8x7S8tG9/" target="_blank" rel="noopener">facebook.com/ghr.restaurant</a></p>
+<p>📸 <a href="https://www.instagram.com/ghr.restaurant?cnvx=N2c4cm4zNGpna2pv" target="_blank" rel="noopener">instagram.com/ghr.restaurant</a></p>
+<p>&nbsp;</p>
+<p><img decoding="async" class="aligncenter size-medium wp-image-11115" src="https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970511119-1-240x300.jpg" alt="" width="240" height="300" srcset="https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970511119-1-240x300.jpg 240w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970511119-1-819x1024.jpg 819w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970511119-1-768x960.jpg 768w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970511119-1-150x188.jpg 150w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970511119-1-300x375.jpg 300w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970511119-1-696x870.jpg 696w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970511119-1-1068x1335.jpg 1068w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970511119-1.jpg 1080w" sizes="(max-width: 240px) 100vw, 240px" /> <img decoding="async" class="aligncenter size-medium wp-image-11116" src="https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970513761-240x300.jpg" alt="" width="240" height="300" srcset="https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970513761-240x300.jpg 240w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970513761-819x1024.jpg 819w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970513761-768x960.jpg 768w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970513761-150x188.jpg 150w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970513761-300x375.jpg 300w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970513761-696x870.jpg 696w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970513761-1068x1335.jpg 1068w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970513761.jpg 1080w" sizes="(max-width: 240px) 100vw, 240px" /> <img decoding="async" class="aligncenter size-medium wp-image-11117" src="https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970516737-240x300.jpg" alt="" width="240" height="300" srcset="https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970516737-240x300.jpg 240w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970516737-819x1024.jpg 819w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970516737-768x960.jpg 768w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970516737-150x188.jpg 150w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970516737-300x375.jpg 300w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970516737-696x870.jpg 696w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970516737-1068x1335.jpg 1068w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970516737.jpg 1080w" sizes="(max-width: 240px) 100vw, 240px" /> <img decoding="async" class="aligncenter size-medium wp-image-11118" src="https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970519909-240x300.jpg" alt="" width="240" height="300" srcset="https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970519909-240x300.jpg 240w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970519909-819x1024.jpg 819w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970519909-768x960.jpg 768w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970519909-150x188.jpg 150w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970519909-300x375.jpg 300w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970519909-696x870.jpg 696w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970519909-1068x1335.jpg 1068w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970519909.jpg 1080w" sizes="(max-width: 240px) 100vw, 240px" /> <img decoding="async" class="aligncenter size-medium wp-image-11119" src="https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970523084-240x300.jpg" alt="" width="240" height="300" srcset="https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970523084-240x300.jpg 240w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970523084-819x1024.jpg 819w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970523084-768x960.jpg 768w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970523084-150x188.jpg 150w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970523084-300x375.jpg 300w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970523084-696x870.jpg 696w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970523084-1068x1335.jpg 1068w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970523084.jpg 1080w" sizes="(max-width: 240px) 100vw, 240px" /> <img decoding="async" class="aligncenter size-medium wp-image-11120" src="https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970525675-240x300.jpg" alt="" width="240" height="300" srcset="https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970525675-240x300.jpg 240w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970525675-819x1024.jpg 819w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970525675-768x960.jpg 768w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970525675-150x188.jpg 150w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970525675-300x375.jpg 300w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970525675-696x870.jpg 696w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970525675-1068x1335.jpg 1068w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970525675.jpg 1080w" sizes="(max-width: 240px) 100vw, 240px" /> <img decoding="async" class="aligncenter size-medium wp-image-11121" src="https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970528742-240x300.jpg" alt="" width="240" height="300" srcset="https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970528742-240x300.jpg 240w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970528742-819x1024.jpg 819w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970528742-768x960.jpg 768w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970528742-150x188.jpg 150w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970528742-300x375.jpg 300w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970528742-696x870.jpg 696w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970528742-1068x1335.jpg 1068w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970528742.jpg 1080w" sizes="(max-width: 240px) 100vw, 240px" /> <img decoding="async" class="aligncenter size-medium wp-image-11122" src="https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970532224-240x300.jpg" alt="" width="240" height="300" srcset="https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970532224-240x300.jpg 240w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970532224-819x1024.jpg 819w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970532224-768x960.jpg 768w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970532224-150x188.jpg 150w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970532224-300x375.jpg 300w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970532224-696x870.jpg 696w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970532224-1068x1335.jpg 1068w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970532224.jpg 1080w" sizes="(max-width: 240px) 100vw, 240px" /> <img decoding="async" class="aligncenter size-medium wp-image-11123" src="https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970535801-240x300.jpg" alt="" width="240" height="300" srcset="https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970535801-240x300.jpg 240w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970535801-819x1024.jpg 819w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970535801-768x960.jpg 768w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970535801-150x188.jpg 150w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970535801-300x375.jpg 300w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970535801-696x870.jpg 696w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970535801-1068x1335.jpg 1068w, https://infomm.ro/wp-content/uploads/2026/12/FB_IMG_1796970535801.jpg 1080w" sizes="(max-width: 240px) 100vw, 240px" /></p>
+<p>The post <a href="https://infomm.ro/de-post-dar-cu-gust-ghr-restaurant-are-in-fiecare-zi-preparate-fara-carne-gatite-ca-acasa-ciorba-de-legume-iahnie-de-fasole-risotto-cu-ciuperci-si-alte-optiuni-pentru-masa-de-pranz-in-baia-mar/">DE POST, DAR CU GUST | GHR RESTAURANT ARE ÎN FIECARE ZI PREPARATE FĂRĂ CARNE, GĂTITE CA ACASĂ | Ciorbă de legume, iahnie de fasole, risotto cu ciuperci și alte opțiuni pentru masa de prânz în Baia Mare, în restaurant sau cu livrare</a> appeared first on <a href="https://infomm.ro">infomm.ro</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://infomm.ro/de-post-dar-cu-gust-ghr-restaurant-are-in-fiecare-zi-preparate-fara-carne-gatite-ca-acasa-ciorba-de-legume-iahnie-de-fasole-risotto-cu-ciuperci-si-alte-optiuni-pentru-masa-de-pranz-in-baia-mar/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>„Amenzile pentru ROBOR rămân în picioare: băncile trebuie să plătească!” Curtea de Apel București a respins cererile celor zece bănci de suspendare a sancțiunilor</title>
+		<link>https://infomm.ro/amenzile-pentru-robor-raman-in-picioare-bancile-trebuie-sa-plateasca-curtea-de-apel-bucuresti-a-respins-cererile-celor-zece-banci-de-suspendare-a-sanctiunilor/</link>
+					<comments>https://infomm.ro/amenzile-pentru-robor-raman-in-picioare-bancile-trebuie-sa-plateasca-curtea-de-apel-bucuresti-a-respins-cererile-celor-zece-banci-de-suspendare-a-sanctiunilor/#respond</comments>
+		
+		<dc:creator><![CDATA[A B.S.]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 06:14:59 +0000</pubDate>
+				<category><![CDATA[Politică]]></category>
+		<category><![CDATA[Ultima oră]]></category>
+		<category><![CDATA[amenzi bănci]]></category>
+		<category><![CDATA[bănci]]></category>
+		<category><![CDATA[credite bancare]]></category>
+		<category><![CDATA[Curtea de Apel București]]></category>
+		<category><![CDATA[Daniel Zamfir]]></category>
+		<category><![CDATA[despăgubiri bancare]]></category>
+		<category><![CDATA[Guvernul PSD 2019]]></category>
+		<category><![CDATA[IRCC]]></category>
+		<category><![CDATA[lege despăgubire]]></category>
+		<category><![CDATA[PSD]]></category>
+		<category><![CDATA[PSD Maramureș]]></category>
+		<category><![CDATA[robor]]></category>
+		<category><![CDATA[Senat]]></category>
+		<category><![CDATA[Sorin Vlașin]]></category>
+		<category><![CDATA[suspendarea sancțiunilor]]></category>
+		<guid isPermaLink="false">https://infomm.ro/?p=11110</guid>
+
+					<description><![CDATA[<p>Curtea de Apel București a respins toate cererile celor zece bănci de suspendare a sancțiunilor aplicate în dosarul ROBOR. Vestea a fost transmisă de senatorul PSD de Maramureș, Sorin Vlașin, care a precizat că decizia instanței nu este încă definitivă. &#160; „PSD a avut dreptate” &#160; Potrivit senatorului, hotărârea arată un lucru clar: PSD a [&#8230;]</p>
+<p>The post <a href="https://infomm.ro/amenzile-pentru-robor-raman-in-picioare-bancile-trebuie-sa-plateasca-curtea-de-apel-bucuresti-a-respins-cererile-celor-zece-banci-de-suspendare-a-sanctiunilor/">„Amenzile pentru ROBOR rămân în picioare: băncile trebuie să plătească!” Curtea de Apel București a respins cererile celor zece bănci de suspendare a sancțiunilor</a> appeared first on <a href="https://infomm.ro">infomm.ro</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Curtea de Apel București a respins toate cererile celor zece bănci de suspendare a sancțiunilor aplicate în dosarul ROBOR. Vestea a fost transmisă de senatorul PSD de Maramureș, Sorin Vlașin, care a precizat că decizia instanței nu este încă definitivă.</p>
+<p>&nbsp;</p>
+<h5 style="text-align: left;">„PSD a avut dreptate”</h5>
+<p>&nbsp;</p>
+<p>Potrivit senatorului, hotărârea arată un lucru clar: PSD a avut dreptate și a acționat corect atunci când a luat măsuri pentru a-i proteja pe românii cu credite la bănci. Vlașin a amintit că a susținut același lucru de-a lungul anilor. În 2019, a spus el, Guvernul PSD a introdus indicele IRCC pentru creditele noi ale populației, tocmai pentru ca oamenii să nu mai depindă de ROBOR.</p>
+<p>&nbsp;</p>
+<h5>Legea despăgubirii, „pasul următor firesc”</h5>
+<p>&nbsp;</p>
+<p>Senatorul a pus în legătură decizia instanței cu legea de despăgubire inițiată de Daniel Zamfir, alături de el și de alți colegi din PSD, și adoptată deja de Senat. Pentru Vlașin, această lege trebuie să fie pasul următor firesc: românii care au plătit rate mai mari din cauza ROBOR trebuie să își primească banii înapoi.</p>
+<p>&nbsp;</p>
+<p>El a încheiat cu un mesaj despre ce urmează: „Dreptatea pentru cetățeni să nu se oprească doar la amendarea băncilor.”</p>
+<p>&nbsp;</p>
+<p>The post <a href="https://infomm.ro/amenzile-pentru-robor-raman-in-picioare-bancile-trebuie-sa-plateasca-curtea-de-apel-bucuresti-a-respins-cererile-celor-zece-banci-de-suspendare-a-sanctiunilor/">„Amenzile pentru ROBOR rămân în picioare: băncile trebuie să plătească!” Curtea de Apel București a respins cererile celor zece bănci de suspendare a sancțiunilor</a> appeared first on <a href="https://infomm.ro">infomm.ro</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://infomm.ro/amenzile-pentru-robor-raman-in-picioare-bancile-trebuie-sa-plateasca-curtea-de-apel-bucuresti-a-respins-cererile-celor-zece-banci-de-suspendare-a-sanctiunilor/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>10 DECEMBRIE – ZIUA INTERNAȚIONALĂ A DREPTURILOR OMULUI &#124; Respectarea drepturilor fiecărei persoane – fundamentul unei societăți în care demnitatea, protecția și șansele egale contează</title>
+		<link>https://infomm.ro/10-decembrie-ziua-internationala-a-drepturilor-omului-respectarea-drepturilor-fiecarei-persoane-fundamentul-unei-societati-in-care-demnitatea-protectia-si-sansele-egale-conteaza/</link>
+					<comments>https://infomm.ro/10-decembrie-ziua-internationala-a-drepturilor-omului-respectarea-drepturilor-fiecarei-persoane-fundamentul-unei-societati-in-care-demnitatea-protectia-si-sansele-egale-conteaza/#respond</comments>
+		
+		<dc:creator><![CDATA[A B.S.]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 14:00:39 +0000</pubDate>
+				<category><![CDATA[Administrație]]></category>
+		<category><![CDATA[Ultima oră]]></category>
+		<category><![CDATA[DGASPC]]></category>
+		<category><![CDATA[Maramureș]]></category>
+		<category><![CDATA[Ziua Internațională a Drepturilor omului]]></category>
+		<guid isPermaLink="false">https://infomm.ro/?p=11136</guid>
+
+					<description><![CDATA[<p>Drepturile omului încep cu respectul față de fiecare persoană &#160; Ziua Internațională a Drepturilor Omului, marcată anual la 10 decembrie, reprezintă un prilej de a aduce în atenție valorile fundamentale care stau la baza unei societăți echitabile și incluzive: respectarea demnității umane, egalitatea în drepturi, libertatea, protecția și accesul fiecărei persoane la oportunități reale de [&#8230;]</p>
+<p>The post <a href="https://infomm.ro/10-decembrie-ziua-internationala-a-drepturilor-omului-respectarea-drepturilor-fiecarei-persoane-fundamentul-unei-societati-in-care-demnitatea-protectia-si-sansele-egale-conteaza/">10 DECEMBRIE – ZIUA INTERNAȚIONALĂ A DREPTURILOR OMULUI | Respectarea drepturilor fiecărei persoane – fundamentul unei societăți în care demnitatea, protecția și șansele egale contează</a> appeared first on <a href="https://infomm.ro">infomm.ro</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<h5>Drepturile omului încep cu respectul față de fiecare persoană</h5>
+<p>&nbsp;</p>
+<p>Ziua Internațională a Drepturilor Omului, marcată anual la 10 decembrie, reprezintă un prilej de a aduce în atenție valorile fundamentale care stau la baza unei societăți echitabile și incluzive: respectarea demnității umane, egalitatea în drepturi, libertatea, protecția și accesul fiecărei persoane la oportunități reale de dezvoltare și participare la viața comunității.</p>
+<p>&nbsp;</p>
+<h5>Din perspectiva asistenței sociale și a protecției copilului, respectarea acestor drepturi are o importanță deosebită, întrucât activitatea serviciilor sociale vizează în mod direct protejarea persoanelor aflate în situații de vulnerabilitate și asigurarea condițiilor necesare pentru o viață demnă și independentă.</h5>
+<p>&nbsp;</p>
+<p>În cazul copiilor, drepturile omului se concretizează în dreptul la o familie, la educație, sănătate, siguranță, ocrotire și dezvoltare armonioasă. Identificarea timpurie a situațiilor de risc, prevenirea separării copilului de familie, sprijinirea părinților și asigurarea măsurilor de protecție specială reprezintă componente esențiale ale demersurilor prin care este urmărită respectarea interesului superior al copilului.</p>
+<p>&nbsp;</p>
+<p>Pentru persoanele adulte cu dizabilități, respectarea drepturilor presupune acces la servicii adaptate nevoilor individuale, promovarea autonomiei personale, incluziune socială, accesibilitate și participare activă la viața comunității. Respectarea alegerilor personale și susținerea independenței reprezintă elemente importante în procesul de creștere a calității vieții și de integrare socială.</p>
+<p>&nbsp;</p>
+<h5>Totodată, persoanele și familiile aflate în dificultate au nevoie de sprijin specializat, consiliere, protecție și intervenții adecvate, astfel încât să poată depăși situațiile vulnerabile și să își recapete echilibrul și încrederea în propriile resurse.</h5>
+<p>&nbsp;</p>
+<p>Pentru Direcția Generală de Asistență Socială și Protecția Copilului Maramureș, respectarea drepturilor beneficiarilor se reflectă în activitatea de zi cu zi, prin serviciile oferite, măsurile de protecție și sprijinul acordat copiilor, familiilor și persoanelor adulte aflate în dificultate. Fiecare intervenție trebuie să aibă în vedere nevoile individuale, respectarea demnității umane, nediscriminarea și promovarea egalității de șanse.</p>
+<p>&nbsp;</p>
+<h5>O societate în care fiecare persoană este respectată, protejată și valorizată se construiește prin solidaritate și empatie, demonstrate zi de zi, prin fapte.</h5>
+<p>&nbsp;</p>
+<p>Pentru că fiecare om contează, iar respectarea demnității și drepturilor sale este responsabilitatea noastră, a tuturor!</p>
+<p>&nbsp;</p>
+<p>Compartimentul Comunicare DGASPC Maramureș</p>
+<p>The post <a href="https://infomm.ro/10-decembrie-ziua-internationala-a-drepturilor-omului-respectarea-drepturilor-fiecarei-persoane-fundamentul-unei-societati-in-care-demnitatea-protectia-si-sansele-egale-conteaza/">10 DECEMBRIE – ZIUA INTERNAȚIONALĂ A DREPTURILOR OMULUI | Respectarea drepturilor fiecărei persoane – fundamentul unei societăți în care demnitatea, protecția și șansele egale contează</a> appeared first on <a href="https://infomm.ro">infomm.ro</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://infomm.ro/10-decembrie-ziua-internationala-a-drepturilor-omului-respectarea-drepturilor-fiecarei-persoane-fundamentul-unei-societati-in-care-demnitatea-protectia-si-sansele-egale-conteaza/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+	</channel>
+</rss>
