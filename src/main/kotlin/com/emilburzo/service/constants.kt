@@ -70,9 +70,11 @@ val NEWS_RSS_URLS = setOf(
         source = "bunaziuamaramures.ro",
         url = "https://bunaziuamaramures.ro/feed/"
     ),
+    // its server caches the feed for 30 days, keyed by the whole URL: only a new query string gets a live copy
     NewsRssUrl(
         source = "maramuresonline.ro",
-        url = "https://maramuresonline.ro/feed/"
+        url = "https://maramuresonline.ro/feed/",
+        bypassCache = true
     ),
     NewsRssUrl(
         source = "infomm.ro",

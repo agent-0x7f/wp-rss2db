@@ -57,4 +57,12 @@ class FetchPagesTest {
         assertEquals("https://x.ro/feed/", pageUrl(feed, 1))
         assertEquals("https://x.ro/feed/?paged=3", pageUrl(feed, 3))
     }
+
+    @Test
+    fun `a feed behind a stale cache is asked for with a changing query string`() {
+        val feed = NewsRssUrl("x.ro", "https://x.ro/feed/", bypassCache = true)
+
+        assertEquals("https://x.ro/feed/?t=1797500000", pageUrl(feed, 1, now = 1797500000))
+        assertEquals("https://x.ro/feed/?paged=2&t=1797500000", pageUrl(feed, 2, now = 1797500000))
+    }
 }

@@ -15,5 +15,7 @@ data class News(
 
 data class NewsRssUrl(
     val source: String,
-    val url: String
+    val url: String,
+    /** Its server keeps serving an old copy of the feed: ask with a query string that changes every run. */
+    val bypassCache: Boolean = false
 )

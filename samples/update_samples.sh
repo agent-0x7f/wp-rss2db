@@ -12,7 +12,8 @@ grep -E '^\s*(source|url) = ' ../src/main/kotlin/com/emilburzo/service/constants
   | paste - - \
   | while read -r source url; do
       echo "$source"
-      if curl -sSfL -m 30 -A "$user_agent" -o "$source.tmp" "$url" && grep -q '<rss' "$source.tmp"; then
+      # a query string of its own gets past stale caches (maramuresonline.ro's lasts 30 days)
+      if curl -sSfL -m 30 -A "$user_agent" -o "$source.tmp" "$url?t=$(date +%s)" && grep -q '<rss' "$source.tmp"; then
         mv "$source.tmp" "$source.xml"
       else
         echo "  no feed at $url, sample not updated" >&2

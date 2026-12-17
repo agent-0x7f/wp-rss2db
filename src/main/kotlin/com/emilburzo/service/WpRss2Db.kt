@@ -72,8 +72,11 @@ internal suspend fun fetchPages(
     return news
 }
 
-/** WordPress feeds serve their older items at ?paged=2, 3, ... */
-internal fun pageUrl(newsRssUrl: NewsRssUrl, page: Int): String {
-    if (page == 1) return newsRssUrl.url
-    return newsRssUrl.url.toHttpUrl().newBuilder().addQueryParameter("paged", "$page").build().toString()
+/** WordPress feeds serve their older items at ?paged=2, 3, ...; [NewsRssUrl.bypassCache] adds a changing t=. */
+internal fun pageUrl(newsRssUrl: NewsRssUrl, page: Int, now: Long = System.currentTimeMillis() / 1000): String {
+    if (page == 1 && !newsRssUrl.bypassCache) return newsRssUrl.url
+    return newsRssUrl.url.toHttpUrl().newBuilder()
+        .apply { if (page > 1) addQueryParameter("paged", "$page") }
+        .apply { if (newsRssUrl.bypassCache) addQueryParameter("t", "$now") }
+        .build().toString()
 }
