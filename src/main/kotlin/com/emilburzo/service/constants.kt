@@ -6,97 +6,76 @@ package com.emilburzo.service
 val NEWS_RSS_URLS = setOf(
     NewsRssUrl(
         source = "emaramures.ro",
-        url = "https://www.emaramures.ro/feed/",
-        spamSeparator = "[…]"
+        url = "https://www.emaramures.ro/feed/"
     ),
     NewsRssUrl(
         source = "jurnalmm.ro",
-        url = "https://jurnalmm.ro/feed/",
-        spamSeparator = " Profită acum "
+        url = "https://jurnalmm.ro/feed/"
     ),
     NewsRssUrl(
         source = "vasiledale.ro",
-        url = "https://vasiledale.ro/feed/",
-        spamSeparator = "[…]"
+        url = "https://vasiledale.ro/feed/"
     ),
+    // ZiarMM moved to ziarmaramures.ro and this feed redirects there, so ziarmaramures.ro is this same source: don't
+    // add it as another one
     NewsRssUrl(
         source = "ziarmm.ro",
-        url = "https://ziarmm.ro/feed/",
-        spamSeparator = " The post "
+        url = "https://ziarmm.ro/feed/"
     ),
     NewsRssUrl(
         source = "actualmm.ro",
-        url = "https://www.actualmm.ro/feed/",
-        spamSeparator = " The post "
+        url = "https://www.actualmm.ro/feed/"
     ),
     NewsRssUrl(
         source = "directmm.ro",
-        url = "https://www.directmm.ro/feed/",
-        spamSeparator = "[…]"
+        url = "https://www.directmm.ro/feed/"
     ),
     NewsRssUrl(
         source = "2mnews.ro",
-        url = "https://2mnews.ro/feed/",
-        spamSeparator = "[…]"
+        url = "https://2mnews.ro/feed/"
     ),
     NewsRssUrl(
         source = "graiul.ro",
-        url = "https://graiul.ro/feed/",
-        spamSeparator = " Post-ul "
+        url = "https://graiul.ro/feed/"
     ),
     NewsRssUrl(
         source = "ziaruldemaramures.ro",
-        url = "https://ziaruldemaramures.ro/feed/",
-        spamSeparator = " The post "
+        url = "https://ziaruldemaramures.ro/feed/"
     ),
     NewsRssUrl(
         source = "24news.ro",
-        url = "https://24news.ro/feed/",
-        spamSeparator = "[…]"
+        url = "https://24news.ro/feed/"
     ),
     NewsRssUrl(
         source = "eziarultau.ro",
-        url = "https://eziarultau.ro/feed/",
-        spamSeparator = "[…]"
+        url = "https://eziarultau.ro/feed/"
     ),
     NewsRssUrl(
         source = "maramedia.ro",
-        url = "https://maramedia.ro/feed/",
-        spamSeparator = "[…]"
+        url = "https://maramedia.ro/feed/"
     ),
     NewsRssUrl(
         source = "baiamaretv.ro",
-        url = "https://baiamaretv.ro/feed/",
-        spamSeparator = "[…]"
+        url = "https://baiamaretv.ro/feed/"
     ),
     NewsRssUrl(
         source = "maramuresnonstop.ro",
-        url = "https://maramuresnonstop.ro/feed/",
-        spamSeparator = "[…]"
+        url = "https://maramuresnonstop.ro/feed/"
     ),
     NewsRssUrl(
         source = "sasaronline.ro",
-        url = "https://sasaronline.ro/feed/",
-        spamSeparator = "[…]"
+        url = "https://sasaronline.ro/feed/"
     ),
     NewsRssUrl(
         source = "bunaziuamaramures.ro",
-        url = "https://bunaziuamaramures.ro/feed/",
-        spamSeparator = "[…]"
-    ),
-    NewsRssUrl(
-        source = "ziarmaramures.ro",
-        url = "https://ziarmaramures.ro/feed/",
-        spamSeparator = "[…]"
+        url = "https://bunaziuamaramures.ro/feed/"
     ),
     NewsRssUrl(
         source = "maramuresonline.ro",
-        url = "https://maramuresonline.ro/feed/",
-        spamSeparator = "[…]"
+        url = "https://maramuresonline.ro/feed/"
     ),
     NewsRssUrl(
         source = "infomm.ro",
-        url = "https://infomm.ro/feed/",
-        spamSeparator = "[…]"
+        url = "https://infomm.ro/feed/"
     ),
 )

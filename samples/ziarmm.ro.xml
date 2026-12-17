@@ -9,316 +9,857 @@
 
 <channel>
 	<title>ZiarMM</title>
-	<atom:link href="https://ziarmm.ro/feed/" rel="self" type="application/rss+xml" />
-	<link>https://ziarmm.ro</link>
-	<description>Stiri Baia Mare, Maramures</description>
-	<lastBuildDate>Sat, 14 Dec 2019 09:59:29 +0200</lastBuildDate>
+	<atom:link href="https://ziarmaramures.ro/feed/" rel="self" type="application/rss+xml" />
+	<link>https://ziarmaramures.ro/</link>
+	<description>Știri, opinii și reportaje din Maramureș</description>
+	<lastBuildDate>Wed, 16 Dec 2026 21:25:23 +0000</lastBuildDate>
 	<language>ro-RO</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
 	<sy:updateFrequency>
 	1	</sy:updateFrequency>
-	<generator>https://wordpress.org/?v=5.3</generator>
+	
 
 <image>
-	<url>https://ziarmm.ro/wp-content/uploads/2017/10/cropped-sigla-z-pt-site-150x150.jpg</url>
+	<url>https://ziarmaramures.ro/wp-content/webpc-passthru.php?src=https://ziarmaramures.ro/wp-content/uploads/2026/03/cropped-ziarmm-32x32.png&amp;nocache=1</url>
 	<title>ZiarMM</title>
-	<link>https://ziarmm.ro</link>
+	<link>https://ziarmaramures.ro/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 	<item>
-		<title>APMGR cere marirea bugetului pentru medicamente</title>
-		<link>https://ziarmm.ro/apmgr-cere-marirea-bugetului-pentru-medicamente/</link>
-				<comments>https://ziarmm.ro/apmgr-cere-marirea-bugetului-pentru-medicamente/#respond</comments>
-				<pubDate>Sat, 14 Dec 2019 17:00:20 +0000</pubDate>
-		<dc:creator><![CDATA[anamaria]]></dc:creator>
-				<category><![CDATA[Actualitate]]></category>
-		<category><![CDATA[buget]]></category>
-		<category><![CDATA[marire]]></category>
-		<category><![CDATA[medicamente]]></category>
+		<title>DGASPC Maramureș: Copiii din centrele sociale au împodobit bradul de Crăciun</title>
+		<link>https://ziarmaramures.ro/dgaspc-activitati-craciun-pentru-copii/</link>
+					<comments>https://ziarmaramures.ro/dgaspc-activitati-craciun-pentru-copii/#respond</comments>
+		
+		<dc:creator><![CDATA[ZiarMM]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 12:10:00 +0000</pubDate>
+				<category><![CDATA[Maramureș]]></category>
+		<category><![CDATA[Social]]></category>
+		<category><![CDATA[activități de Crăciun]]></category>
+		<category><![CDATA[Casa de Tip Familial Griviței]]></category>
+		<category><![CDATA[DGASPC Maramureș]]></category>
+		<category><![CDATA[suciu de sus]]></category>
+		<guid isPermaLink="false">https://ziarmaramures.ro/?p=1255787</guid>
 
-		<guid isPermaLink="false">https://ziarmm.ro/?p=1128067</guid>
-				<description><![CDATA[<p><img width="300" height="180" src="https://ziarmm.ro/wp-content/uploads/2016/04/medicamente-2-1-300x180.jpg" class="attachment-medium size-medium wp-post-image" alt="" srcset="https://ziarmm.ro/wp-content/uploads/2016/04/medicamente-2-1-300x180.jpg 300w, https://ziarmm.ro/wp-content/uploads/2016/04/medicamente-2-1-600x360.jpg 600w, https://ziarmm.ro/wp-content/uploads/2016/04/medicamente-2-1.jpg 750w" sizes="(max-width: 300px) 100vw, 300px" /></p>
-<p>Asociatia Producatorilor de Medicamente Generice (APMGR) cere marirea bugetului pentru medicamente si eliminarea din calculul taxei clawback a valorii consumului tratamentelor din spitale, care reprezinta aproximativ la 8 &#8211; 9% trimestrial, scrie Agerpres. Potrivit unui comunicat de presa al APMGR transmis vineri, cele mai recente prognoze indica faptul ca taxa clawback ce va ajunge in ...</p>
-<p>The post <a rel="nofollow" href="https://ziarmm.ro/apmgr-cere-marirea-bugetului-pentru-medicamente/">APMGR cere marirea bugetului pentru medicamente</a> appeared first on <a rel="nofollow" href="https://ziarmm.ro">ZiarMM</a>.</p>
+					<description><![CDATA[<p>DGASPC Maramureș promovează activitățile de Crăciun pentru copii. De această dată, cei mici au participat la o activitate dedicată sărbătorilor de iarnă. Evenimentul a avut loc în Parcul de Agrement Suciu de Sus. La activitate au luat parte copiii din Casa de Tip Familial Griviței nr. 44 și Centrul de Primire în Regim de Urgență [&#8230;]</p>
+<p>Articolul <a href="https://ziarmaramures.ro/dgaspc-activitati-craciun-pentru-copii/">DGASPC Maramureș: Copiii din centrele sociale au împodobit bradul de Crăciun</a> apare prima dată în <a href="https://ziarmaramures.ro">ZiarMM</a>.</p>
 ]]></description>
-								<content:encoded><![CDATA[<p><img width="300" height="180" src="https://ziarmm.ro/wp-content/uploads/2016/04/medicamente-2-1-300x180.jpg" class="attachment-medium size-medium wp-post-image" alt="" srcset="https://ziarmm.ro/wp-content/uploads/2016/04/medicamente-2-1-300x180.jpg 300w, https://ziarmm.ro/wp-content/uploads/2016/04/medicamente-2-1-600x360.jpg 600w, https://ziarmm.ro/wp-content/uploads/2016/04/medicamente-2-1.jpg 750w" sizes="(max-width: 300px) 100vw, 300px" /></p><div class="pf-content"><p><img class="size-full wp-image-1069245 aligncenter" src="https://ziarmm.ro/wp-content/uploads/2016/04/medicamente-2-1.jpg" alt="" width="750" height="450" srcset="https://ziarmm.ro/wp-content/uploads/2016/04/medicamente-2-1.jpg 750w, https://ziarmm.ro/wp-content/uploads/2016/04/medicamente-2-1-300x180.jpg 300w, https://ziarmm.ro/wp-content/uploads/2016/04/medicamente-2-1-600x360.jpg 600w" sizes="(max-width: 750px) 100vw, 750px" />Asociatia Producatorilor de Medicamente Generice (APMGR) cere marirea bugetului pentru medicamente si eliminarea din calculul taxei clawback a valorii consumului tratamentelor din spitale, care reprezinta aproximativ la 8 &#8211; 9% trimestrial, scrie Agerpres.</p>
-<p>Potrivit unui comunicat de presa al APMGR transmis vineri, cele mai recente prognoze indica faptul ca taxa clawback ce va ajunge in trimestrul patru al acestui an la un nivel de 33 &#8211; 34%, &#8220;va adanci criza medicamentelor generice&#8221; si va &#8220;periclita&#8221; existenta companiilor care le produc.</p>
-<p>&#8220;Rezolvarea injustitiei taxei clawback, o masura cuprinsa in Programul de guvernare si considerata de actualul ministru al Sanatatii, domnul dr. Victor Costache, prioritatea zero, a fost exprimata in spatiul public de nenumarate ori, dar, din pacate, pana la acest moment, nu s-a luat nicio masura. Am subliniat in nenumarate randuri importanta implementarii urmatoarelor masuri ce trebuie aplicate din luna decembrie a anului in curs si anume: ajustarea cu inflatia a bugetului de medicamente, adica 4,63%, conform INS, mai exact 75 milioane lei pe trimestru; eliminarea din calculul taxei clawback a valorii consumului de medicamente din spitale, aproximativ la 8 &#8211; 9% din consumul trimestrial total&#8221;, afirma producatorii de medicamente generice.</p>
-<p>APMGR afirma ca Ministerul Sanatatii decide compensarea unor molecule inovative &#8220;scumpe&#8221;, conform proiectului de modificare si completare a anexei HG 720/2008 aflat in dezbatere publica, cu un impact de aproximativ 156 de milioane lei pe an, fara alocarea unui buget suplimentar.</p>
-<p>&#8220;Intelegem si sustinem necesitatea introducerii de noi molecule inovative si de a asigura accesul pacientilor la tratamente inovatoare, dar consideram ca autoritatile trebuie sa asigure sursele de finantare pentru acestea si sa nu lase aceasta responsabilitate pe umerii industriei. De fapt, este o cerinta legala ce trebuie respectata. (&#8230;) Taxa clawback impreuna cu politica celui mai mic pret sunt o bariera in calea accesului pacientilor la medicamentele generice, fapt ce a generat retragerea din piata a peste 2.500 de medicamente generice, dar si o bariera in calea atragerii de noi investitori straini&#8221;, se arata in comunicat.</p>
-</div><div class="swp-content-locator"></div><p>The post <a rel="nofollow" href="https://ziarmm.ro/apmgr-cere-marirea-bugetului-pentru-medicamente/">APMGR cere marirea bugetului pentru medicamente</a> appeared first on <a rel="nofollow" href="https://ziarmm.ro">ZiarMM</a>.</p>
-]]></content:encoded>
-							<wfw:commentRss>https://ziarmm.ro/apmgr-cere-marirea-bugetului-pentru-medicamente/feed/</wfw:commentRss>
-		<slash:comments>0</slash:comments>
-							</item>
-		<item>
-		<title>Metroul din Moscova va incepe sa pregateasca si femei pentru postul de conductor</title>
-		<link>https://ziarmm.ro/metroul-din-moscova-va-incepe-sa-pregateasca-si-femei-pentru-postul-de-conductor/</link>
-				<comments>https://ziarmm.ro/metroul-din-moscova-va-incepe-sa-pregateasca-si-femei-pentru-postul-de-conductor/#respond</comments>
-				<pubDate>Sat, 14 Dec 2019 16:00:35 +0000</pubDate>
-		<dc:creator><![CDATA[anamaria]]></dc:creator>
-				<category><![CDATA[Externe]]></category>
-		<category><![CDATA[angajari]]></category>
-		<category><![CDATA[femei]]></category>
-		<category><![CDATA[metrou]]></category>
-		<category><![CDATA[moscova]]></category>
+										<content:encoded><![CDATA[
+<p><a href="https://www.dgaspcmm.ro/">DGASPC Maramureș</a> promovează activitățile de Crăciun pentru copii. De această dată, cei mici au participat la o activitate dedicată sărbătorilor de iarnă. Evenimentul a avut loc în Parcul de Agrement Suciu de Sus.</p>
 
-		<guid isPermaLink="false">https://ziarmm.ro/?p=1128064</guid>
-				<description><![CDATA[<p><img width="300" height="187" src="https://ziarmm.ro/wp-content/uploads/2019/12/metrou-moscova-300x187.jpg" class="attachment-medium size-medium wp-post-image" alt="" srcset="https://ziarmm.ro/wp-content/uploads/2019/12/metrou-moscova-300x187.jpg 300w, https://ziarmm.ro/wp-content/uploads/2019/12/metrou-moscova-768x480.jpg 768w, https://ziarmm.ro/wp-content/uploads/2019/12/metrou-moscova-e1576261659493.jpg 750w" sizes="(max-width: 300px) 100vw, 300px" /></p>
-<p>Reteaua de metrou din Moscova va incepe anul viitor sa pregateasca si femei pentru postul de conductor de metrou, acestea urmand sa revina la comanda garniturilor de metrou pentru prima data de la sfarsitul celui de-al doilea razboi mondial, transmite AFP. &#8220;Primul grup de femei care se vor pregati pentru postul de conductor de metrou ...</p>
-<p>The post <a rel="nofollow" href="https://ziarmm.ro/metroul-din-moscova-va-incepe-sa-pregateasca-si-femei-pentru-postul-de-conductor/">Metroul din Moscova va incepe sa pregateasca si femei pentru postul de conductor</a> appeared first on <a rel="nofollow" href="https://ziarmm.ro">ZiarMM</a>.</p>
-]]></description>
-								<content:encoded><![CDATA[<p><img width="300" height="187" src="https://ziarmm.ro/wp-content/uploads/2019/12/metrou-moscova-300x187.jpg" class="attachment-medium size-medium wp-post-image" alt="" srcset="https://ziarmm.ro/wp-content/uploads/2019/12/metrou-moscova-300x187.jpg 300w, https://ziarmm.ro/wp-content/uploads/2019/12/metrou-moscova-768x480.jpg 768w, https://ziarmm.ro/wp-content/uploads/2019/12/metrou-moscova-e1576261659493.jpg 750w" sizes="(max-width: 300px) 100vw, 300px" /></p><div class="pf-content"><p><img class="size-full wp-image-1128065 aligncenter" src="https://ziarmm.ro/wp-content/uploads/2019/12/metrou-moscova-e1576261659493.jpg" alt="" width="750" height="469" />Reteaua de metrou din Moscova va incepe anul viitor sa pregateasca si femei pentru postul de conductor de metrou, acestea urmand sa revina la comanda garniturilor de metrou pentru prima data de la sfarsitul celui de-al doilea razboi mondial, transmite AFP.</p>
-<p>&#8220;Primul grup de femei care se vor pregati pentru postul de conductor de metrou a fost format&#8221;, a anuntat vineri Primaria capitalei Rusiei intr-un comunicat, precizand ca in luna februarie a anului urmator vor incepe si cursurile de pregatire, scrie Agerpres.</p>
-<p>In Rusia doar barbatii puteau fi conductori de metrou deoarece aceasta profesie a fost mult timp inclusa de autoritati pe lista ocupatiilor daunatoare pentru sanatatea femeilor. Insa aceasta justificare a fost considerata drept una ipocrita deoarece la metroul din Moscova lucreaza numeroase femei in pozitii de casier si tehnician de suprafata, cu salarii mult mai mici decat cele ale conductorilor de metrou.</p>
-<p>In luna septembrie a acestui an, Ministerul Muncii din Rusia a anuntat ca a revizuit lista de ocupatii interzise femeilor, care a fost redusa de la 456 pana la aproximativ 100, iar revizuirea ar urma sa se aplice incepand din 2021. Actuala lista a profesiilor rezervata exclusiv barbatilor dateaza din 2000 si interzice femeilor sa exercite orice meserie care implica ridicarea de obiecte grele dar si sa conduca un autobuz, sa fie marinar, parasutist sau mecanic auto.</p>
-<p>In comunicatul de presa al primariei Moscovei se subliniaza ca femeile au ocupat pozitii de conductor de metrou in timpul celui de-al doilea razboi mondial, cand ele au preluat multe din ocupatiile traditionale ale barbatilor. Avand in vedere ca durata cursurilor de pregatire este de un an, abia in 2021 metroul din Moscova va avea primele femei conductor de metrou.</p>
-</div><div class="swp-content-locator"></div><p>The post <a rel="nofollow" href="https://ziarmm.ro/metroul-din-moscova-va-incepe-sa-pregateasca-si-femei-pentru-postul-de-conductor/">Metroul din Moscova va incepe sa pregateasca si femei pentru postul de conductor</a> appeared first on <a rel="nofollow" href="https://ziarmm.ro">ZiarMM</a>.</p>
-]]></content:encoded>
-							<wfw:commentRss>https://ziarmm.ro/metroul-din-moscova-va-incepe-sa-pregateasca-si-femei-pentru-postul-de-conductor/feed/</wfw:commentRss>
-		<slash:comments>0</slash:comments>
-							</item>
-		<item>
-		<title>200.000 de lei alocati pentru premierea elitelor sportive ale Maramuresului</title>
-		<link>https://ziarmm.ro/200-000-de-lei-alocati-pentru-premierea-elitelor-sportive-ale-maramuresului/</link>
-				<comments>https://ziarmm.ro/200-000-de-lei-alocati-pentru-premierea-elitelor-sportive-ale-maramuresului/#respond</comments>
-				<pubDate>Sat, 14 Dec 2019 13:00:56 +0000</pubDate>
-		<dc:creator><![CDATA[anamaria]]></dc:creator>
-				<category><![CDATA[Important]]></category>
-		<category><![CDATA[bani]]></category>
-		<category><![CDATA[cj maramures]]></category>
-		<category><![CDATA[elite]]></category>
-		<category><![CDATA[maramures]]></category>
-		<category><![CDATA[premiate]]></category>
-		<category><![CDATA[sportive]]></category>
 
-		<guid isPermaLink="false">https://ziarmm.ro/?p=1128039</guid>
-				<description><![CDATA[<p><img width="300" height="158" src="https://ziarmm.ro/wp-content/uploads/2019/12/sedinta13-300x158.png" class="attachment-medium size-medium wp-post-image" alt="" srcset="https://ziarmm.ro/wp-content/uploads/2019/12/sedinta13-300x158.png 300w, https://ziarmm.ro/wp-content/uploads/2019/12/sedinta13-1024x541.png 1024w, https://ziarmm.ro/wp-content/uploads/2019/12/sedinta13-768x406.png 768w, https://ziarmm.ro/wp-content/uploads/2019/12/sedinta13-1536x811.png 1536w, https://ziarmm.ro/wp-content/uploads/2019/12/sedinta13-e1576239900229.png 750w" sizes="(max-width: 300px) 100vw, 300px" /></p>
-<p>Respectand traditia fiecarui final de an, Consiliul Judetean Maramures va premia si in 2019 sportivii de elita ai judetului, acordand pentru performantele acestora, dar si pentru munca depusa de antrenori, suma totala de 200.000 de lei. Proiectul de hotarare si sumele, care vor fi acordate, au fost discutate in cadrul Comisiei pentru Turism, Tineret si ...</p>
-<p>The post <a rel="nofollow" href="https://ziarmm.ro/200-000-de-lei-alocati-pentru-premierea-elitelor-sportive-ale-maramuresului/">200.000 de lei alocati pentru premierea elitelor sportive ale Maramuresului</a> appeared first on <a rel="nofollow" href="https://ziarmm.ro">ZiarMM</a>.</p>
-]]></description>
-								<content:encoded><![CDATA[<p><img width="300" height="158" src="https://ziarmm.ro/wp-content/uploads/2019/12/sedinta13-300x158.png" class="attachment-medium size-medium wp-post-image" alt="" srcset="https://ziarmm.ro/wp-content/uploads/2019/12/sedinta13-300x158.png 300w, https://ziarmm.ro/wp-content/uploads/2019/12/sedinta13-1024x541.png 1024w, https://ziarmm.ro/wp-content/uploads/2019/12/sedinta13-768x406.png 768w, https://ziarmm.ro/wp-content/uploads/2019/12/sedinta13-1536x811.png 1536w, https://ziarmm.ro/wp-content/uploads/2019/12/sedinta13-e1576239900229.png 750w" sizes="(max-width: 300px) 100vw, 300px" /></p><div class="pf-content"><p><img class="size-full wp-image-1128040 aligncenter" src="https://ziarmm.ro/wp-content/uploads/2019/12/sedinta13-e1576239900229.png" alt="" width="750" height="396" />Respectand traditia fiecarui final de an, Consiliul Judetean Maramures va premia si in 2019 sportivii de elita ai judetului, acordand pentru performantele acestora, dar si pentru munca depusa de antrenori, suma totala de 200.000 de lei. Proiectul de hotarare si sumele, care vor fi acordate, au fost discutate in cadrul Comisiei pentru Turism, Tineret si Sport.</p>
-<p>In cadrul sedintei extraordinare a Consiliului Judetean, care s-a desfasurata joi, 12 decembrie 2019, plenul a aprobat proiectul de hotarare privind recompensarea elitelor sportului maramuresean.</p>
-<p>&#8220;Daca in anul 2016, Consiliul Judetean Maramures a alocat 50.000 de lei pentru premierea sportivilor, in anul 2019 suma este de patru ori mai mare, respectiv am aprobat, in sedinta plenului, sa acordam premii in valoarea de 200.000 de lei. Si desi suntem constienti de faptul ca aceste sume nu exprima valoarea reala a sportivilor, an de an, Consiliul Judetean face acest efort financiar care speram sa fie dus mai departe de cei care vin in urma noastra. Noi, cei care facem parte din acest Consiliu Judetean, ne-am dovedit a fi cu adevarat un partener onest al sportivilor din Maramures, atat al celor care au excelat in diverse ramuri ale sportului, cat si al celor care se afla inca la inceput de drum”, a unul din reprezentantii administratiei judetene.</p>
-<p><strong>ZiarMM.ro</strong></p>
-</div><div class="swp-content-locator"></div><p>The post <a rel="nofollow" href="https://ziarmm.ro/200-000-de-lei-alocati-pentru-premierea-elitelor-sportive-ale-maramuresului/">200.000 de lei alocati pentru premierea elitelor sportive ale Maramuresului</a> appeared first on <a rel="nofollow" href="https://ziarmm.ro">ZiarMM</a>.</p>
+
+<p>La activitate au luat parte copiii din Casa de Tip Familial Griviței nr. 44 și Centrul de Primire în Regim de Urgență Baia Mare. Aceștia au participat la împodobirea brăduților de Crăciun.</p>
+
+
+
+<h2 class="wp-block-heading">Activitate de Crăciun pentru copiii din centrele sociale</h2>
+
+
+
+<p>Evenimentul le-a oferit copiilor ocazia de a socializa și de a colabora. Totodată, aceștia au participat la o activitate prin care au descoperit bucuria păstrării tradițiilor de iarnă.</p>
+
+
+
+<p>Astfel de întâlniri contribuie la integrarea copiilor în comunitate. Ele le oferă experiențe noi și posibilitatea de a lega prietenii. În același timp, momentele petrecute împreună pot deveni amintiri frumoase, mai ales în perioada sărbătorilor.</p>
+
+
+
+<h2 class="wp-block-heading">Momente speciale în pragul sărbătorilor</h2>
+
+
+
+<p>Reprezentanții DGASPC Maramureș au mulțumit organizatorilor pentru oportunitatea oferită copiilor. Participarea la astfel de activități le permite celor mici să se bucure de atmosfera sărbătorilor și de timpul petrecut împreună.</p>
+
+
+
+<p style="font-size:23px"><strong>ZiarMM</strong></p>
+
+
+
+<p>Vezi și <a href="https://ziarmaramures.ro/etichete/dgaspc-maramures-2/">alte activități și proiecte ale DGASPC Maramureș</a>.</p>
+
+
+
+<p></p>
+<p>Articolul <a href="https://ziarmaramures.ro/dgaspc-activitati-craciun-pentru-copii/">DGASPC Maramureș: Copiii din centrele sociale au împodobit bradul de Crăciun</a> apare prima dată în <a href="https://ziarmaramures.ro">ZiarMM</a>.</p>
 ]]></content:encoded>
-							<wfw:commentRss>https://ziarmm.ro/200-000-de-lei-alocati-pentru-premierea-elitelor-sportive-ale-maramuresului/feed/</wfw:commentRss>
-		<slash:comments>0</slash:comments>
-							</item>
+					
+					<wfw:commentRss>https://ziarmaramures.ro/dgaspc-activitati-craciun-pentru-copii/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content xmlns:media="http://search.yahoo.com/mrss/" medium="image" type="image/jpeg" url="https://ziarmaramures.ro/wp-content/webpc-passthru.php?src=https://ziarmaramures.ro/wp-content/uploads/2026/12/dgaspc-activitati-craciun-pentru-copii.jpg&amp;nocache=1" width="1407" height="938" />	</item>
 		<item>
-		<title>Contrabanda cu tigari la Valea Viseului. Tigarile au fost descoperite in apropierea frontierei de stat</title>
-		<link>https://ziarmm.ro/contrabanda-cu-tigari-la-valea-viseului-tigarile-au-fost-descoperite-in-apropierea-frontierei-de-stat/</link>
-				<comments>https://ziarmm.ro/contrabanda-cu-tigari-la-valea-viseului-tigarile-au-fost-descoperite-in-apropierea-frontierei-de-stat/#respond</comments>
-				<pubDate>Sat, 14 Dec 2019 12:00:15 +0000</pubDate>
-		<dc:creator><![CDATA[anamaria]]></dc:creator>
+		<title>ACS Fotbal Feminin Baia Mare, calificare în grupele Cupei României după 5-1 cu Gherla</title>
+		<link>https://ziarmaramures.ro/acs-fotbal-feminin-baia-mare-calificare-in-grupele-cupei-romaniei-dupa-5-1-cu-gherla/</link>
+					<comments>https://ziarmaramures.ro/acs-fotbal-feminin-baia-mare-calificare-in-grupele-cupei-romaniei-dupa-5-1-cu-gherla/#respond</comments>
+		
+		<dc:creator><![CDATA[ZiarMM]]></dc:creator>
+		<pubDate>Sun, 29 Nov 2026 16:25:31 +0000</pubDate>
+				<category><![CDATA[Fotbal]]></category>
+		<category><![CDATA[Maramureș]]></category>
+		<category><![CDATA[Sport]]></category>
+		<category><![CDATA[ACS Fotbal Feminin Baia Mare]]></category>
+		<category><![CDATA[Atletic Olimpia Gherla]]></category>
+		<category><![CDATA[calificare în grupele Cupei României]]></category>
+		<category><![CDATA[fotbal feminin Maramureș]]></category>
+		<category><![CDATA[Liga a II-a feminină]]></category>
+		<category><![CDATA[sport Maramureș]]></category>
+		<guid isPermaLink="false">https://ziarmaramures.ro/?p=1255780</guid>
+
+					<description><![CDATA[<p>ACS Fotbal Feminin Baia Mare a obținut o victorie importantă în Turul 3 al Cupei României la fotbal feminin. Băimărencele au învins duminică, 29 noiembrie 2026, formația Atletic Olimpia Gherla, cu scorul de 5-1 (2-1). Rezultatul le asigură, în premieră, calificarea în faza grupelor competiției. Partida s-a disputat pe terenul sintetic al Liceului „Aurel Vlaicu” [&#8230;]</p>
+<p>Articolul <a href="https://ziarmaramures.ro/acs-fotbal-feminin-baia-mare-calificare-in-grupele-cupei-romaniei-dupa-5-1-cu-gherla/">ACS Fotbal Feminin Baia Mare, calificare în grupele Cupei României după 5-1 cu Gherla</a> apare prima dată în <a href="https://ziarmaramures.ro">ZiarMM</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p>ACS Fotbal Feminin Baia Mare a obținut o victorie importantă în Turul 3 al <a href="https://www.frf.ro/recomandate/s-au-aprobat-formatele-competitionale-si-regulamentele-competitiilor-de-junioare-cupa-romaniei-feminin-pentru-sezonul-26-27/?utm_source=chatgpt.com">Cupei României la fotbal feminin</a>. Băimărencele au învins duminică, 29 noiembrie 2026, formația Atletic Olimpia Gherla, cu scorul de 5-1 (2-1). Rezultatul le asigură, în premieră, calificarea în faza grupelor competiției.</p>
+
+
+
+<p>Partida s-a disputat pe terenul sintetic al Liceului „Aurel Vlaicu” din Baia Mare. Cele două echipe, care se cunosc bine din campionat, au oferit un meci cu șase goluri și momente interesante de joc.</p>
+
+
+
+<h2 class="wp-block-heading">Băimărencele au făcut diferența după pauză</h2>
+
+
+
+<p>Prima repriză a fost echilibrată. Oaspetele de la Atletic Olimpia Gherla au oferit o replică bună, însă gazdele au reușit să intre la vestiare în avantaj. La pauză, tabela indica scorul de 2-1.</p>
+
+
+
+<p>După reluarea jocului, formația pregătită de Robert Mezei a fost mult mai eficientă în fața porții. ACS Fotbal Feminin Baia Mare a mai înscris de trei ori și nu a primit niciun gol în repriza secundă.</p>
+
+
+
+<p>Astfel, scorul final a fost 5-1. Victoria a adus echipei băimărene o calificare în premieră în grupele Cupei României.</p>
+
+
+
+<h2 class="wp-block-heading">Un rezultat important pentru fotbalul feminin din Baia Mare</h2>
+
+
+
+<p>Succesul reprezintă un moment important pentru formația care evoluează în Liga a II-a. Calificarea în faza grupelor confirmă progresul echipei și rezultatele muncii depuse de jucătoare pe parcursul sezonului.</p>
+
+
+
+<p>Băimărencele au reușit să treacă de un adversar cunoscut și să își atingă un obiectiv important într-o competiție eliminatorie. Performanța aduce totodată o nouă reprezentare a fotbalului feminin din Maramureș la nivelul următoarei faze a Cupei României.</p>
+
+
+
+<h2 class="wp-block-heading">Lotul echipei ACS Fotbal Feminin Baia Mare</h2>
+
+
+
+<p>Pentru partida cu Atletic Olimpia Gherla, antrenorul Robert Mezei a trimis în teren următoarea formulă de start:</p>
+
+
+
+<p>Larisa Boja – Diana Tóth, Patricia Span, Teodora Cristurean, Iulia Pop, Daniela Buftea (căpitan), Bianca Marița, Vivien Tóth, Andreea Gulin, Camelia Călugăr și Serena Bozga.</p>
+
+
+
+<p>Rezerve: Elena Safta, Cristina Budăcan, Szilvia Chirilă, Maura Zoica, Roxana Ardelean, Cristina Maroșan și Raluca Ursache.</p>
+
+
+
+<p>Partida a fost condusă de o brigadă de arbitri din Sălaj. La centru s-a aflat Krisztina Szabó, asistată de Adrian-Ioan Iancău și Alexandru Turian.</p>
+
+
+
+<p>Victoria cu 5-1 deschide un nou capitol pentru ACS Fotbal Feminin Baia Mare. Echipa ajunge pentru prima dată în grupele Cupei României și continuă să reprezinte fotbalul feminin băimărean în competițiile naționale.</p>
+
+
+
+<p style="font-size:23px"><strong>ZiarMM</strong></p>
+
+
+
+<p>Vezi și alte <a href="https://ziarmaramures.ro/categorie/sport/">articole din categoria Sport</a>.</p>
+
+
+
+<p></p>
+<p>Articolul <a href="https://ziarmaramures.ro/acs-fotbal-feminin-baia-mare-calificare-in-grupele-cupei-romaniei-dupa-5-1-cu-gherla/">ACS Fotbal Feminin Baia Mare, calificare în grupele Cupei României după 5-1 cu Gherla</a> apare prima dată în <a href="https://ziarmaramures.ro">ZiarMM</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://ziarmaramures.ro/acs-fotbal-feminin-baia-mare-calificare-in-grupele-cupei-romaniei-dupa-5-1-cu-gherla/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content xmlns:media="http://search.yahoo.com/mrss/" medium="image" type="image/jpeg" url="https://ziarmaramures.ro/wp-content/webpc-passthru.php?src=https://ziarmaramures.ro/wp-content/uploads/2026/11/acs-fotbal-feminin-baia-mare-cupa-romaniei.jpeg&amp;nocache=1" width="1600" height="1200" />	</item>
+		<item>
+		<title>DGASPC Maramureș promovează prevenirea consumului de alcool și droguri în rândul tinerilor</title>
+		<link>https://ziarmaramures.ro/dgaspc-maramures-prevenirea-consumului-alcool-droguri/</link>
+					<comments>https://ziarmaramures.ro/dgaspc-maramures-prevenirea-consumului-alcool-droguri/#respond</comments>
+		
+		<dc:creator><![CDATA[ZiarMM]]></dc:creator>
+		<pubDate>Sat, 28 Nov 2026 08:25:00 +0000</pubDate>
+				<category><![CDATA[Maramureș]]></category>
+		<category><![CDATA[Social]]></category>
+		<category><![CDATA[DGASPC Maramureș]]></category>
+		<category><![CDATA[educație pentru sănătate]]></category>
+		<category><![CDATA[prevenirea consumului de alcool]]></category>
+		<category><![CDATA[tineri]]></category>
+		<guid isPermaLink="false">https://ziarmaramures.ro/?p=1255784</guid>
+
+					<description><![CDATA[<p>Prevenirea consumului de alcool și droguri este una dintre direcțiile importante de educare și protejare a tinerilor. DGASPC Maramureș aduce în atenție riscurile asociate consumului de substanțe nocive și importanța adoptării unui stil de viață sănătos. Alcoolul și drogurile pot afecta sănătatea fizică și mintală, capacitatea de concentrare și echilibrul emoțional. De asemenea, consumul acestora [&#8230;]</p>
+<p>Articolul <a href="https://ziarmaramures.ro/dgaspc-maramures-prevenirea-consumului-alcool-droguri/">DGASPC Maramureș promovează prevenirea consumului de alcool și droguri în rândul tinerilor</a> apare prima dată în <a href="https://ziarmaramures.ro">ZiarMM</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p>Prevenirea consumului de alcool și droguri este una dintre direcțiile importante de educare și protejare a tinerilor. <a href="https://www.dgaspcmm.ro/">DGASPC Maramureș</a> aduce în atenție riscurile asociate consumului de substanțe nocive și importanța adoptării unui stil de viață sănătos.</p>
+
+
+
+<p>Alcoolul și drogurile pot afecta sănătatea fizică și mintală, capacitatea de concentrare și echilibrul emoțional. De asemenea, consumul acestora poate avea consecințe asupra relațiilor personale și poate conduce la comportamente riscante.</p>
+
+
+
+<h2 class="wp-block-heading">Activitate de prevenție la Sighetu Marmației</h2>
+
+
+
+<p>Aceste aspecte au fost discutate în cadrul activității „Prevenirea consumului de alcool și droguri în rândul tinerilor”, propusă de Gabriela Rosuș, reprezentantă a Asociației GREAT TEAM IMPACT din Sighetu Marmației.</p>
+
+
+
+<p>La întâlnire au participat copii și tineri cu măsură de protecție specială din cadrul Complexului de Servicii Sighetu Marmației. Discuțiile au vizat conștientizarea riscurilor asociate consumului de alcool și droguri, precum și importanța luării unor decizii responsabile.</p>
+
+
+
+<h2 class="wp-block-heading">Alternative sănătoase și alegeri responsabile</h2>
+
+
+
+<p>Sportul, activitățile recreative, hobby-urile și relațiile autentice sunt alternative prin care tinerii își pot petrece timpul liber într-un mod constructiv, fără a apela la substanțe nocive.</p>
+
+
+
+<p>DGASPC Maramureș mulțumește Gabrielei Rosuș pentru implicare și informațiile oferite, subliniind importanța parteneriatelor care contribuie la educația pentru sănătate și prevenirea comportamentelor de risc în rândul tinerilor.</p>
+
+
+
+<p style="font-size:23px"><strong>ZiarMM</strong></p>
+
+
+
+<p>Vezi alte <a href="https://ziarmaramures.ro/etichete/dgaspc-maramures-2/">articole de la DGASPC</a>.</p>
+<p>Articolul <a href="https://ziarmaramures.ro/dgaspc-maramures-prevenirea-consumului-alcool-droguri/">DGASPC Maramureș promovează prevenirea consumului de alcool și droguri în rândul tinerilor</a> apare prima dată în <a href="https://ziarmaramures.ro">ZiarMM</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://ziarmaramures.ro/dgaspc-maramures-prevenirea-consumului-alcool-droguri/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content xmlns:media="http://search.yahoo.com/mrss/" medium="image" type="image/jpeg" url="https://ziarmaramures.ro/wp-content/webpc-passthru.php?src=https://ziarmaramures.ro/wp-content/uploads/2026/12/prevenirea-consumului-alcool-droguri-dgaspc-maramures.jpg&amp;nocache=1" width="2048" height="2048" />	</item>
+		<item>
+		<title>Gadgetul de pe încheietură care a înlocuit o duzină de obiecte</title>
+		<link>https://ziarmaramures.ro/comparatie-smartwatch-huawei-samsung/</link>
+					<comments>https://ziarmaramures.ro/comparatie-smartwatch-huawei-samsung/#respond</comments>
+		
+		<dc:creator><![CDATA[ZiarMM]]></dc:creator>
+		<pubDate>Fri, 27 Nov 2026 20:41:17 +0000</pubDate>
+				<category><![CDATA[Economie]]></category>
+		<category><![CDATA[Stirile Zilei]]></category>
+		<category><![CDATA[ceas inteligent]]></category>
+		<category><![CDATA[Huawei Watch GT 6 Pro]]></category>
+		<category><![CDATA[Samsung Galaxy Watch 8]]></category>
+		<category><![CDATA[smartwatch]]></category>
+		<category><![CDATA[smartwatch Huawei]]></category>
+		<guid isPermaLink="false">https://ziarmaramures.ro/?p=1255775</guid>
+
+					<description><![CDATA[<p>Există un moment în care îți dai seama că telefonul din buzunar a devenit prea mult — prea mare, prea solicitant, prea prezent în fiecare clipă. Un ceas smartwatch rezolvă exact această tensiune: îți pune informațiile esențiale la vedere, fără să te tragă într-un ecran mare ori de câte ori primești o notificare. Piața de [&#8230;]</p>
+<p>Articolul <a href="https://ziarmaramures.ro/comparatie-smartwatch-huawei-samsung/">Gadgetul de pe încheietură care a înlocuit o duzină de obiecte</a> apare prima dată în <a href="https://ziarmaramures.ro">ZiarMM</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p>Există un moment în care îți dai seama că telefonul din buzunar a devenit prea mult — prea mare, prea solicitant, prea prezent în fiecare clipă. Un ceas smartwatch rezolvă exact această tensiune: îți pune informațiile esențiale la vedere, fără să te tragă într-un ecran mare ori de câte ori primești o notificare.</p>
+
+
+
+<p>Piața de ceasuri smartwatch a evoluat considerabil față de primele generații, care nu erau altceva decât extensii ale telefonului. Astăzi, un ceas smartwatch poate monitoriza parametri de sănătate, ghida un antrenament și trimite răspunsuri rapide la mesaje — totul independent de telefon. Senzorii s-au miniaturizat, autonomia a crescut, iar designul a ajuns să rivalizeze cu ceasurile tradiționale.</p>
+
+
+
+<h2 class="wp-block-heading">Smartwatch Huawei Watch GT 6 Pro: pentru cei care nu fac<br>compromisuri</h2>
+
+
+
+<p>Smartwatch-ul Huawei Watch GT 6 Pro se adresează utilizatorilor care vor mai mult decât notificări pe încheietură. Vine cu monitorizare continuă a frecvenței cardiace, urmărire avansată a somnului, GPS dual-band integrat și suport pentru peste o sută de moduri de antrenament. Ecranul AMOLED cu luminozitate ridicată se citește bine chiar și în lumina directă a soarelui.</p>
+
+
+
+<p>Ceea ce diferențiază smartwatch-ul Huawei Watch GT 6 Pro este autonomia sa remarcabilă. Acesta poate funcționa fără reîncărcare un număr semnificativ de zile, ceea ce îl face potrivit pentru excursii sau deplasări în care nu ai acces constant la o priză. Carcasa din titan și sticla safir îl plasează în categoria ceasurilor smartwatch premium, fără să compromită funcționalitățile.</p>
+
+
+
+<p><a href="https://www.emag.ro/search/huawei+gt6+pro">Smartwatch-ul Huawei GT 6 Pro</a> este compatibil cu dispozitivele Android, deși unele funcționalități avansate sunt optimizate pentru telefoanele Huawei. Totuși, pentru utilizatorii care pun accent pe sănătate, sport și autonomie, rămâne una dintre cele mai echilibrate opțiuni de pe piață.</p>
+
+
+
+<h2 class="wp-block-heading">Ceas Samsung Galaxy Watch 8: integrare perfectă cu ecosistemul<br>Android</h2>
+
+
+
+<p>Dacă folosești un telefon Samsung sau orice dispozitiv Android, ceasul Samsung Galaxy Watch 8 oferă probabil cea mai fluidă experiență de utilizare. Integrarea cu aplicațiile Google, Health Connect și Samsung Health creează un sistem coerent în care datele de sănătate se sincronizează automat și sunt accesibile pe orice dispozitiv din cont.</p>
+
+
+
+<p>Ceasul Samsung Galaxy Watch 8 vine cu un corp circular elegant, rezistență la apă și senzori îmbunătățiți față de generațiile anterioare. Monitorizarea tensiunii arteriale, electrocardiograma și analiza compoziției corporale sunt funcționalități care îl diferențiază clar de ceasuri smartwatch mai simple.</p>
+
+
+
+<p>Un ceas smartwatch nu înlocuiește consultul medical, dar poate fi un instrument excelent de tracking pe termen lung. Atunci când observi tendințe clare în datele colectate de <a href="https://www.emag.ro/smartwatch/brand/samsung/filter/serie-f9987,galaxy-watch-8-v-13697124/c">ceasul Samsung Galaxy Watch 8</a> — cum ar fi variații ale frecvenței cardiace nocturne — poți aduce aceste informații la consultație ca date obiective.</p>
+
+
+
+<h2 class="wp-block-heading">Cum alegi ceasul smartwatch potrivit pentru tine</h2>
+
+
+
+<p>Decizia dintre cele două vine din prioritățile personale. Dacă autonomia bateriei și sportul intens sunt pe primul loc, smartwatch-ul Huawei Watch GT 6 Pro este alegerea mai potrivită. Dacă preferi integrarea completă cu Android și ecosistemul Google, ceasul Samsung Galaxy Watch 8 oferă o experiență mai fluidă și mai familiară.</p>
+
+
+
+<p>Ambele sunt <a href="https://www.emag.ro/smartwatch/c">ceasuri smartwatch solide</a>, cu finisaje premium și seturi de funcții care depășesc nevoile unui utilizator mediu. Alegerea finală ține de ecosistemul din care faci deja parte și de prioritățile pe care le ai în utilizarea zilnică.</p>
+
+
+
+<p>Un ceas smartwatch bine ales devine rapid un instrument indispensabil, nu un gadget care se uită în sertar. Monitorizarea sănătății, navigarea și libertatea față de telefon sunt beneficii reale pe care le simți imediat după primele zile de utilizare.</p>
+
+
+
+<h2 class="wp-block-heading">Funcțiile de sănătate care fac diferența</h2>
+
+
+
+<p>Monitorizarea somnului este una dintre funcționalitățile cel mai des folosite de purtătorii de ceas smartwatch. Smartwatch-ul Huawei Watch GT 6 Pro analizează fazele de somn — ușor, profund, REM — și generează rapoarte detaliate care pot fi consultate dimineața. Aceste informații sunt utile pentru a identifica tiparele de odihnă și pentru a ajusta orarul de somn.</p>
+
+
+
+<p>Ceasul Samsung Galaxy Watch 8 adaugă la această funcție analiza tensiunii arteriale și a ritmului cardiac de-a lungul nopții, permițând detectarea unor anomalii care altfel ar rămâne neobservate. Nu înlocuiesc un consult medical, dar pot semnala tendințe care merită discutate cu medicul.</p>
+
+
+
+<p>Ambele ceasuri smartwatch suportă funcția de urmărire a stresului, bazată pe variabilitatea ritmului cardiac. Aplicațiile partenere oferă exerciții scurte de respirație sau meditație ghidată atunci când nivelul de stres detectat este ridicat. Este un tip de feedback în timp real care ajută la gestionarea mai conștientă a stărilor de tensiune.</p>
+
+
+
+<p>Rezistența la apă a ambelor modele le permite utilizarea în activități de înot sau în ploaie fără îngrijorări. Un ceas smartwatch rezistent la apă este practic esențial pentru cei cu un stil de viață activ care nu vor să se gândească de fiecare dată dacă pot purta sau nu dispozitivul.</p>
+<p>Articolul <a href="https://ziarmaramures.ro/comparatie-smartwatch-huawei-samsung/">Gadgetul de pe încheietură care a înlocuit o duzină de obiecte</a> apare prima dată în <a href="https://ziarmaramures.ro">ZiarMM</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://ziarmaramures.ro/comparatie-smartwatch-huawei-samsung/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content xmlns:media="http://search.yahoo.com/mrss/" medium="image" type="image/jpeg" url="https://ziarmaramures.ro/wp-content/webpc-passthru.php?src=https://ziarmaramures.ro/wp-content/uploads/2026/11/comparatie-smartwatch-huawei-samsung.jpg&amp;nocache=1" width="1920" height="1440" />	</item>
+		<item>
+		<title>„Am fost ispitit”. Doru Dăncuș, forțat să prizeze cocaină în București?</title>
+		<link>https://ziarmaramures.ro/doru-dancus-cocaina-bucuresti/</link>
+					<comments>https://ziarmaramures.ro/doru-dancus-cocaina-bucuresti/#respond</comments>
+		
+		<dc:creator><![CDATA[ZiarMM]]></dc:creator>
+		<pubDate>Fri, 27 Nov 2026 00:42:15 +0000</pubDate>
 				<category><![CDATA[Justitie]]></category>
-		<category><![CDATA[contrabanda]]></category>
-		<category><![CDATA[frontiera]]></category>
-		<category><![CDATA[ITPF Sighet]]></category>
-		<category><![CDATA[tigari]]></category>
+		<category><![CDATA[Maramureș]]></category>
+		<category><![CDATA[Stirile Zilei]]></category>
+		<guid isPermaLink="false">https://ziarmaramures.ro/?p=1255764</guid>
 
-		<guid isPermaLink="false">https://ziarmm.ro/?p=1128037</guid>
-				<description><![CDATA[<p><img width="300" height="180" src="https://ziarmm.ro/wp-content/uploads/2019/07/tigari-masina2-300x180.jpg" class="attachment-medium size-medium wp-post-image" alt="" srcset="https://ziarmm.ro/wp-content/uploads/2019/07/tigari-masina2-300x180.jpg 300w, https://ziarmm.ro/wp-content/uploads/2019/07/tigari-masina2-768x461.jpg 768w, https://ziarmm.ro/wp-content/uploads/2019/07/tigari-masina2-1024x614.jpg 1024w, https://ziarmm.ro/wp-content/uploads/2019/07/tigari-masina2-e1563443193924.jpg 750w" sizes="(max-width: 300px) 100vw, 300px" /></p>
-<p>Politistii de frontiera din cadrul Sectorului Politiei de Frontiera Valea Viseului au descoperit in apropierea frontierei de stat, doua colete cu tigari, care au fost duse la sediul sectorului, unde, in urma inventarierii, a rezultat cantitatea de 980 pachete cu tigari in valoare totala de aproximativ 11.500 lei. Iulia Stan, purtator de cuvant ITPF Sighetu ...</p>
-<p>The post <a rel="nofollow" href="https://ziarmm.ro/contrabanda-cu-tigari-la-valea-viseului-tigarile-au-fost-descoperite-in-apropierea-frontierei-de-stat/">Contrabanda cu tigari la Valea Viseului. Tigarile au fost descoperite in apropierea frontierei de stat</a> appeared first on <a rel="nofollow" href="https://ziarmm.ro">ZiarMM</a>.</p>
+					<description><![CDATA[<p>Râde țara de noi. De neputința unui oraș în a-și alege un lider măcar decent, dacă nu destoinic. De 35 de ani, doar primari cu înclinații penale. Unii, condamnați, alții, pe listă. Dar acolo suntem. Pretențiile nu lasă loc de scuze și nici de lacrimi pentru priveghi. Nu avem pentru ce plânge. Ăștia sunt ei, [&#8230;]</p>
+<p>Articolul <a href="https://ziarmaramures.ro/doru-dancus-cocaina-bucuresti/">„Am fost ispitit”. Doru Dăncuș, forțat să prizeze cocaină în București?</a> apare prima dată în <a href="https://ziarmaramures.ro">ZiarMM</a>.</p>
 ]]></description>
-								<content:encoded><![CDATA[<p><img width="300" height="180" src="https://ziarmm.ro/wp-content/uploads/2019/07/tigari-masina2-300x180.jpg" class="attachment-medium size-medium wp-post-image" alt="" srcset="https://ziarmm.ro/wp-content/uploads/2019/07/tigari-masina2-300x180.jpg 300w, https://ziarmm.ro/wp-content/uploads/2019/07/tigari-masina2-768x461.jpg 768w, https://ziarmm.ro/wp-content/uploads/2019/07/tigari-masina2-1024x614.jpg 1024w, https://ziarmm.ro/wp-content/uploads/2019/07/tigari-masina2-e1563443193924.jpg 750w" sizes="(max-width: 300px) 100vw, 300px" /></p><div class="pf-content"><p><img class="size-full wp-image-1121932 aligncenter" src="https://ziarmm.ro/wp-content/uploads/2019/07/tigari-masina2-e1563443193924.jpg" alt="" width="750" height="450" />Politistii de frontiera din cadrul Sectorului Politiei de Frontiera Valea Viseului au descoperit in apropierea frontierei de stat, doua colete cu tigari, care au fost duse la sediul sectorului, unde, in urma inventarierii, a rezultat cantitatea de 980 pachete cu tigari in valoare totala de aproximativ 11.500 lei.</p>
-<p><strong>Iulia Stan, purtator de cuvant ITPF Sighetu Marmatiei:</strong> “Tigarile au fost ridicate in vederea confiscarii, iar in cauza politistii de frontiera efectueaza cercetari sub aspectul savarsirii infractiunii de contrabanda, efectuandu-se totodata verificari in vederea identificarii persoanelor implicate si tragerea la raspundere a acestora.”</p>
-<p><strong>Foto: Arhiva//ZiarMM.ro</strong></p>
-</div><div class="swp-content-locator"></div><p>The post <a rel="nofollow" href="https://ziarmm.ro/contrabanda-cu-tigari-la-valea-viseului-tigarile-au-fost-descoperite-in-apropierea-frontierei-de-stat/">Contrabanda cu tigari la Valea Viseului. Tigarile au fost descoperite in apropierea frontierei de stat</a> appeared first on <a rel="nofollow" href="https://ziarmm.ro">ZiarMM</a>.</p>
-]]></content:encoded>
-							<wfw:commentRss>https://ziarmm.ro/contrabanda-cu-tigari-la-valea-viseului-tigarile-au-fost-descoperite-in-apropierea-frontierei-de-stat/feed/</wfw:commentRss>
-		<slash:comments>0</slash:comments>
-							</item>
-		<item>
-		<title>Teatru: “ImproJoker”-ultima piesa din 2019, “SUICIDAL”-prima piesa din 2020</title>
-		<link>https://ziarmm.ro/teatru-improjoker-ultima-piesa-din-2019-suicidal-prima-piesa-din-2020/</link>
-				<comments>https://ziarmm.ro/teatru-improjoker-ultima-piesa-din-2019-suicidal-prima-piesa-din-2020/#respond</comments>
-				<pubDate>Sat, 14 Dec 2019 11:00:35 +0000</pubDate>
-		<dc:creator><![CDATA[anamaria]]></dc:creator>
-				<category><![CDATA[Important]]></category>
-		<category><![CDATA[bilete]]></category>
-		<category><![CDATA[prima piesa din 2020]]></category>
-		<category><![CDATA[program]]></category>
-		<category><![CDATA[teatrul municipal baia mare]]></category>
+										<content:encoded><![CDATA[
+<p>Râde țara de noi. De neputința unui oraș în a-și alege un lider măcar decent, dacă nu destoinic. De 35 de ani, doar primari cu înclinații penale. Unii, condamnați, alții, pe listă. Dar acolo suntem. Pretențiile nu lasă loc de scuze și nici de lacrimi pentru priveghi. Nu avem pentru ce plânge. Ăștia sunt ei, ăștia suntem noi. Oricât am vrea să ignorăm și să pretindem că e doar o greșeală, ne înșelăm. E o realitate. Toți primarii pe care Baia Mare i-a avut după 1990 au demonstrat că le pasă mai mult de putere, bani, vicii personale sau plăceri pe care o funcție edilitară o poate oferi, decât de răcoarea închisorii</p>
 
-		<guid isPermaLink="false">https://ziarmm.ro/?p=1128009</guid>
-				<description><![CDATA[<p><img width="300" height="225" src="https://ziarmm.ro/wp-content/uploads/2019/10/teatru-300x225.jpg" class="attachment-medium size-medium wp-post-image" alt="" srcset="https://ziarmm.ro/wp-content/uploads/2019/10/teatru-300x225.jpg 300w, https://ziarmm.ro/wp-content/uploads/2019/10/teatru-768x576.jpg 768w, https://ziarmm.ro/wp-content/uploads/2019/10/teatru-e1570343927500.jpg 750w" sizes="(max-width: 300px) 100vw, 300px" /></p>
-<p>Ultimul spectacol, care se va juca pe scena Teatrului Municipal Baia Mare din anul 2019, se va desfasura in data de 15 decembrie, de la ora 19.00. Este vorba despre piesa “ImproJoker”. Toate biletele au fost vandute. Actorii vor intra in vacanta de iarna, iar primul spectacol care se va juca in anul 2020 va ...</p>
-<p>The post <a rel="nofollow" href="https://ziarmm.ro/teatru-improjoker-ultima-piesa-din-2019-suicidal-prima-piesa-din-2020/">Teatru: “ImproJoker”-ultima piesa din 2019, “SUICIDAL”-prima piesa din 2020</a> appeared first on <a rel="nofollow" href="https://ziarmm.ro">ZiarMM</a>.</p>
-]]></description>
-								<content:encoded><![CDATA[<p><img width="300" height="225" src="https://ziarmm.ro/wp-content/uploads/2019/10/teatru-300x225.jpg" class="attachment-medium size-medium wp-post-image" alt="" srcset="https://ziarmm.ro/wp-content/uploads/2019/10/teatru-300x225.jpg 300w, https://ziarmm.ro/wp-content/uploads/2019/10/teatru-768x576.jpg 768w, https://ziarmm.ro/wp-content/uploads/2019/10/teatru-e1570343927500.jpg 750w" sizes="(max-width: 300px) 100vw, 300px" /></p><div class="pf-content"><p><img class="size-full wp-image-1125020 aligncenter" src="https://ziarmm.ro/wp-content/uploads/2019/10/teatru-e1570343927500.jpg" alt="" width="750" height="563" />Ultimul spectacol, care se va juca pe scena Teatrului Municipal Baia Mare din anul 2019, se va desfasura in data de 15 decembrie, de la ora 19.00. Este vorba despre piesa “ImproJoker”. Toate biletele au fost vandute. Actorii vor intra in vacanta de iarna, iar primul spectacol care se va juca in anul 2020 va fi “SUICIDAL”, programat pentru 11 ianuarie, de la ora 19.00.</p>
-<p>Spectacolul de improvizatie ”ImproJoker” este prima premiera a acestei stagiuni la Teatrul Municipal Baia Mare. Regia artisitica ii apartine Mihaelei Sirbu. Spectacolul se joaca la sala studio, iar durata este de 75 minute, fara pauza.</p>
-<p>”ImproJoker” iti satisface setea de curiozitate si nevoia de joaca. Spectatorul poate fi detinatorul unor sugestii care, odata lansate, pot sa genereze povesti surprinzatoare, in cascada. Prezenta ta in sala e un atu pentru spectacol!</p>
-<p>Spectacolul SUICIDAL, dupa texte de Luigi Pirandello este regizat de baimareanul Norbert Boda. Durata este de 90 de minute, tot fara pauza. Si aceasta piesa se joaca la sala studio.</p>
-<p>SUICIDAL exploreaza o tema grava a umanitatii intr-o maniera neconventionala, sub forma unui show dedicat exclusiv sinuciderii. Avand conventia unei emisiuni televizate, spectacolul are un aer comic puternic, uneori chiar cu un umor negru, dar bine dozat, fara sa uite insa sa trateze si cu seriozitate dramele si povestile personajelor.</p>
-<p><strong>ZiarMM.ro</strong></p>
-</div><div class="swp-content-locator"></div><p>The post <a rel="nofollow" href="https://ziarmm.ro/teatru-improjoker-ultima-piesa-din-2019-suicidal-prima-piesa-din-2020/">Teatru: “ImproJoker”-ultima piesa din 2019, “SUICIDAL”-prima piesa din 2020</a> appeared first on <a rel="nofollow" href="https://ziarmm.ro">ZiarMM</a>.</p>
+
+
+<p>O fi un blestem? O fi doar rodul neatenției cu care votăm din patru în patru ani?<strong> </strong> Poate. Dar dincolo de poveștile, uneori halucinante, ale primarilor băimăreni, rămân câteva aspecte  pe care nu ni le putem explica decât ca rezulate ale unei logici defecte sau ridicole.</p>
+
+
+
+<p>Povestea primarului Doru Dăncuș, relatată joi de presa centrală, pare desprinsă dintr-un scenariu prost de thriller. Un primar de municipiu, atras la București de o femeie, ajuns într-un apartament, sechestrat, umilit și, potrivit propriilor relatări și acuzațiilor procurorilor, obligat să consume droguri, apoi filmat pentru a fi șantajat. Tino-nino!, mai facem doi pași prin ploaia de noiembrie, înainte de a ne pirueta încă o dată și a cădea pe spate după coliziunea cu stratosfericul.</p>
+
+
+
+<p>Dăncuș spune că a fost victima unei capcane puse la cale de Raul și Răzvan Kiș, doi oameni de afaceri băimăreni, alături de o fostă angajată a Primăriei. Cei trei au fost arestați preventiv, iar procurorii <a href="https://www.diicot.ro/mass-media/6827-comunicat-de-presa-26-11-2026">DIICOT</a> susțin că ar fi urmărit să obțină avantaje politice și administrative, inclusiv intervenții în chestiuni legate de afacerile lor și ștergerea unor materiale publicate pe social media. Primarul susține că miza conflictului ar fi fost inclusiv autorizarea unei construcții pe care o consideră ilegală, în zona Firiza, precum și alte intervenții în favoarea celor doi frați.</p>
+
+
+
+<p>Dar, dincolo de gravitatea acuzațiilor, episodul ridică alte dileme. Dileme pe care primarul Doru Dăncuș ar trebui să le explice, nu să le evite.</p>
+
+
+
+<h2 class="wp-block-heading">„Ispitit” la București. Serios, Dăncuș?</h2>
+
+
+
+<p>Doru Dăncuș nu este un cetățean oarecare. Este primarul unui municipiu, un om cu responsabilități publice, cu acces la informații din diverse zone, cu experiență politică și administrativă. Tocmai de aceea, povestea în care o femeie îl „ispitește” într-un apartament din București, sub pretextul unor discuții legate de Primărie, iar lucrurile se transformă într-o scenă de sechestrare și umilință, te lasă cu imaginația în alertă.</p>
+
+
+
+<p>Ne punem câteva întrebări simple. Ce căuta primarul într-o asemenea întâlnire, în astfel de împrejurări? Cât de vulnerabilă (să nu spunem interlopă) este, de fapt, relația dintre un edil și persoane care au interese economice direct legate de deciziile administrației pe care o conduce? Cum ajunge un conflict legat de autorizații, sancțiuni, construcții și afaceri să se transforme într-un asemenea episod cu implicații erotico-narcotice?</p>
+
+
+
+<p>Și, poate cea mai importantă întrebare: cât de bine înțelege primarul rețelele de interese care se intersectează în jurul administrației pe care o conduce? Deține controlul? Sau și în acest caz e victima unei seducții?</p>
+
+
+
+<h2 class="wp-block-heading">Kiș, Cherecheș, Lostrița și un conflict care nu a început ieri</h2>
+
+
+
+<p>În ultimele luni, cu precădere după eliberarea condiționată a fostului edil Cătălin Cherecheș, tabloidul băimărean a fost frecvent alimentat de un conflict generat în zona Firiza-Lostrița. Un spațiu în care interese economice, construcții suspecte, dispute administrative și nume cunoscute se intersectează.</p>
+
+
+
+<p>În acest context, numele fraților Kiș, afacerile lor din zona Firiza și conflictul declarat cu administrația Dăncuș capătă o semnificație care depășește strict dosarul penal aflat acum în atenția DIICOT. În spațiul public tabloidizat au existat frecvent discuții și dispute legate de relațiile dintre diferite grupuri de interese din această zonă, inclusiv de asocierea unor persoane cu Cătălin Cherecheș, pe de o parte, sau Doru Dăncuș, pe de alta. Fiecare și-a coborât din pod arsenalul beligerant, lansând acuzații grave, chiar penale, față de cealaltă tabără.</p>
+
+
+
+<h3 class="wp-block-heading">Contextul care nu justifică, dar explică</h3>
+
+
+
+<p>Cătălin Cherecheș a revenit în libertate după executarea unei părți din pedeapsa primită în dosarul de corupție. În Baia Mare, numele său continuă să fie asociat cu o perioadă în care relațiile dintre politică, afaceri, administrație și influență au dat mult de lucru procurorilor anticorupție. Nu afirmăm că fostul primar a orchestrat, coordonat sau participat la ceea ce DIICOT investighează acum. Nu există, deocamdată, informații publice care să susțină o asemenea afirmație. Dar nici nu putem pretinde că ne-ar mira să vedem numele fostului edil în dosar alături de cel al fraților Kiș.</p>
+
+
+
+<h2 class="wp-block-heading">Primarul victimă, primarul mediator și primarul care a uitat că trebuie să conducă un oraș</h2>
+
+
+
+<p>Acum Doru Dăncuș, discipolul de o viață al lui Cătălin Chereheș, a ales să renunțe la imaginea sa de arhanghel chel și ctitor al urbei renăscânde, atingând cel mai jos nivel al demnității publice (dacă există așa ceva), recurgând la șarje dure  pentru a-și acoperi propria neputință în a-i face față unui rechin rapace cum e fostul său mentor. Șantaj, mită, sechestrare, consum forțat de droguri și alte mărunțișuri penale l-au adus pe fostul produs premium marca originală Ca. Cherecheș în atenția camerelor centrale.</p>
+
+
+
+<p>Episodul din București îl transformă, peste noapte, într-un personaj de thriller grotesc. Un edil care spune că a fost „ispitit”, apoi forțat să prizeze cocaină și filmat pentru șantaj. O poveste gravă, dacă acuzațiile se confirmă. Dar care, în planul imaginii publice, produce și un spectacol absurd. Baia Mare ajunge din nou în presa centrală, nu pentru un proiect terminat, pentru o investiție, pentru o strategie urbană sau pentru o identitate regăsită, ci pentru un episod cu primarul protagonist al unei povești erotico-narcotice și al unui conflict cu oameni ale căror interese pot capta interesul procurorilor.</p>
+
+
+
+<h3 class="wp-block-heading">Orașul-șantier, primar-dosar</h3>
+
+
+
+<p>În realitate, orașul este doar un șantier ce nu produce nimic mai mult decât zgomot și nervi. Un șantier vraiște, pentru mulți băimăreni. Lucrări începute, lucrări prelungite cu anii (peste termenul de finalizare), zone în care disconfortul a devenit parte din cotidian. Probleme de urbanism, de infrastructură, de identitate urbană. Un municipiu care, de prea multe ori, pare că își caută direcția în timp ce administrația explică și tot explică aiuristic de ce lucrurile nu sunt încă gata, iar la UPU, șoferii și drumarii se reîntâlnesc pentru repriza a doua, după pauza de îngrijiri.</p>
+
+
+
+<p>În Primărie miroase a corupție de la distanță. <a href="https://ziarmaramures.ro/arhitect-sef-baia-mare-mita-dna/">Mita</a> nu surprinde pe nimeni, iar un nou dosar instrumentat de DNA e repede trecut la fapt divers. Însă partitura interpretată de Dăncuș depășește limitele mojiciei admise chiar și pentru cei mai toleranți dintre votanții săi. </p>
+
+
+
+<p>Primarul are o funcție ce implică demnitate publică. El nu e mediator permanent al conflictelor dintre familii, grupuri de afaceri, foști politicieni și actuali adversari. Iar episodul „seducției” din București nu poate fi tratat doar ca o poveste spectaculoasă despre cocaină, cătușe, filmări și șantaj. Este o radiografie, fie ea incompletă, a unei lumi abandonate de normalitate</p>
+
+
+
+<h2 class="wp-block-heading">Baia Mare, decorul al unui război între grupuri</h2>
+
+
+
+<p>Dosarul DIICOT este grav. Arestările sunt reale, acuzațiile sunt serioase, iar ancheta trebuie să stabilească exact ce s-a întâmplat. Iar Doru Dăncuș, chiar dacă în acest dosar este prezentat drept victimă, nu poate scăpa de evaluarea propriului mandat. Nu poate transforma fiecare episod dramatic într-o demonstrație de eroism administrativ.</p>
+
+
+
+<p>Baia Mare nu este proprietatea nici a lui Dăncuș, nici a lui Cherecheș, nici a familiei Kiș, nici a familiei Roman, nici a vreunui grup de interese. Este orașul oamenilor care locuiesc aici și care, în loc să urmărească războaie de culise, ar trebui să vadă străzi funcționale, proiecte terminate, o administrație transparentă și un municipiu cu identitate.</p>
+
+
+
+<p>Dar dacă administrația pe care o conduce încă Doru Dăncuș continuă să fie asociată cu scandaluri, conflicte, amenințări, șantaj, dosare penale și un oraș care nu reușește să-și rezolve problemele fundamentale, atunci nici victimizarea, nici declarațiile despre mafioți nu vor fi suficiente.</p>
+
+
+
+<p>Așteptăm filmările.</p>
+
+
+
+<p class="has-medium-font-size"><strong>C. ȘACALUL</strong></p>
+<p>Articolul <a href="https://ziarmaramures.ro/doru-dancus-cocaina-bucuresti/">„Am fost ispitit”. Doru Dăncuș, forțat să prizeze cocaină în București?</a> apare prima dată în <a href="https://ziarmaramures.ro">ZiarMM</a>.</p>
 ]]></content:encoded>
-							<wfw:commentRss>https://ziarmm.ro/teatru-improjoker-ultima-piesa-din-2019-suicidal-prima-piesa-din-2020/feed/</wfw:commentRss>
-		<slash:comments>0</slash:comments>
-							</item>
+					
+					<wfw:commentRss>https://ziarmaramures.ro/doru-dancus-cocaina-bucuresti/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content xmlns:media="http://search.yahoo.com/mrss/" medium="image" type="image/jpeg" url="https://ziarmaramures.ro/wp-content/webpc-passthru.php?src=https://ziarmaramures.ro/wp-content/uploads/2026/11/doru-dancus-scandal-cocaina-bucuresti-sechestrare.jpg&amp;nocache=1" width="2048" height="1365" />	</item>
 		<item>
-		<title>Campanie de informare pentru tineri: „Ce Face EUropa pentru Mine?”</title>
-		<link>https://ziarmm.ro/campanie-de-informare-pentru-tineri-ce-face-europa-pentru-mine/</link>
-				<comments>https://ziarmm.ro/campanie-de-informare-pentru-tineri-ce-face-europa-pentru-mine/#respond</comments>
-				<pubDate>Sat, 14 Dec 2019 10:00:32 +0000</pubDate>
-		<dc:creator><![CDATA[anamaria]]></dc:creator>
+		<title>BATE 5-UL! Adrian Todoran: „La muncă rezist. La jocurile politice vom vedea”</title>
+		<link>https://ziarmaramures.ro/adrian-todoran-interviu/</link>
+					<comments>https://ziarmaramures.ro/adrian-todoran-interviu/#respond</comments>
+		
+		<dc:creator><![CDATA[ZiarMM]]></dc:creator>
+		<pubDate>Wed, 25 Nov 2026 11:08:02 +0000</pubDate>
+				<category><![CDATA[Administratie]]></category>
+		<category><![CDATA[Politica]]></category>
+		<category><![CDATA[Stirile Zilei]]></category>
+		<category><![CDATA[Adrian Todoran]]></category>
+		<category><![CDATA[bate 5-ul]]></category>
+		<category><![CDATA[interviu Todoran]]></category>
+		<category><![CDATA[interviuri ziarmm]]></category>
+		<category><![CDATA[subprefect Maramureș]]></category>
+		<guid isPermaLink="false">https://ziarmaramures.ro/?p=1255755</guid>
+
+					<description><![CDATA[<p>5 întrebări. 5 răspunsuri. Fără ocolișuri BATE 5-UL! este noul format de interviu ZiarMM: 5 întrebări, 5 răspunsuri, fără ocolișuri. În primul interviu, Adrian Todoran, noul subprefect al județului Maramureș, vorbește despre experiența politică, administrație, investițiile în criptomonede și cât crede că va rezista în funcție. 1. ZiarMM – Care e întrebarea de care sperați [&#8230;]</p>
+<p>Articolul <a href="https://ziarmaramures.ro/adrian-todoran-interviu/">BATE 5-UL! Adrian Todoran: „La muncă rezist. La jocurile politice vom vedea”</a> apare prima dată în <a href="https://ziarmaramures.ro">ZiarMM</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<h2 class="wp-block-heading">5 întrebări. 5 răspunsuri. Fără ocolișuri</h2>
+<p><strong>BATE 5-UL!</strong> este noul format de <strong>interviu ZiarMM:</strong> 5 întrebări, 5 răspunsuri, fără ocolișuri. În primul interviu, <strong>Adrian Todoran, noul subprefect al județului Maramureș,</strong> vorbește despre experiența politică, administrație, investițiile în criptomonede și cât crede că va rezista în funcție.</p>
+<h4 class="wp-block-heading">1. ZiarMM <strong>–</strong> Care e întrebarea de care sperați să fi scăpat?</h4>
+<p><strong>Adrian Todoran</strong></p>
+<p>De ultima. Nu pentru că mă sperie, ci pentru că în politica românească, dacă spui cât vei sta într-o funcție, sigur se găsește cineva să-ți strice pronosticul. În rest, am acceptat să fiu persoană publică. Asta înseamnă și întrebări incomode, nu doar fotografii frumoase.</p>
+<h4 class="wp-block-heading">2. ZiarMM <strong>–</strong> Care a fost cea mai proastă negociere făcută în politică? Dar cea mai greșită alegere?</h4>
+<p><strong>Adrian Todoran</strong></p>
+<p>Cea mai proastă negociere a fost aceea în care am considerat că o strângere de mână ține loc de garanție. În politică, uneori memoria se termină imediat după alegeri. Cea mai greșită alegere? Să mai dau credit unor oameni după ce aveam suficiente motive să nu o fac. Prima dată te păcălește omul. A doua oară ai și tu partea ta de vină.</p>
+<h4 class="wp-block-heading">3. ZiarMM <strong>–</strong> Dacă ați putea rezolva o singură problemă a județului în următoarele 12 luni, care ar fi aceea?</h4>
+<p><strong>Adrian Todoran</strong></p>
+<p>Aș opri plimbatul oamenilor între instituții. Omul vine cu o problemă și pleacă având de făcut încă trei drumuri. Vreau termene clare, răspunsuri pe înțelesul lui și un responsabil pentru fiecare solicitare. Nu poți promite că rezolvi toate problemele Maramureșului într-un an. Dar poți cere ca administrația să nu mai fie ea însăși o problemă.</p>
+<h4 class="wp-block-heading">4. ZiarMM <strong>–</strong> Cum se împacă salariul modest cu cei 85.000 de euro în criptomonede?</h4>
+<p><strong>Adrian Todoran</strong></p>
+<p>Salariul actual nu spune toată povestea. Banii au provenit din economii, profitul firmei, salariul meu de parlamentar din perioada 2016–2020, salariul soției, vânzarea unei mașini și un mic credit. O parte am investit-o în <a href="https://crypto.ro/criptomonede/">criptomonede</a> în 2021–2022. Astăzi, investițiile valorează sub 10.000 de euro. (Așadar, lecția a fost mai scumpă decât mi-aș fi dorit.) Cred în continuare că Bitcoin și Ethereum sunt cele mai bune investiții pe termen lung, dar am învățat usturător, pe pielea mea, cât contează alegerile făcute. Mi-ar plăcea să discutăm oricând și despre alternativele din sistemul financiar și rolul criptomonedelor în economia națională.</p>
+<h4 class="wp-block-heading">5. ZiarMM – Cât rezistați în funcția de subprefect? Fără modestie, dar și fără diplomație. Realist!</h4>
+<p><strong>Adrian Todoran</strong></p>
+<p>La muncă rezist. La jocurile politice vom vedea. Realist, pot să-mi fac treaba până la capăt, dar nu-mi pot garanta singur mandatul. Îmi pot asuma însă felul în care lucrez. Și prefer să fiu întrebat ce am rezolvat pentru Maramureș, nu cum am reușit să rămân în funcție.<br />
+Vă mulțumesc!<br />
+Pentru orice alte întrebări, vă stau la dispoziție necondiționat.</p>
+<p><strong>ZiarMM –</strong> <strong>Și totuși, mai era o întrebare…</strong></p>
+<p>Recunoaștem, aveam și întrebări ceva mai incomode. De exemplu, apropo de negocieri: <em>inițial, ați țintit funcția de prefect, dar ați ajuns subprefect. Ce nu a mers?</em><br />
+Poate altădată.</p>
+<p class="has-medium-font-size"><strong>Ciprian DRAGOȘ &#8211; ZiarMM</strong></p>
+<p class="has-medium-font-size">Vezi și interviul cu <strong><a href="https://ziarmaramures.ro/interviu-socrate-in-blugi-laurentiu-staicu/">”Socrate în blugi”</a></strong><em><br />
+</em></p>
+<p>Articolul <a href="https://ziarmaramures.ro/adrian-todoran-interviu/">BATE 5-UL! Adrian Todoran: „La muncă rezist. La jocurile politice vom vedea”</a> apare prima dată în <a href="https://ziarmaramures.ro">ZiarMM</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://ziarmaramures.ro/adrian-todoran-interviu/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content xmlns:media="http://search.yahoo.com/mrss/" medium="image" type="image/jpeg" url="https://ziarmaramures.ro/wp-content/webpc-passthru.php?src=https://ziarmaramures.ro/wp-content/uploads/2026/11/adrian-todoran-subprefect-maramures-interviu-ziarmm.jpg&amp;nocache=1" width="2162" height="1440" />	</item>
+		<item>
+		<title>Nicolae Teremtuș a plecat dintre noi. Dan Pârcălab: „Ești acasă, prietene&#8230;”</title>
+		<link>https://ziarmaramures.ro/nicolae-teremtus-omagiu-dan-parcalab/</link>
+					<comments>https://ziarmaramures.ro/nicolae-teremtus-omagiu-dan-parcalab/#respond</comments>
+		
+		<dc:creator><![CDATA[ZiarMM]]></dc:creator>
+		<pubDate>Tue, 24 Nov 2026 20:47:00 +0000</pubDate>
 				<category><![CDATA[Actualitate]]></category>
-		<category><![CDATA[alexiu berinde]]></category>
-		<category><![CDATA[elevi]]></category>
-		<category><![CDATA[liceu]]></category>
-		<category><![CDATA[maramures]]></category>
-		<category><![CDATA[prezentare]]></category>
-		<category><![CDATA[proiect]]></category>
-		<category><![CDATA[scoala]]></category>
-		<category><![CDATA[seini]]></category>
+		<category><![CDATA[Stirile Zilei]]></category>
+		<category><![CDATA[Dan Pârcălab]]></category>
+		<category><![CDATA[Gazeta de Maramureș]]></category>
+		<category><![CDATA[Nicolae Teremtuș]]></category>
+		<category><![CDATA[viața presei locale]]></category>
+		<guid isPermaLink="false">https://ziarmaramures.ro/?p=1255747</guid>
 
-		<guid isPermaLink="false">https://ziarmm.ro/?p=1128005</guid>
-				<description><![CDATA[<p><img width="300" height="225" src="https://ziarmm.ro/wp-content/uploads/2019/12/scoala-300x225.jpg" class="attachment-medium size-medium wp-post-image" alt="" srcset="https://ziarmm.ro/wp-content/uploads/2019/12/scoala-300x225.jpg 300w, https://ziarmm.ro/wp-content/uploads/2019/12/scoala-1024x768.jpg 1024w, https://ziarmm.ro/wp-content/uploads/2019/12/scoala-768x576.jpg 768w, https://ziarmm.ro/wp-content/uploads/2019/12/scoala-1536x1152.jpg 1536w, https://ziarmm.ro/wp-content/uploads/2019/12/scoala-2048x1536.jpg 2048w, https://ziarmm.ro/wp-content/uploads/2019/12/scoala-scaled-e1576229335520.jpg 750w" sizes="(max-width: 300px) 100vw, 300px" /></p>
-<p>Consiliul Judetean Maramures, in calitate de entitate afiliata, implementeaza impreuna cu Fundatia Centrul pentru Dezvoltare Intreprinderilor Mici si Mijlocii Maramures proiectul „Centrul Europe Direct Maramures 2018-2020”, finantat de Reprezentanta Comisiei Europene din Romania. In cadrul campaniei de informare pentru tineri „Ce Face EUropa pentru Mine?”, reprezentantii echipei de proiect au fost prezenti la Liceul Tehnologic ...</p>
-<p>The post <a rel="nofollow" href="https://ziarmm.ro/campanie-de-informare-pentru-tineri-ce-face-europa-pentru-mine/">Campanie de informare pentru tineri: „Ce Face EUropa pentru Mine?”</a> appeared first on <a rel="nofollow" href="https://ziarmm.ro">ZiarMM</a>.</p>
+					<description><![CDATA[<p>Ești acasă, prietene&#8230; În acea zi din 1997, Bunul Dumnezeu părea chiar hotărât să încerce o redecorare, nu exista o altă explicație pentru perdelele de apă mișcate furios peste oraș.„Bună ziua, sunt Nicolae Teremtuș. Visul meu este să fiu ziarist”. După standarde eram deja ziarist bătrân și, evident, ocupat &#8211; prin ocupat înțelegând că fumam [&#8230;]</p>
+<p>Articolul <a href="https://ziarmaramures.ro/nicolae-teremtus-omagiu-dan-parcalab/">Nicolae Teremtuș a plecat dintre noi. Dan Pârcălab: „Ești acasă, prietene&#8230;”</a> apare prima dată în <a href="https://ziarmaramures.ro">ZiarMM</a>.</p>
 ]]></description>
-								<content:encoded><![CDATA[<p><img width="300" height="225" src="https://ziarmm.ro/wp-content/uploads/2019/12/scoala-300x225.jpg" class="attachment-medium size-medium wp-post-image" alt="" srcset="https://ziarmm.ro/wp-content/uploads/2019/12/scoala-300x225.jpg 300w, https://ziarmm.ro/wp-content/uploads/2019/12/scoala-1024x768.jpg 1024w, https://ziarmm.ro/wp-content/uploads/2019/12/scoala-768x576.jpg 768w, https://ziarmm.ro/wp-content/uploads/2019/12/scoala-1536x1152.jpg 1536w, https://ziarmm.ro/wp-content/uploads/2019/12/scoala-2048x1536.jpg 2048w, https://ziarmm.ro/wp-content/uploads/2019/12/scoala-scaled-e1576229335520.jpg 750w" sizes="(max-width: 300px) 100vw, 300px" /></p><div class="pf-content"><p><img class="size-full wp-image-1128007 aligncenter" src="https://ziarmm.ro/wp-content/uploads/2019/12/scoala-scaled-e1576229335520.jpg" alt="" width="750" height="563" />Consiliul Judetean Maramures, in calitate de entitate afiliata, implementeaza impreuna cu Fundatia Centrul pentru Dezvoltare Intreprinderilor Mici si Mijlocii Maramures proiectul „Centrul Europe Direct Maramures 2018-2020”, finantat de Reprezentanta Comisiei Europene din Romania.</p>
-<p>In cadrul campaniei de informare pentru tineri „Ce Face EUropa pentru Mine?”, reprezentantii echipei de proiect au fost prezenti la Liceul Tehnologic Agricol „Alexiu Berinde” din Seini, unde au organizat un eveniment de informare. Campania desfasurata de a lungul anului 2019 a urmarit prezentarea platformei dedicate https://what-europe-does-for-me.eu , in prima parte accentul fiind pus pe alegerile pentru Parlamentul European din luna mai, iar la ultimele prezentari au fost incluse teme de actualitate, un exemplu fiind Ziua Internationala a Drepturilor Omului (10 decembrie).</p>
-<p><img class="size-full wp-image-1128008 aligncenter" src="https://ziarmm.ro/wp-content/uploads/2019/12/scoala1-scaled-e1576229357343.jpg" alt="" width="750" height="563" />Avand in vedere ca publicul prezent a fost constituit din tineri, s-a optat pentru cateva mentiuni generale legate de Programul Erasmus+, permisele de calatorie DiscoverEU (pentru cei care anul viitor vor implini 18 ani) si Corpul European de Solidaritate. Au fost oferite scurte informatii despre protectia drepturilor omului in Uniunea Europeana si s-au discutat rezultatele ultimului sondaj de tip Eurobarometru, conform caruia drepturile omului, libertatea de exprimare, egalitatea de gen sunt in topul listei valorilor fundamentale europene.</p>
-<p><strong>Chestionar cu 10 intrebari propus de EuroStat</strong></p>
-<p>Fiind in mijlocul unor elevi, care studiaza la un liceu cu profil tehnologic, s-au dezbatut teme legate de sectorul agricol din Uniunea Europeana si a fost parcurs un chestionar cu 10 intrebari propus de EuroStat, Serviciul Statistic al Comisiei Europene. Asa s-a aflat ca Romania este „fruntasa” intre statele membre in ceea ce priveste contributia sectorului agricol la Produsul Intern Brut (PIB), respectiv 4,1% pentru anul 2018. De asemenea Romania este statul membru in care, la nivelul anului 2018, valoarea productiei de culturi agricole a fost de 3 ori mai mare decat valoarea productiei animaliere.</p>
-<p><img class="size-full wp-image-1128006 aligncenter" src="https://ziarmm.ro/wp-content/uploads/2019/12/scoala2-scaled-e1576229346730.jpg" alt="" width="750" height="563" />La final a fost felicitat colectivul de elevi si profesori ai Liceului „Alexiu Berinde” pentru obtinerea titlului de Scoala Ambasador a Parlamentului European in Romania. Liceul va fi inclus si in anul 2020 in seria de activitatile de informare si comunicare ale Centrului Europe Direct Maramures.</p>
-<p><strong>ZiarMM.ro</strong></p>
-</div><div class="swp-content-locator"></div><p>The post <a rel="nofollow" href="https://ziarmm.ro/campanie-de-informare-pentru-tineri-ce-face-europa-pentru-mine/">Campanie de informare pentru tineri: „Ce Face EUropa pentru Mine?”</a> appeared first on <a rel="nofollow" href="https://ziarmm.ro">ZiarMM</a>.</p>
+										<content:encoded><![CDATA[
+<p>Ești acasă, prietene&#8230;<br><br>În acea zi din 1997, Bunul Dumnezeu părea chiar hotărât să încerce o redecorare, nu exista o altă explicație pentru perdelele de apă mișcate furios peste oraș.<br>„Bună ziua, sunt Nicolae Teremtuș. Visul meu este să fiu ziarist”.<br><br>După standarde eram deja ziarist bătrân și, evident, ocupat &#8211; prin ocupat înțelegând că fumam și citeam presa &#8211; în minusculul sediul local al publicației „Ziua”. Așa încât l-am privit undeva între curios și deranjat, iar el s-a decis să pareze cu un zâmbet, ca să nu adaug și nervos la descriere.<br><br>A devenit distractiv, întrucât nu știa unde să pună umbrela, eu cu atât mai puțin, așa încât ne-am pornit, ca doi neînfricați ziariști de investigație, să căutăm un loc unde s-o plasăm, pe el încurcându-l parpalacul de ploaie, pe mine dorința de a mă întoarce la ale mele.</p>
+
+
+
+<p>Dar apoi s-a așezat pe scaunul din fața mea, am început să povestim și a rămas acolo până duminică, 22 noiembrie 2026.<br><br>Perioada aia în general, primii lui ani de presă în particular, a fost o gigantică, nesfârșită bombă cu haos. Vestigiile economice ale vremurilor trecute se prăbușeau cu un plescăit de negură, marile tunuri începeau să sune în buzunarele noilor genii capitaliste locale, sistemele de forță dădeau semne că s-au plictisit și ar renunța la hainele de fecioară în favoarea noilor vechi măsuri la cătușe, iar politica locală creștea pe, cică, ideologii și naivi de care s-a plictisit repede, executându-i.<br><br>Dacă exista vreun element imperturbabil și fix în raport cu tot spectacolul magmei rezultate din ciocnirea celor două lumi, acela a fost, cu siguranță, Puiu. Sunt convins că o bombă nucleară l-ar fi îngrijorat doar pentru că nu ar mai fi putut lua legătura cu cineva care urma să-i dea un fir de anchetă &#8211; a fost forțat să o ia destul de pe repede înainte, nu era timp de ucenicie.<br><br>N-a fost un om de contre sau conflict, mereu am crezut că melodia lui favorită e „Imagine” de Beatles, dar i-a plăcut să îi ia de guler cu o mână a cuvintelor &#8211; și să nu uităm că vorbim de niște ani în care un lider de sindicat din minerit sau combinat era mai puternic decât un ministru. Nu i-a fost niciodată frică sau poate eram doar tineri și inconștienți.</p>
+
+
+
+<p>Apoi, în noiembrie 2002, am deschis GAZETA de Maramureș, ceva ce a devenit un Woodstock de energie nebună combinat cu o Sagrada Familia a cuvintelor. Iar el a fost, de atunci și până azi, mereu prezent, devenind un liniștit senior în raport cu „minunatul nostru săptămânal” pe care l-a dus ca pe un fiu în familia sa.<br><br>Mai mult decât orice, în meseria asta ne definesc, probabil, acțiunile noastre și caracterizările celor despre care scriem. Dar, dacă ar trebui să aleg un cuvânt care l-a caracterizat, acesta ar fi „onest”. E o profesie în care arzi sau greșești, dar el a fost mereu bun și drept. N-a renunțat, n-a dat înapoi. A fost unul dintre cei mai cinstiți oameni pe care i-am cunoscut.</p>
+
+
+
+<p>A scris apăsat, lustruind cu nesfârșită răbdare articole-sferă în care nimeni, indiferent de gravitatea faptelor dezvăluite, n-a putut să găsească fisuri. A fost mai degrabă un blindat decât o șarjă de cavalerie, dar pentru el eroismul a însemnat respectarea contractului cu cititorii: că va fi corect, documentat și imparțial.<br><br>I-a plăcut să cunoască oameni cu care să-și picteze visele, Teodor Ardelean, doctorul Sabin Nemeș Bota, Ștefan Gonczi, sau cu care să stea de povești până la stelele infinite ale SF-ului pe care l-a iubit atât de mult, doctorul Viorica Cherecheș, Nicolae Bud sau Petre Mitru. Nu l-a apăsat niciodată povara că ar fi un om de modă veche, doar a cuprins-o într-un zâmbet liniștit.<br><br>A fost un „fiți blânzi ca porumbeii!” aruncat într-o lume nebună pe care n-a vrut niciodată să o stăpânească, ci doar să scrie despre ea și să-l accepte cu neliniști și multe greutăți de care nu i-a plăcut să povestească. Singurul lucru în care a fost cu adevărat nebun și descătușat a fost iubirea lui absolută pentru oamenii din redacție, un sentiment calm și blând despre care îi vorbeau doar ochii, văzându-ne agitația și nebunia.</p>
+
+
+
+<p>Iar apoi pleca de la familia lui din redacție pentru a se duce la cea de-acasă, la Claudia, pe care nu și-o tatuase ca ancoră a vieții, dar era, „al meu Tudor” pe care mereu l-a înțeles și protejat, un Sergiu cu care mereu a fost puțin mai aspru, iubindu-l, și o Oana care a fost raza lui secretă de lumină.</p>
+
+
+
+<p>Acum o săptămână, marți, la 6.37, mi-a scris si apoi m-a sunat, era internat la Institutul Inimii din Cluj. M-a rugat să găsesc o soluție pentru o ambulanță care să-l aducă înapoi în oraș. „Trebuie, vreau să vin acasă”. Cine și-ar fi putut lua o asemenea responsabilitate?, dar simțea ceva.<br><br>Iar duminică m-a sunat Sergiu, scaunul din fața mea a rămas, brusc, gol, și din umbrela lui rezemată de perete picura încet apă în formă de lacrimi.<br><br>Ești acasă, prietene&#8230; Să-mi ții un scaun.<br><br>Dan PÂRCĂLAB</p>
+
+
+
+<p style="font-size:20px"><strong><a href="https://www.facebook.com/share/p/1E3HsAAH7D/">Gazeta de Maramureș</a></strong></p>
+
+
+
+<p></p>
+<p>Articolul <a href="https://ziarmaramures.ro/nicolae-teremtus-omagiu-dan-parcalab/">Nicolae Teremtuș a plecat dintre noi. Dan Pârcălab: „Ești acasă, prietene&#8230;”</a> apare prima dată în <a href="https://ziarmaramures.ro">ZiarMM</a>.</p>
 ]]></content:encoded>
-							<wfw:commentRss>https://ziarmm.ro/campanie-de-informare-pentru-tineri-ce-face-europa-pentru-mine/feed/</wfw:commentRss>
-		<slash:comments>0</slash:comments>
-							</item>
+					
+					<wfw:commentRss>https://ziarmaramures.ro/nicolae-teremtus-omagiu-dan-parcalab/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content xmlns:media="http://search.yahoo.com/mrss/" medium="image" type="image/jpeg" url="https://ziarmaramures.ro/wp-content/webpc-passthru.php?src=https://ziarmaramures.ro/wp-content/uploads/2026/11/Nicolae-Teremtus-Gazeta-de-Maramures.jpg&amp;nocache=1" width="1080" height="780" />	</item>
 		<item>
-		<title>Meteo: Ploi anuntate pentru astazi, in Maramures. Temperaturi de 0 grade C la Cavnic si Tg Lapus</title>
-		<link>https://ziarmm.ro/meteo-ploi-anuntate-pentru-astazi-in-maramures-temperaturi-de-0-grade-c-la-cavnic-si-tg-lapus/</link>
-				<comments>https://ziarmm.ro/meteo-ploi-anuntate-pentru-astazi-in-maramures-temperaturi-de-0-grade-c-la-cavnic-si-tg-lapus/#respond</comments>
-				<pubDate>Sat, 14 Dec 2019 09:59:29 +0000</pubDate>
-		<dc:creator><![CDATA[anamaria]]></dc:creator>
-				<category><![CDATA[Important]]></category>
-		<category><![CDATA[maramures]]></category>
-		<category><![CDATA[meteo]]></category>
-		<category><![CDATA[vremea]]></category>
+		<title>Ruleta europeană și ruleta franceză: Care sunt diferențele dintre regulile mesei și structura jocului?</title>
+		<link>https://ziarmaramures.ro/diferente-ruleta-europeana-franceza/</link>
+					<comments>https://ziarmaramures.ro/diferente-ruleta-europeana-franceza/#respond</comments>
+		
+		<dc:creator><![CDATA[ZiarMM]]></dc:creator>
+		<pubDate>Mon, 23 Nov 2026 20:37:00 +0000</pubDate>
+				<category><![CDATA[Sport]]></category>
+		<category><![CDATA[Stirile Zilei]]></category>
+		<category><![CDATA[En Prison]]></category>
+		<category><![CDATA[jocuri de noroc]]></category>
+		<category><![CDATA[La Partage]]></category>
+		<category><![CDATA[Ruleta europeană]]></category>
+		<category><![CDATA[ruleta franceză]]></category>
+		<guid isPermaLink="false">https://ziarmaramures.ro/?p=1255772</guid>
 
-		<guid isPermaLink="false">https://ziarmm.ro/?p=1128076</guid>
-				<description><![CDATA[<p><img width="300" height="187" src="https://ziarmm.ro/wp-content/uploads/2018/10/toamna-maramures-300x187.jpg" class="attachment-medium size-medium wp-post-image" alt="" srcset="https://ziarmm.ro/wp-content/uploads/2018/10/toamna-maramures-300x187.jpg 300w, https://ziarmm.ro/wp-content/uploads/2018/10/toamna-maramures-768x478.jpg 768w, https://ziarmm.ro/wp-content/uploads/2018/10/toamna-maramures-1024x638.jpg 1024w, https://ziarmm.ro/wp-content/uploads/2018/10/toamna-maramures-600x374.jpg 600w, https://ziarmm.ro/wp-content/uploads/2018/10/toamna-maramures-640x398.jpg 640w, https://ziarmm.ro/wp-content/uploads/2018/10/toamna-maramures-e1572851922706.jpg 750w" sizes="(max-width: 300px) 100vw, 300px" /></p>
-<p>Vremea a fost mai calda ieri in judet decat normalul termic al acestei perioada. Cerul a fost temporar noros, dar in cursul serii si al noptii a devenit senin. Vantul a prezentat local intensificari in zona inalta de munte. Cea mai scazuta temperatura s-a inregistrat la Targu Lapus -1 grad Celsius. In zona montana inalta, ...</p>
-<p>The post <a rel="nofollow" href="https://ziarmm.ro/meteo-ploi-anuntate-pentru-astazi-in-maramures-temperaturi-de-0-grade-c-la-cavnic-si-tg-lapus/">Meteo: Ploi anuntate pentru astazi, in Maramures. Temperaturi de 0 grade C la Cavnic si Tg Lapus</a> appeared first on <a rel="nofollow" href="https://ziarmm.ro">ZiarMM</a>.</p>
+					<description><![CDATA[<p>La prima vedere, ruleta europeană și cea franceză seamănă foarte mult. Ruleta are un singur zero (0) și oferă același avantaj de bază al casei, de 2,7%. Totuși, privind masa de pariere și regulile speciale, putem vedea diferențele evidente dintre cele două versiuni de ruletă. În versiunea de ruletă franceză, masa de joc are un [&#8230;]</p>
+<p>Articolul <a href="https://ziarmaramures.ro/diferente-ruleta-europeana-franceza/">Ruleta europeană și ruleta franceză: Care sunt diferențele dintre regulile mesei și structura jocului?</a> apare prima dată în <a href="https://ziarmaramures.ro">ZiarMM</a>.</p>
 ]]></description>
-								<content:encoded><![CDATA[<p><img width="300" height="187" src="https://ziarmm.ro/wp-content/uploads/2018/10/toamna-maramures-300x187.jpg" class="attachment-medium size-medium wp-post-image" alt="" srcset="https://ziarmm.ro/wp-content/uploads/2018/10/toamna-maramures-300x187.jpg 300w, https://ziarmm.ro/wp-content/uploads/2018/10/toamna-maramures-768x478.jpg 768w, https://ziarmm.ro/wp-content/uploads/2018/10/toamna-maramures-1024x638.jpg 1024w, https://ziarmm.ro/wp-content/uploads/2018/10/toamna-maramures-600x374.jpg 600w, https://ziarmm.ro/wp-content/uploads/2018/10/toamna-maramures-640x398.jpg 640w, https://ziarmm.ro/wp-content/uploads/2018/10/toamna-maramures-e1572851922706.jpg 750w" sizes="(max-width: 300px) 100vw, 300px" /></p><div class="pf-content"><p><img class="size-full wp-image-1108571 aligncenter" src="https://ziarmm.ro/wp-content/uploads/2018/10/toamna-maramures-e1572851922706.jpg" alt="" width="750" height="467" />Vremea a fost mai calda ieri in judet decat normalul termic al acestei perioada. Cerul a fost temporar noros, dar in cursul serii si al noptii a devenit senin. Vantul a prezentat local intensificari in zona inalta de munte. Cea mai scazuta temperatura s-a inregistrat la Targu Lapus -1 grad Celsius.</p>
-<p>In zona montana inalta, local, vantul prezinta intensificari. Strat de zapada este prezent doar in zona inalta de munte si masoara 3 cm la Vf. Iezer.</p>
-<p>Cerul va fi in prima parte a zilei de astazi temporar noros, iar treptat se va innora si vor cadea local precipitatii sub forma de ploaie dupa-amiaza, seara si noaptea. Temperaturilemaxime vor fi cuprinse intre 7 si 11 grade,iar cele minime intre 0 si 5 grade. Vantul va prezentat intensificari in zona montana inalta. Izolat vor fi conditii de ceata. Valori ale temperaturii aerului: 0 grade Celsius la Targu Lapus si Cavnic, 1 grad Celsius la Borsa, Viseu de Sus, Sighetu Marmatiei si Baia Sprie, 2 grade Celsius la Ocna Sugatag, 3 grade Celsius la Somcuta Mare si Seini, 5 grade Celsius in Baia Mare. Vremea se mentine si astazi mai calda in judet fata de normalul termic al perioadei.</p>
-<p>Carosabilul sectoarelor de drumuri nationale este curat si uscat. Sunt tronsoane de drum in zona inalta de munte, care au partea carosabila partial umeda. Vizibilitatea in trafic este buna.</p>
-<p>Debitele si nivelurile principalelor cursuri de apa au fost in usoara scadere. Nu au fost semnalate probleme.</p>
-<p>Informatii: CJSU Maramures//<strong>ZiarMM.ro</strong></p>
-</div><div class="swp-content-locator"></div><p>The post <a rel="nofollow" href="https://ziarmm.ro/meteo-ploi-anuntate-pentru-astazi-in-maramures-temperaturi-de-0-grade-c-la-cavnic-si-tg-lapus/">Meteo: Ploi anuntate pentru astazi, in Maramures. Temperaturi de 0 grade C la Cavnic si Tg Lapus</a> appeared first on <a rel="nofollow" href="https://ziarmm.ro">ZiarMM</a>.</p>
+										<content:encoded><![CDATA[
+<p>La prima vedere, ruleta europeană și cea franceză seamănă foarte mult. Ruleta are un singur zero (0) și oferă același avantaj de bază al casei, de 2,7%. Totuși, privind masa de pariere și regulile speciale, putem vedea diferențele evidente dintre cele două versiuni de ruletă.</p>
+
+
+
+<p>În versiunea de ruletă franceză, masa de joc are un design diferit, iar denumirile pariurilor sunt trecute la unii furnizori în limba franceză. De exemplu, secvența de numere de la 19 la 36 are denumirea „Passe”, iar de la 1-18 „Manque”.</p>
+
+
+
+<p>Dincolo de aceste mici diferențe, ruleta franceză include și reguli complet diferite, care nu se găsesc în vreo altă versiune. Este vorba despre regulile La Partage și En Prison. În funcție de versiunea jocului, ele se aplică doar pariurilor pe culoare, par/impar și 1-18/19-36, în momentul în care bila se oprește pe zero. În fiecare variantă, jucătorul primește o a doua șansă, ceea ce înseamnă că avantajul casei pentru acest tip de pariuri este micșorat.</p>
+
+
+
+<p>Ruleta franceză este similară celei mai comune variante (ruleta europeană), dar, conform informațiilor prezentate în secțiunea TopBet <a href="https://topbet.ro/ro/live-casino">casino live</a>, include adesea reguli extra avantajoase precum „La Partage”, care returnează jumătate din miză pe pariurile exterioare dacă bila cade pe Zero.</p>
+
+
+
+<h2 class="wp-block-heading">Regulile La Partage și En Prison la ruleta franceză</h2>
+
+
+
+<p>În funcție de variantă, la mesele de ruletă franceză se poate aplica una dintre următoarele reguli</p>
+
+
+
+<p>– La Partage &#8211; În cazul în care bila se oprește pe Zero (0), pariurile exterioare (culoare, par/impar, 1-18/19 36) sunt împărțite. Astfel, jucătorul primește jumătate înapoi din miza plasată, iar cealaltă este pierdută. Astfel, avantajul casei pe acest tip de pariuri este de 1,35%.<br>– En Prison &#8211; Este o alternativă a regulii de mai sus, care are un format diferit. În momentul în care bila se oprește pe Zero, miza nu este pierdută pe loc, ci este folosită pentru următorul pariu. Dacă la pariul următor rezultatul este pozitiv, jucătorul primește înapoi miza inițială. În schimb, dacă pierde, miza este pierdută. Practic, primește o șansă în plus, iar avantajul casei este tot de 1,35% pentru această categorie de pariuri.</p>
+
+
+
+<h2 class="wp-block-heading">Există diferențe în desfășurarea rundelor?</h2>
+
+
+
+<p>Din punctul de vedere al mecanismului propriu-zis, cele două variante funcționează aproape identic. Dealerul deschide perioada de plasare a mizelor, lansează bila, anunță închiderea pariurilor și urmărește stabilirea rezultatului.</p>
+
+
+
+<p>Diferențele apar în momentul în care trebuie aplicate regulile specifice mesei, în special atunci când rezultatul este zero. În funcție de varianta disponibilă, dealerul trebuie să gestioneze returnarea parțială a unei mize sau păstrarea temporară a acesteia pentru runda următoare.</p>
+
+
+
+<h2 class="wp-block-heading">Avantajul Casei, cea mai mare diferență</h2>
+
+
+
+<p>Pentru cei care mizează pe pariurile exterioare, diferența dintre cele două versiuni este chiar notabilă. Una este să efectuezi un pariu în care avantajul casei este de 2,7% și altceva este când avantajul scade la 1,35%, așa cum se întâmplă la mesele de ruletă franceză la care se aplică fie regula La Partage, fie En Prison. În schimb, pentru cei care mizează pe pariurile interioare, diferențele nu se observă, cu excepția celor privind aspectul mesei.</p>
+
+
+
+<p>Indiferent de varianta aleasă, ruleta este doar un joc de noroc, în care obiectivul principal trebuie să fie divertismentul. Stabilirea unui buget pentru fiecare sesiune, în așa fel încât viața de zi cu zi să nu fie afectată, este o metodă pentru a păstra <a href="https://jocresponsabil.ro/programul-joc-responsabil/">principiile jocului responsabil</a>. Evită sesiunile lungi, deoarece acestea pot cauza oboseală, iar capacitatea de concentrare ar putea fi afectată.</p>
+
+
+
+<p></p>
+<p>Articolul <a href="https://ziarmaramures.ro/diferente-ruleta-europeana-franceza/">Ruleta europeană și ruleta franceză: Care sunt diferențele dintre regulile mesei și structura jocului?</a> apare prima dată în <a href="https://ziarmaramures.ro">ZiarMM</a>.</p>
 ]]></content:encoded>
-							<wfw:commentRss>https://ziarmm.ro/meteo-ploi-anuntate-pentru-astazi-in-maramures-temperaturi-de-0-grade-c-la-cavnic-si-tg-lapus/feed/</wfw:commentRss>
-		<slash:comments>0</slash:comments>
-							</item>
+					
+					<wfw:commentRss>https://ziarmaramures.ro/diferente-ruleta-europeana-franceza/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content xmlns:media="http://search.yahoo.com/mrss/" medium="image" type="image/jpeg" url="https://ziarmaramures.ro/wp-content/webpc-passthru.php?src=https://ziarmaramures.ro/wp-content/uploads/2026/11/diferente-ruleta-europeana-franceza.jpg&amp;nocache=1" width="1200" height="800" />	</item>
 		<item>
-		<title>CSM Stiinta Baia Mare, Campioana Romaniei la rugby premiata de Consiliul Judetean Maramures</title>
-		<link>https://ziarmm.ro/csm-stiinta-baia-mare-campioana-romaniei-la-rugby-premiata-de-consiliul-judetean-maramures/</link>
-				<comments>https://ziarmm.ro/csm-stiinta-baia-mare-campioana-romaniei-la-rugby-premiata-de-consiliul-judetean-maramures/#respond</comments>
-				<pubDate>Sat, 14 Dec 2019 09:00:00 +0000</pubDate>
-		<dc:creator><![CDATA[anamaria]]></dc:creator>
-				<category><![CDATA[Important]]></category>
-		<category><![CDATA[campioana romaniei]]></category>
-		<category><![CDATA[cj maramures]]></category>
-		<category><![CDATA[premiati]]></category>
-		<category><![CDATA[rugby]]></category>
-		<category><![CDATA[sportivi]]></category>
-		<category><![CDATA[stiinta baia mare]]></category>
+		<title>Legătura feroviară cu Sighetu Marmației, întreruptă. Partidul Maramureșenilor cere asumarea răspunderii</title>
+		<link>https://ziarmaramures.ro/legatura-feroviara-sighetu-marmatiei-intrerupta/</link>
+					<comments>https://ziarmaramures.ro/legatura-feroviara-sighetu-marmatiei-intrerupta/#respond</comments>
+		
+		<dc:creator><![CDATA[ZiarMM]]></dc:creator>
+		<pubDate>Fri, 20 Nov 2026 08:13:00 +0000</pubDate>
+				<category><![CDATA[Maramureș]]></category>
+		<category><![CDATA[Stirile Zilei]]></category>
+		<category><![CDATA[CFR SA]]></category>
+		<category><![CDATA[Consiliul Județean Maramureș]]></category>
+		<category><![CDATA[Dealul Ștefăniței]]></category>
+		<category><![CDATA[legătura feroviară Sighetu Marmației]]></category>
+		<category><![CDATA[transport feroviar Maramureș]]></category>
+		<category><![CDATA[Vasile Vlașin]]></category>
+		<guid isPermaLink="false">https://ziarmaramures.ro/?p=1255728</guid>
 
-		<guid isPermaLink="false">https://ziarmm.ro/?p=1128002</guid>
-				<description><![CDATA[<p><img width="300" height="208" src="https://ziarmm.ro/wp-content/uploads/2019/12/3diplome-rugby-300x208.png" class="attachment-medium size-medium wp-post-image" alt="" srcset="https://ziarmm.ro/wp-content/uploads/2019/12/3diplome-rugby-300x208.png 300w, https://ziarmm.ro/wp-content/uploads/2019/12/3diplome-rugby-1024x708.png 1024w, https://ziarmm.ro/wp-content/uploads/2019/12/3diplome-rugby-768x531.png 768w, https://ziarmm.ro/wp-content/uploads/2019/12/3diplome-rugby-1536x1063.png 1536w, https://ziarmm.ro/wp-content/uploads/2019/12/3diplome-rugby-e1576228796306.png 750w" sizes="(max-width: 300px) 100vw, 300px" /></p>
-<p>La sedinta extraordinara a Consiliului Judetean Maramures, care s-a desfasurat joi, 12 decembrie 2019, alaturi de consilierii judeteni si de aparatul propriu al institutiei s-au aflat mare parte dintre reprezentantii Campioanei Romaniei la rugby, respectiv jucatorii, antrenorii si staff-ul tehnic al CSM Stiinta Baia Mare. ”Le dorim bun venit la Palatul Administrativ, in casa Consiliului ...</p>
-<p>The post <a rel="nofollow" href="https://ziarmm.ro/csm-stiinta-baia-mare-campioana-romaniei-la-rugby-premiata-de-consiliul-judetean-maramures/">CSM Stiinta Baia Mare, Campioana Romaniei la rugby premiata de Consiliul Judetean Maramures</a> appeared first on <a rel="nofollow" href="https://ziarmm.ro">ZiarMM</a>.</p>
+					<description><![CDATA[<p>Legătura feroviară Sighetu Marmației cu restul rețelei naționale a fost întreruptă după suspendarea circulației trenurilor între Telciu și Dealul Ștefăniței. Decizia a intrat în vigoare joi, 19 noiembrie, și a fost luată din motive de siguranță, în urma unei expertize tehnice asupra unui viaduct. Situația a provocat o reacție din partea Partidului Maramureșenilor. Formațiunea condamnă [&#8230;]</p>
+<p>Articolul <a href="https://ziarmaramures.ro/legatura-feroviara-sighetu-marmatiei-intrerupta/">Legătura feroviară cu Sighetu Marmației, întreruptă. Partidul Maramureșenilor cere asumarea răspunderii</a> apare prima dată în <a href="https://ziarmaramures.ro">ZiarMM</a>.</p>
 ]]></description>
-								<content:encoded><![CDATA[<p><img width="300" height="208" src="https://ziarmm.ro/wp-content/uploads/2019/12/3diplome-rugby-300x208.png" class="attachment-medium size-medium wp-post-image" alt="" srcset="https://ziarmm.ro/wp-content/uploads/2019/12/3diplome-rugby-300x208.png 300w, https://ziarmm.ro/wp-content/uploads/2019/12/3diplome-rugby-1024x708.png 1024w, https://ziarmm.ro/wp-content/uploads/2019/12/3diplome-rugby-768x531.png 768w, https://ziarmm.ro/wp-content/uploads/2019/12/3diplome-rugby-1536x1063.png 1536w, https://ziarmm.ro/wp-content/uploads/2019/12/3diplome-rugby-e1576228796306.png 750w" sizes="(max-width: 300px) 100vw, 300px" /></p><div class="pf-content"><p><img class="size-full wp-image-1128003 aligncenter" src="https://ziarmm.ro/wp-content/uploads/2019/12/3diplome-rugby-e1576228796306.png" alt="" width="750" height="519" /> La sedinta extraordinara a Consiliului Judetean Maramures, care s-a desfasurat joi, 12 decembrie 2019, alaturi de consilierii judeteni si de aparatul propriu al institutiei s-au aflat mare parte dintre reprezentantii Campioanei Romaniei la rugby, respectiv jucatorii, antrenorii si staff-ul tehnic al CSM Stiinta Baia Mare.</p>
-<p>”Le dorim bun venit la Palatul Administrativ, in casa Consiliului Judetean, campionilor de la CSM Stiinta Baia Mare, dar si antrenorilor, staffului tehnic si presedintelui cublului, Calin Matei. Ma bucura faptul ca Maramuresul se afla pe harta performantei sportive in Romania cu o echipa campioana, echipa care a obtinut, in rugby, cea mai inalta performanta si in 2019. Recent, am premiat fiecare jucator al echipei cu o suma de bani, iar acum, prin oferirea acestor diplome onorifice, de merit, ne aratam recunostinta pentru munca pe care o depun cu totii zi de zi”, a precizat presedintele Consiliului Judetean Maramures, care a invitat, apoi, la microfon, toti reprezentantii grupurilor politice, pentru a adresa cateva cuvinte campioanei Romaniei la rugby, CSM Stiinta Baia Mare.</p>
-<p>Marinel Kovacs, liderul de grup al PNL a mentionat faptul ca, alaturi de conducerea Consiliului Judetean si de consilierii judeteni, grupul liberal transmite cele mai sincere felicitari echipei de rugby, dar si presedintelui Calin Matei, pentru efortul de a mentine stindardul tot mai sus, de mai bine de un deceniu.</p>
-<p>”In sport nu poti face performanta daca cineva nu pune suflet si nu se implica total, fapt pentru care, cred ca toti colegii sunt in asentimentul meu cand spun ca munca depusa de Calin Matei, in fruntea clubului, este una titanica. Sunt convins ca in clipa in care va alege sa se retraga, oricine va veni in locul sau va avea o misiune dificila”, a subliniat Marinel Kovacs.</p>
-<p>A luat apoi cuvantul vicepresedintele George Moldovan, care a vorbit in numele grupului PMP Maramures si a subliniat faptul ca echipa de rugby CSM Stiinta Baia Mare este o mandrie nu doar pentru Baia Mare si Maramures, ci pentru intreaga tara.</p>
-<p>Cuvinte apreciative a avut si liderul grupului PSD, Anton Rohian, care a punctat faptul ca, desi au fost momente dificile in ultimele doua decenii, Calin Matei a crezut in echipa, in cunostintele sale si prin tot ce a facut a adus un plus valoare clubului. Ultimul la cuvant s-a inscris Gheorghe Mihai Barlea, care a dorit sa se alature colegilor consilieri si sa ii multumeasca lui Calin Matei pentru colaborare, dar, totodata, sa felicite toti sportivii care au aratat dedicare in activitatea lor.</p>
-<p><img class="size-full wp-image-1128004 aligncenter" src="https://ziarmm.ro/wp-content/uploads/2019/12/7diplome-rugby-e1576228845523.png" alt="" width="750" height="640" />Acest moment special a fost inchis de presedintele campioanei Romaniei la rugby, Calin Matei, care a multumit pentru toate cuvintele frumoase care au fost adresate, dar a subliniat faptul ca, fara acesti jucatori, performanta din Baia Mare nu ar exista.</p>
-<p>”Poti sa pui suflet, poti sa-ti doresti, poti sa ai bani si vointa, daca nu ai echipa si daca jucatorii tai nu dau dovada de spirit de echipa, nu vei reusi! Anul acesta se implinesc 11 ani de cand CSM Stiinta Baia Mare nu a coborat mai jos de locul doi, iar din 11 ani, in sase ani a fost campioana a Romaniei la rugby, iar in cinci ani a fost vicecampioana. Si am un anunt important de facut, incepand cu primavara anului 2020, in Baia Mare vom putea asista la meciuri si mai importante, la meciuri in campionatele europene. Sa fii locul I la nivel de tara este o adevarata performanta, iar daca nu era Consiliul Judetean Maramures, echipa de rugby ar fi fost inchisa de ani de zile. Tocmai de aceea doresc sa multumesc tuturor pentru sprijinul acordat acestor minunati baieti”, a conchis Calin Matei, presedintele CSM Stiinta Baia Mare.</p>
-<p>La final, sportivii au primit diplomele de merit pentru intregul efort depus in obtinerea acestei performante sportive.</p>
-<p><strong>ZiarMM.ro</strong></p>
-</div><div class="swp-content-locator"></div><p>The post <a rel="nofollow" href="https://ziarmm.ro/csm-stiinta-baia-mare-campioana-romaniei-la-rugby-premiata-de-consiliul-judetean-maramures/">CSM Stiinta Baia Mare, Campioana Romaniei la rugby premiata de Consiliul Judetean Maramures</a> appeared first on <a rel="nofollow" href="https://ziarmm.ro">ZiarMM</a>.</p>
+										<content:encoded><![CDATA[
+<p>Legătura feroviară Sighetu Marmației cu restul rețelei naționale a fost întreruptă după suspendarea circulației trenurilor între Telciu și Dealul Ștefăniței. Decizia a intrat în vigoare joi, 19 noiembrie, și a fost luată din motive de siguranță, în urma unei expertize tehnice asupra unui viaduct.</p>
+
+
+
+<p>Situația a provocat o reacție din partea Partidului Maramureșenilor. Formațiunea condamnă ceea ce numește un eșec al reprezentanților politici ai județului și cere asumarea răspunderii pentru lipsa investițiilor în infrastructura feroviară.</p>
+
+
+
+<h2 class="wp-block-heading">De ce a fost suspendată circulația trenurilor</h2>
+
+
+
+<p>Potrivit <a href="https://cfr.ro/18-noiembrie-2026-cfr-s-a-suspenda-circulatia-feroviara-intre-statiile-cf-telciu-si-dealul-stefanitei-incepand-cu-19/?utm_source=chatgpt.com">CFR SA</a>, circulația feroviară a fost suspendată pe sectorul Telciu–Dealul Ștefăniței, de pe linia Salva–Sighetu Marmației, în urma concluziilor unei expertize tehnice. Viaductul afectat se află la kilometrul 28+240 și a fost construit în anul 1948. Structura are o lungime de 99,4 metri și necesită lucrări de reabilitare pentru restabilirea condițiilor de siguranță.</p>
+
+
+
+<p>Pentru intervenție a fost încheiat un contract de proiectare și execuție în valoare de aproximativ 29,7 milioane de lei, fără TVA. Contractul, semnat în august 2026, este derulat de STRABAG.</p>
+
+
+
+<p>CFR SA precizează că reluarea circulației va avea loc după finalizarea lucrărilor și verificarea condițiilor de siguranță. Deocamdată, nu a fost comunicată o dată exactă pentru redeschiderea tronsonului.</p>
+
+
+
+<h2 class="wp-block-heading">Ce se întâmplă cu transportul feroviar în Maramureș</h2>
+
+
+
+<p>Suspendarea circulației pe sectorul Telciu–Dealul Ștefăniței întrerupe legătura directă pe calea ferată dintre Sighetu Marmației și restul rețelei naționale.</p>
+
+
+
+<p>Separat, a fost anunțată menținerea circulației unui automotor pe relația Sighetu Marmației–Vișeu de Jos, pentru transportul călătorilor din zonă. Această soluție permite continuarea unor deplasări locale, însă nu înlocuiește conexiunea feroviară spre Salva.</p>
+
+
+
+<p>CFR SA a notificat operatorul CFR Călători și Autoritatea pentru Reformă Feroviară pentru stabilirea măsurilor necesare asigurării transportului de călători. Printre variantele analizate se numără și transbordarea rutieră pe sectorul afectat.</p>
+
+
+
+<h2 class="wp-block-heading">Partidul Maramureșenilor cere demisii</h2>
+
+
+
+<p>În comunicatul transmis public, Partidul Maramureșenilor critică actualii și foștii reprezentanți politici ai județului, pe care îi consideră responsabili pentru lipsa rezultatelor în modernizarea infrastructurii feroviare.</p>
+
+
+
+<p>Formațiunea cere conducerii Consiliului Județean și parlamentarilor din Maramureș să își asume răspunderea. De asemenea, solicită foștilor demnitari care au avut atribuții și influență în mandatele anterioare să ofere explicații publice.</p>
+
+
+
+<p class="editorial-quote">„Maramureșul nu cere favoruri. Cere respect, investiții și o legătură sigură și funcțională cu restul țării.”</p>
+
+
+
+<p class="quote-author">Partidul Maramureșenilor</p>
+
+
+
+<p>Președintele formațiunii, Vasile Vlașin, anunță că partidul va urmări demersurile pentru redeschiderea liniei și va solicita termene certe, informarea publică și soluții pentru călători.</p>
+
+
+
+<p>Închiderea tronsonului Telciu–Dealul Ștefăniței readuce în atenție problemele infrastructurii feroviare din Maramureș și impactul acestora asupra mobilității locuitorilor. Până la finalizarea lucrărilor, călătorii vor trebui să țină cont de modificările transportului pe această rută.</p>
+
+
+
+<p style="font-size:23px"><strong>ZiarMM</strong></p>
+
+
+
+<p>Vezi și alte articole din categoria <a href="https://ziarmaramures.ro/categorie/stiri-maramures/">Maramureș</a>.</p>
+
+
+
+<p></p>
+<p>Articolul <a href="https://ziarmaramures.ro/legatura-feroviara-sighetu-marmatiei-intrerupta/">Legătura feroviară cu Sighetu Marmației, întreruptă. Partidul Maramureșenilor cere asumarea răspunderii</a> apare prima dată în <a href="https://ziarmaramures.ro">ZiarMM</a>.</p>
 ]]></content:encoded>
-							<wfw:commentRss>https://ziarmm.ro/csm-stiinta-baia-mare-campioana-romaniei-la-rugby-premiata-de-consiliul-judetean-maramures/feed/</wfw:commentRss>
-		<slash:comments>0</slash:comments>
-							</item>
+					
+					<wfw:commentRss>https://ziarmaramures.ro/legatura-feroviara-sighetu-marmatiei-intrerupta/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content xmlns:media="http://search.yahoo.com/mrss/" medium="image" type="image/jpeg" url="https://ziarmaramures.ro/wp-content/webpc-passthru.php?src=https://ziarmaramures.ro/wp-content/uploads/2026/11/legatura-feroviara-sighetu-marmatiei-circulatie-suspendata.jpg.jpg&amp;nocache=1" width="2048" height="1365" />	</item>
 		<item>
-		<title>Colectie de tip muzeal dedicata culturii hutule, in comuna Repedea</title>
-		<link>https://ziarmm.ro/colectie-de-tip-muzeal-dedicata-culturii-hutule-in-comuna-repedea/</link>
-				<comments>https://ziarmm.ro/colectie-de-tip-muzeal-dedicata-culturii-hutule-in-comuna-repedea/#respond</comments>
-				<pubDate>Sat, 14 Dec 2019 08:00:31 +0000</pubDate>
-		<dc:creator><![CDATA[anamaria]]></dc:creator>
-				<category><![CDATA[Important]]></category>
-		<category><![CDATA[cj maramures]]></category>
-		<category><![CDATA[colectie]]></category>
-		<category><![CDATA[deschidere]]></category>
-		<category><![CDATA[hutulii maramureseni]]></category>
-		<category><![CDATA[maramures]]></category>
-		<category><![CDATA[repedea]]></category>
-		<category><![CDATA[vizitatori]]></category>
+		<title>DGASPC Maramureș: Copiii din casele de tip familial au creat măști inspirate din tradițiile maramureșene</title>
+		<link>https://ziarmaramures.ro/dgaspc-maramures-expozitie-masti-copii/</link>
+					<comments>https://ziarmaramures.ro/dgaspc-maramures-expozitie-masti-copii/#respond</comments>
+		
+		<dc:creator><![CDATA[ZiarMM]]></dc:creator>
+		<pubDate>Thu, 19 Nov 2026 13:17:00 +0000</pubDate>
+				<category><![CDATA[Maramureș]]></category>
+		<category><![CDATA[Social]]></category>
+		<category><![CDATA[artă populară]]></category>
+		<category><![CDATA[DGASPC Maramureș]]></category>
+		<category><![CDATA[expoziție măști]]></category>
+		<category><![CDATA[Obrăzare maramureșene]]></category>
+		<category><![CDATA[tradiții maramureșene]]></category>
+		<guid isPermaLink="false">https://ziarmaramures.ro/?p=1255740</guid>
 
-		<guid isPermaLink="false">https://ziarmm.ro/?p=1127999</guid>
-				<description><![CDATA[<p><img width="300" height="199" src="https://ziarmm.ro/wp-content/uploads/2019/12/Nicolae-Misulec-cj-maramures-300x199.jpg" class="attachment-medium size-medium wp-post-image" alt="" srcset="https://ziarmm.ro/wp-content/uploads/2019/12/Nicolae-Misulec-cj-maramures-300x199.jpg 300w, https://ziarmm.ro/wp-content/uploads/2019/12/Nicolae-Misulec-cj-maramures-768x510.jpg 768w, https://ziarmm.ro/wp-content/uploads/2019/12/Nicolae-Misulec-cj-maramures-765x510.jpg 765w, https://ziarmm.ro/wp-content/uploads/2019/12/Nicolae-Misulec-cj-maramures-e1576228229961.jpg 750w" sizes="(max-width: 300px) 100vw, 300px" /></p>
-<p>Fundatia Ucrainienilor Hutuli din Romania, in parteneriat cu Asociatia Sinaptica – Maramures, printr-o cofinantare a Fondului Cultural National au pus bazele Colectiei Hutulii Maramureseni, initiativa prin care o fosta constructie-anexa a fost refunctionalizata si amenajata cu obiecte specifice culturii traditionale a hutulilor. Colectia Hutulii Maramureseni si-a deschis portile pentru vizitatori si pe langa obiectele de ...</p>
-<p>The post <a rel="nofollow" href="https://ziarmm.ro/colectie-de-tip-muzeal-dedicata-culturii-hutule-in-comuna-repedea/">Colectie de tip muzeal dedicata culturii hutule, in comuna Repedea</a> appeared first on <a rel="nofollow" href="https://ziarmm.ro">ZiarMM</a>.</p>
+					<description><![CDATA[<p>Creativitatea, imaginația și tradițiile maramureșene s-au împletit într-o activitate specială pentru copiii din casele de tip familial ale DGASPC Maramureș. Lucrările realizate de aceștia au fost prezentate în cadrul expoziției „Obrăzare maramureșene – datină și mister”, găzduită de Casa de Cultură din Baia Sprie. Copiii din patru case de tip familial au participat la vernisaj, [&#8230;]</p>
+<p>Articolul <a href="https://ziarmaramures.ro/dgaspc-maramures-expozitie-masti-copii/">DGASPC Maramureș: Copiii din casele de tip familial au creat măști inspirate din tradițiile maramureșene</a> apare prima dată în <a href="https://ziarmaramures.ro">ZiarMM</a>.</p>
 ]]></description>
-								<content:encoded><![CDATA[<p><img width="300" height="199" src="https://ziarmm.ro/wp-content/uploads/2019/12/Nicolae-Misulec-cj-maramures-300x199.jpg" class="attachment-medium size-medium wp-post-image" alt="" srcset="https://ziarmm.ro/wp-content/uploads/2019/12/Nicolae-Misulec-cj-maramures-300x199.jpg 300w, https://ziarmm.ro/wp-content/uploads/2019/12/Nicolae-Misulec-cj-maramures-768x510.jpg 768w, https://ziarmm.ro/wp-content/uploads/2019/12/Nicolae-Misulec-cj-maramures-765x510.jpg 765w, https://ziarmm.ro/wp-content/uploads/2019/12/Nicolae-Misulec-cj-maramures-e1576228229961.jpg 750w" sizes="(max-width: 300px) 100vw, 300px" /></p><div class="pf-content"><p><img class="size-full wp-image-1128001 aligncenter" src="https://ziarmm.ro/wp-content/uploads/2019/12/Nicolae-Misulec-cj-maramures-e1576228229961.jpg" alt="" width="750" height="498" />Fundatia Ucrainienilor Hutuli din Romania, in parteneriat cu Asociatia Sinaptica – Maramures, printr-o cofinantare a Fondului Cultural National au pus bazele Colectiei Hutulii Maramureseni, initiativa prin care o fosta constructie-anexa a fost refunctionalizata si amenajata cu obiecte specifice culturii traditionale a hutulilor.</p>
-<p>Colectia Hutulii Maramureseni si-a deschis portile pentru vizitatori si pe langa obiectele de decor, care spun povestea hutulilor, aduce in atentia publicului si lucrari de arta contemporana prin care sunt prezentate peisaje culturale din zona etnografica Valea Ruscovei.</p>
-<p>Reprezentantul comunitatii ucrainene in administratia judeteana, Nicolae Misulec, a prezentat in plenul sedintei extraordinare a Consitiului Judetean Maramures proiectul muzeal al culturii hutule, multumind in numele minoritatii ucrainene pentru sustinerea primita in conservarea mostenirii materiale si imateriale a acesteia.</p>
-<p><strong>Nicolae Misulec, consilier judetean:</strong> &#8220;Vreau sa multumesc poporului roman pentru sprijinul acordat minoritatii ucrainene, dar si Maramuresului pentru ca spune povestea culturii hutule. Pe aceasta cale, le lansez tuturor maramuresenilor invitatia de a vizita acest muzeu din comuna Repedea, luandu-mi, la randul meu, angajamentul ca voi multumi Romaniei pentru tot ceea ce a facut pentru ucraineni, ori de cate ori voi reprezenta Maramuresul in Ucraina.”</p>
-<p>Fundatia Ucrainenilor Hutuli din Romania isi propune intregirea colectiei muzeale, facand apel la cei care doresc sa sprijine proiectul prin donarea de obiecte, fotografii sau inscrisuri vechi, care sa reflecte cat mai fidel cultura materiala hutula.</p>
-<p><strong>ZiarMM.ro</strong></p>
-</div><div class="swp-content-locator"></div><p>The post <a rel="nofollow" href="https://ziarmm.ro/colectie-de-tip-muzeal-dedicata-culturii-hutule-in-comuna-repedea/">Colectie de tip muzeal dedicata culturii hutule, in comuna Repedea</a> appeared first on <a rel="nofollow" href="https://ziarmm.ro">ZiarMM</a>.</p>
-]]></content:encoded>
-							<wfw:commentRss>https://ziarmm.ro/colectie-de-tip-muzeal-dedicata-culturii-hutule-in-comuna-repedea/feed/</wfw:commentRss>
-		<slash:comments>0</slash:comments>
-							</item>
-		<item>
-		<title>Aeroportul International Maramures: Dezvoltarea curselor de linie, charter si cargo, plus un nou terminal</title>
-		<link>https://ziarmm.ro/aeroportul-international-maramures-dezvoltarea-curselor-de-linie-charter-si-cargo-plus-un-nou-terminal/</link>
-				<comments>https://ziarmm.ro/aeroportul-international-maramures-dezvoltarea-curselor-de-linie-charter-si-cargo-plus-un-nou-terminal/#respond</comments>
-				<pubDate>Sat, 14 Dec 2019 07:00:51 +0000</pubDate>
-		<dc:creator><![CDATA[anamaria]]></dc:creator>
-				<category><![CDATA[Stirea zilei]]></category>
-		<category><![CDATA[aeroportul international maramures]]></category>
-		<category><![CDATA[baia mare]]></category>
-		<category><![CDATA[cargo]]></category>
-		<category><![CDATA[charter]]></category>
-		<category><![CDATA[cj maramures]]></category>
-		<category><![CDATA[investitii]]></category>
-		<category><![CDATA[linii aeriene]]></category>
-		<category><![CDATA[un nou terminal]]></category>
+										<content:encoded><![CDATA[
+<p>Creativitatea, imaginația și tradițiile maramureșene s-au împletit într-o activitate specială pentru copiii din casele de tip familial ale DGASPC Maramureș. Lucrările realizate de aceștia au fost prezentate în cadrul expoziției „Obrăzare maramureșene – datină și mister”, găzduită de Casa de Cultură din Baia Sprie.</p>
 
-		<guid isPermaLink="false">https://ziarmm.ro/?p=1127996</guid>
-				<description><![CDATA[<p><img width="300" height="225" src="https://ziarmm.ro/wp-content/uploads/2019/12/aeroport-MM3-300x225.jpg" class="attachment-medium size-medium wp-post-image" alt="" srcset="https://ziarmm.ro/wp-content/uploads/2019/12/aeroport-MM3-300x225.jpg 300w, https://ziarmm.ro/wp-content/uploads/2019/12/aeroport-MM3-768x576.jpg 768w, https://ziarmm.ro/wp-content/uploads/2019/12/aeroport-MM3-e1576227735720.jpg 750w" sizes="(max-width: 300px) 100vw, 300px" /></p>
-<p>Doar in anul 2019, Consiliul Judetean Maramures a acordat 20 de milioane de lei Aeroportului International ”Maramures”, suma de 13 milioane fiind folosita pentru investitii. Insa alocarile financiare nu se opresc aici deoarece se va incerca, in perioada urmatoare, dezvoltarea celor trei componente de trafic pe Aeroportul International: cursele de linie, cursele charter si cursele ...</p>
-<p>The post <a rel="nofollow" href="https://ziarmm.ro/aeroportul-international-maramures-dezvoltarea-curselor-de-linie-charter-si-cargo-plus-un-nou-terminal/">Aeroportul International Maramures: Dezvoltarea curselor de linie, charter si cargo, plus un nou terminal</a> appeared first on <a rel="nofollow" href="https://ziarmm.ro">ZiarMM</a>.</p>
-]]></description>
-								<content:encoded><![CDATA[<p><img width="300" height="225" src="https://ziarmm.ro/wp-content/uploads/2019/12/aeroport-MM3-300x225.jpg" class="attachment-medium size-medium wp-post-image" alt="" srcset="https://ziarmm.ro/wp-content/uploads/2019/12/aeroport-MM3-300x225.jpg 300w, https://ziarmm.ro/wp-content/uploads/2019/12/aeroport-MM3-768x576.jpg 768w, https://ziarmm.ro/wp-content/uploads/2019/12/aeroport-MM3-e1576227735720.jpg 750w" sizes="(max-width: 300px) 100vw, 300px" /></p><div class="pf-content"><p><img class="size-full wp-image-1127997 aligncenter" src="https://ziarmm.ro/wp-content/uploads/2019/12/aeroport-MM3-e1576227735720.jpg" alt="" width="750" height="563" />Doar in anul 2019, Consiliul Judetean Maramures a acordat 20 de milioane de lei Aeroportului International ”Maramures”, suma de 13 milioane fiind folosita pentru investitii. Insa alocarile financiare nu se opresc aici deoarece se va incerca, in perioada urmatoare, dezvoltarea celor trei componente de trafic pe Aeroportul International: cursele de linie, cursele charter si cursele cargo.</p>
-<p>”Pentru acestea din urma, insa, sunt necesare parteneriate cu agentii economici, dar si implicarea Guvernului, care speram sa prevada si pentru viitor scheme de investitii pentru agentii economici din Maramures. Fac din nou un apel la parlamentari, deoarece cu totii trebuie sa ne dam mana, indiferent de culoarea politica si sa sustinem in Parlamentul Romaniei investitiile pentru judetul nostru. Schemele de ajutor de stat si programele de dezvoltare a judetului Maramures trebuie sa fie din nou prioritizate, asa cum au fost in anii trecuti”, a declarat seful administratiei judetene.</p>
-<p><strong>Un nou terminal</strong></p>
-<p>Pana la finalul anului in curs, administratia Aeroportului International &#8220;Maramures&#8221; isi propune finalizarea documentatiei in vederea depunerii cererii de finantare europeana, din fonduri nerambursabile, in cadrul Programului Operational de Infrastructura Mare, pentru construirea unui nou terminal.</p>
-<p>In proces de finalizare se afla si intreaga documentatie de atribuire pentru noul terminal, a carui executie va fi scoasa la licitatie la inceputul lunii ianuarie. Acesta urmeaza sa aiba o suprafata de aproximativ 10000 m² si sa fie construit pe doua nivele, astfel incat sa poata procesa in acelasi timp atat pasageri cu zboruri interne, cat si cu zboruri externe.</p>
-<p>Pentru noul terminal sunt prevazute dotari la cele mai inalte standarde, similare celor din aeroporturile moderne. Potrivit studiului de fezabilitate, investitia pentru terminalul care ar urma sa suplineasca dezvoltarea aeroportului pentru urmatorii 20 de ani se va ridica la 24 milioane euro, termenul de finalizare prevazut fiind de doi ani de zile.</p>
-<p><img class="size-full wp-image-1127998 aligncenter" src="https://ziarmm.ro/wp-content/uploads/2019/12/aeroport-MM2-e1576227744587.jpg" alt="" width="750" height="563" />Mai trebuie retinut faptul ca, potrivit ultimelor reglementari ale Comisiei Europene, incepand cu anul 2023, consiliile judetene nu vor mai putea acorda subventii aeroporturilor, astfel ca, in negocierile cu companiile aeriene, Aeroportul International &#8220;Maramures&#8221; va trebui sa stabileasca sume adecvate pentru operare, pentru a-si acoperi cheltuielile de functionare si, in acelasi timp, sa poata oferi tarife atractive pentru calatori.</p>
-<p><strong>ZiarMM.ro</strong></p>
-</div><div class="swp-content-locator"></div><p>The post <a rel="nofollow" href="https://ziarmm.ro/aeroportul-international-maramures-dezvoltarea-curselor-de-linie-charter-si-cargo-plus-un-nou-terminal/">Aeroportul International Maramures: Dezvoltarea curselor de linie, charter si cargo, plus un nou terminal</a> appeared first on <a rel="nofollow" href="https://ziarmm.ro">ZiarMM</a>.</p>
+
+
+<p>Copiii din patru case de tip familial au participat la vernisaj, unde au putut vedea expuse și propriile creații. Măștile au fost realizate în cadrul unor ateliere creative, în care fiecare participant și-a pus imaginația și îndemânarea la lucru.</p>
+
+
+
+<h2 class="wp-block-heading">Măști cu personalitate și inspirație din tradițiile locale</h2>
+
+
+
+<p>Materiale diverse, culori, forme și multă creativitate au prins contur în lucrări originale. Dincolo de aspectul artistic, activitatea le-a oferit copiilor ocazia de a descoperi mai îndeaproape tradițiile și simbolurile maramureșene.</p>
+
+
+
+<p>Fiecare mască a devenit o expresie a imaginației celui care a realizat-o. Copiii au avut libertatea de a crea, de a experimenta și de a transforma ideile în obiecte care spun, fiecare în felul său, o poveste.</p>
+
+
+
+<p>Expoziția „Obrăzare maramureșene – datină și mister” a adus astfel împreună patrimoniul cultural local și creativitatea celor mici, într-un eveniment care a pus în valoare atât tradiția, cât și bucuria de a crea.</p>
+
+
+
+<h2 class="wp-block-heading">O experiență care încurajează creativitatea copiilor</h2>
+
+
+
+<p>Participarea la vernisaj a reprezentat și o oportunitate pentru copii de a-și vedea lucrările apreciate și de a se bucura de rezultatul muncii lor.</p>
+
+
+
+<p>Astfel de activități le oferă celor mici un spațiu în care pot explora, învăța și se pot exprima liber. În același timp, îi apropie de tradițiile comunității din care fac parte și le stimulează interesul pentru frumos și pentru valorile culturale locale.</p>
+
+
+
+<p>DGASPC Maramureș a transmis felicitări tuturor copiilor pentru creațiile realizate și mulțumiri organizatorilor expoziției pentru oportunitatea oferită.</p>
+
+
+
+<p>Uneori, cele mai frumoase povești nu sunt spuse prin cuvinte, ci prin culoare, imaginație și lucruri create cu suflet.</p>
+
+
+
+<p>Citește comunicatul complet pe site-ul <a href="https://www.dgaspcmm.ro/comunicare/stiri-si-comunicate/vernisaj-expozi%C8%9Bie-m%C4%83%C8%99ti-cu-poveste-%C8%99i-suflet-maramure%C8%99ean,-create-de-copiii-din-casele-de-tip-familial-ale-dgaspc-maramure%C8%99.html">DGASPC Maramureș</a></p>
+
+
+
+<p style="font-size:23px"><strong>ZiarMM</strong></p>
+
+
+
+<p>Vezi și alte articole de la <a href="https://ziarmaramures.ro/etichete/dgaspc-maramures-2/">DGASPC Maramureș</a>.</p>
+<p>Articolul <a href="https://ziarmaramures.ro/dgaspc-maramures-expozitie-masti-copii/">DGASPC Maramureș: Copiii din casele de tip familial au creat măști inspirate din tradițiile maramureșene</a> apare prima dată în <a href="https://ziarmaramures.ro">ZiarMM</a>.</p>
 ]]></content:encoded>
-							<wfw:commentRss>https://ziarmm.ro/aeroportul-international-maramures-dezvoltarea-curselor-de-linie-charter-si-cargo-plus-un-nou-terminal/feed/</wfw:commentRss>
-		<slash:comments>0</slash:comments>
-							</item>
+					
+					<wfw:commentRss>https://ziarmaramures.ro/dgaspc-maramures-expozitie-masti-copii/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content xmlns:media="http://search.yahoo.com/mrss/" medium="image" type="image/jpeg" url="https://ziarmaramures.ro/wp-content/webpc-passthru.php?src=https://ziarmaramures.ro/wp-content/uploads/2026/11/expozitie-masti-copii-dgaspc-maramures-obrazare-maramuresene.jpg&amp;nocache=1" width="1286" height="723" />	</item>
 	</channel>
 </rss>
