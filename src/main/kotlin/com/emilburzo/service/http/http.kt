@@ -29,7 +29,7 @@ class Http {
         logger.info("getting content for $url")
 
         val request = Request.Builder().url(url).header("User-Agent", USER_AGENT).build()
-        val content = httpClient.newCall(request).execute().body?.string()
+        val content = httpClient.newCall(request).execute().body.string()
 
         logger.info("got content for $url")
 

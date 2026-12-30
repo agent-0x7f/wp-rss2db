@@ -13,21 +13,14 @@
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <kotlin.version>1.6.0</kotlin.version>
+        <kotlin.version>2.5.0</kotlin.version>
+        <kotlin.compiler.jvmTarget>21</kotlin.compiler.jvmTarget>
         <kotlin.code.style>official</kotlin.code.style>
         <junit.version>4.13.2</junit.version>
-        <exposed.version>0.36.1</exposed.version>
+        <exposed.version>1.6.2</exposed.version>
         <logback.version>1.6.10</logback.version>
         <main.class>com.emilburzo.main.MainKt</main.class>
     </properties>
-
-    <repositories>
-        <repository>
-            <id>jcenter</id>
-            <name>jcenter</name>
-            <url>https://jcenter.bintray.com</url>
-        </repository>
-    </repositories>
 
     <dependencies>
         <dependency>
@@ -38,7 +31,7 @@
         <dependency>
             <groupId>org.jetbrains.kotlinx</groupId>
             <artifactId>kotlinx-coroutines-core</artifactId>
-            <version>${kotlin.version}</version>
+            <version>1.11.0</version>
         </dependency>
         <dependency>
             <groupId>com.rometools</groupId>
@@ -47,17 +40,12 @@
         </dependency>
         <dependency>
             <groupId>com.squareup.okhttp3</groupId>
-            <artifactId>okhttp</artifactId>
-            <version>4.9.3</version>
+            <artifactId>okhttp-jvm</artifactId>
+            <version>5.5.1</version>
         </dependency>
         <dependency>
             <groupId>org.jetbrains.exposed</groupId>
             <artifactId>exposed-core</artifactId>
-            <version>${exposed.version}</version>
-        </dependency>
-        <dependency>
-            <groupId>org.jetbrains.exposed</groupId>
-            <artifactId>exposed-dao</artifactId>
             <version>${exposed.version}</version>
         </dependency>
         <dependency>

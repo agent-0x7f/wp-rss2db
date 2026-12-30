@@ -1,7 +1,7 @@
 package com.emilburzo.db
 
-import org.jetbrains.exposed.sql.Table
-import org.jetbrains.exposed.sql.jodatime.datetime
+import org.jetbrains.exposed.v1.core.Table
+import org.jetbrains.exposed.v1.jodatime.datetime
 import org.joda.time.DateTime
 
 /**

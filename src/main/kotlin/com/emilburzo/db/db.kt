@@ -1,11 +1,12 @@
 package com.emilburzo.db
 
 import com.emilburzo.service.News
-import org.jetbrains.exposed.sql.Database
-import org.jetbrains.exposed.sql.SchemaUtils
-import org.jetbrains.exposed.sql.insert
-import org.jetbrains.exposed.sql.select
-import org.jetbrains.exposed.sql.transactions.transaction
+import org.jetbrains.exposed.v1.core.inList
+import org.jetbrains.exposed.v1.jdbc.Database
+import org.jetbrains.exposed.v1.jdbc.SchemaUtils
+import org.jetbrains.exposed.v1.jdbc.insert
+import org.jetbrains.exposed.v1.jdbc.selectAll
+import org.jetbrains.exposed.v1.jdbc.transactions.transaction
 import org.joda.time.DateTime
 import java.util.*
 
@@ -33,14 +34,14 @@ class Db(
     }
 
     fun knownUrls(urls: List<String>): Set<String> = transaction(database) {
-        DbNews.select { DbNews.url.inList(urls) }.mapTo(mutableSetOf()) { it[DbNews.url] }
+        DbNews.selectAll().where { DbNews.url.inList(urls) }.mapTo(mutableSetOf()) { it[DbNews.url] }
     }
 
     fun persist(news: List<News>) {
         transaction(database) {
             // for the urls we would attempt to insert, check if any of them already exist
             val newUrls = news.map { it.url }.toSet()
-            val existingUrls = DbNews.select { DbNews.url.inList(newUrls) }
+            val existingUrls = DbNews.selectAll().where { DbNews.url.inList(newUrls) }
                 .map { it[DbNews.url] }
                 .toMutableSet()
 
