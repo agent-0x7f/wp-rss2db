@@ -9,6 +9,14 @@ on:
 jobs:
   docker:
     runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports:
+          - 5432:5432
+        options: --health-cmd pg_isready --health-interval 2s --health-retries 15
     steps:
       - uses: actions/checkout@v7
       - name: Set SHORT_SHA
@@ -19,6 +27,8 @@ jobs:
           java-version: '21'
           distribution: 'corretto'
       - name: Build with Maven
+        env:
+          TEST_DB_HOST: localhost
         run: mvn --batch-mode --update-snapshots verify
       - name: Set up QEMU
         uses: docker/setup-qemu-action@v4
